@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wasm.fyi/data/schema.json",
+  "title": "wasm.fyi Compact Engine Report (v2)",
+  "type": "object",
+  "required": ["schema", "generated_at", "machine", "engine", "corpus_sha256", "policy", "results"],
+  "properties": {
+    "schema": { "const": 2 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "corpus_sha256": { "type": "string" },
+    "machine": {
+      "type": "object",
+      "required": ["id", "label", "os", "arch", "kernel", "cpu", "cores"]
+    },
+    "engine": {
+      "type": "object",
+      "required": ["id", "adapter", "name", "backend", "kind", "version", "language", "repository", "invocation"]
+    },
+    "policy": {
+      "type": "object",
+      "required": ["launches", "iterations", "warmup_mode", "bootstrap"]
+    },
+    "results": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "sha256", "bytes", "checksum_ok"]
+      }
+    }
+  }
+}
