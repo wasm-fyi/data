@@ -26,6 +26,59 @@
         "type": "object",
         "required": ["status", "sha256", "bytes", "checksum_ok"]
       }
+    },
+    "wall_time_s": { "type": "number" },
+    "scorp": {
+      "type": "object",
+      "description": "Privacy-preserving aggregate summary from the blind-holdout scorp suite (never contains individual workload IDs or timings).",
+      "properties": {
+        "corpus_count": { "type": "integer" },
+        "passed": { "type": "integer" },
+        "failed": { "type": "integer" },
+        "unsupported": { "type": "integer" },
+        "timeout": { "type": "integer" },
+        "shuffled": { "type": "boolean" },
+        "vault_sha256": { "type": "string" },
+        "wall_time_s": { "type": "number" },
+        "launches": { "type": "integer" },
+        "iterations": { "type": "integer" },
+        "steady_geomean_ms": { "type": "number" },
+        "steady_total_ms": { "type": "number" },
+        "compile_geomean_ms": { "type": "number" },
+        "inst_geomean_ms": { "type": "number" },
+        "e2e_geomean_ms": { "type": "number" },
+        "mean_rel_ci": { "type": "number" },
+        "weighted_geomean_ms": { "type": "number" },
+        "baseline_first_version": { "type": "string" },
+        "public_vs_first_ratio": { "type": "number" },
+        "scorp_vs_first_ratio": { "type": "number" },
+        "deviance_ratio": { "type": "number" },
+        "deviance_pct": { "type": "number" },
+        "ref_engine": { "type": "string" },
+        "ref_deviance_ratio": { "type": "number" },
+        "ref_deviance_pct": { "type": "number" },
+        "confidence": { "type": "number" },
+        "confidence_tier": { "type": "string" },
+        "workloads": {
+          "type": "object",
+          "description": "Anonymized per-workload metrics keyed strictly by opaque incremental IDs (scorp/001..scorp/205).",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["status", "checksum_ok"],
+            "properties": {
+              "status": { "type": "string" },
+              "checksum_ok": { "type": "boolean" },
+              "compile_ms": { "type": "number" },
+              "inst_ms": { "type": "number" },
+              "first_ms": { "type": "number" },
+              "steady_ms": { "type": "number" },
+              "e2e_ms": { "type": "number" },
+              "peak_rss": { "type": "integer" },
+              "error": { "type": "string" }
+            }
+          }
+        }
+      }
     }
   }
 }
