@@ -1,0 +1,7683 @@
+{
+  "schema": 2,
+  "generated_at": "2026-12-22T07:35:42Z",
+  "wall_time_s": 7.651,
+  "machine": {
+    "id": "linux-amd64-5950x",
+    "label": "AMD Ryzen 9 5950X 16-Core Processor \u00b7 linux/amd64",
+    "os": "linux",
+    "arch": "amd64",
+    "kernel": "Linux 5.4.0-216-generic",
+    "cpu": "AMD Ryzen 9 5950X 16-Core Processor",
+    "cores": 8,
+    "pinned_cpu": "cpu0",
+    "smt": "notsupported",
+    "perf_available": false
+  },
+  "engine": {
+    "id": "spidermonkey-default",
+    "adapter": "spidermonkey",
+    "name": "SpiderMonkey",
+    "backend": "default",
+    "kind": "tiered-jit",
+    "version": "162.0",
+    "language": "C++",
+    "repository": "https://searchfox.org/mozilla-central/source/js/src/wasm",
+    "flags": [
+      "--no-threads",
+      "adapter.js"
+    ],
+    "invocation": "embedded"
+  },
+  "corpus_sha256": "1bac4671c433b7be71ddfddaf3d802efe07c39d952c092e44a0d275d39ee8764",
+  "policy": {
+    "launches": 3,
+    "max_launches": 6,
+    "target_err": 0.05,
+    "outlier_filter": "tukey-iqr-1.5",
+    "iterations": 5,
+    "warmup_mode": "detected-barrett",
+    "bootstrap": "hierarchical-1000-ci95"
+  },
+  "results": {
+    "feature-perf/bulk-memory/memory-copy-nonoverlap": {
+      "status": "ok",
+      "sha256": "98524785faab979f4c65871c504a8fb1e936a0086adf0f944bb88f6fe2ede04d",
+      "bytes": 196,
+      "compile": {
+        "med": 392192,
+        "min": 367872,
+        "iqr": 13568,
+        "p95": 394726.4,
+        "ci95": [
+          367872,
+          395008
+        ],
+        "cv": 0.0388,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2049,
+      "inst": {
+        "med": 18944,
+        "min": 17920,
+        "iqr": 4480,
+        "p95": 26086.4,
+        "ci95": [
+          17920,
+          26880
+        ],
+        "cv": 0.2308,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 293888,
+        "min": 291072,
+        "iqr": 1408,
+        "p95": 293888,
+        "ci95": [
+          291072,
+          293888
+        ],
+        "cv": 0.0055,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 245376,
+        "min": 236800,
+        "iqr": 12800,
+        "p95": 269670.4,
+        "ci95": [
+          238848,
+          262912
+        ],
+        "cv": 0.0497,
+        "launches": 3,
+        "n": 10,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9353012,
+        "min": 9290500,
+        "iqr": 102375.5,
+        "p95": 9481027.1,
+        "ci95": [
+          9290500,
+          9495251
+        ],
+        "cv": 0.0112,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2404352,
+      "inst_rss_delta": 2248704,
+      "exec_rss_delta": 3088384,
+      "peak_rss": 24498176,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-copy-overlap-shift": {
+      "status": "ok",
+      "sha256": "61ab4ee784fdfc72c51fa807e6df09dd96306c52d4b43d4b6f93d5a352c5ca5b",
+      "bytes": 189,
+      "compile": {
+        "med": 392192,
+        "min": 359168,
+        "iqr": 17024,
+        "p95": 393113.6,
+        "ci95": [
+          359168,
+          393216
+        ],
+        "cv": 0.0508,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2124.89,
+      "inst": {
+        "med": 13824,
+        "min": 13824,
+        "iqr": 1024,
+        "p95": 15667.2,
+        "ci95": [
+          13824,
+          15872
+        ],
+        "cv": 0.0815,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 241920,
+        "min": 229120,
+        "iqr": 8832,
+        "p95": 246297.6,
+        "ci95": [
+          229120,
+          246784
+        ],
+        "cv": 0.0381,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 229120,
+        "min": 185856,
+        "iqr": 21760,
+        "p95": 240844.8,
+        "ci95": [
+          216064,
+          237824
+        ],
+        "cv": 0.073,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9106568,
+        "min": 8764177,
+        "iqr": 475009.5,
+        "p95": 9653433.2,
+        "ci95": [
+          8764177,
+          9714196
+        ],
+        "cv": 0.0523,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2338816,
+      "inst_rss_delta": 2207744,
+      "exec_rss_delta": 3100672,
+      "peak_rss": 24510464,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-fill-large-buf": {
+      "status": "ok",
+      "sha256": "ab99d2acee9628ae31c2b71950ba4c479f50296998870e38c5641c05bd3df37c",
+      "bytes": 126,
+      "compile": {
+        "med": 327936,
+        "min": 316928,
+        "iqr": 15616,
+        "p95": 346137.6,
+        "ci95": [
+          316928,
+          348160
+        ],
+        "cv": 0.0479,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2665.13,
+      "inst": {
+        "med": 14080,
+        "min": 14080,
+        "iqr": 1024,
+        "p95": 15923.2,
+        "ci95": [
+          14080,
+          16128
+        ],
+        "cv": 0.0801,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 209920,
+        "min": 204800,
+        "iqr": 3712,
+        "p95": 211993.6,
+        "ci95": [
+          204800,
+          212224
+        ],
+        "cv": 0.0182,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 172032,
+        "min": 169984,
+        "iqr": 8192,
+        "p95": 181811.2,
+        "ci95": [
+          170752,
+          179968
+        ],
+        "cv": 0.0283,
+        "launches": 3,
+        "n": 9,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9059348,
+        "min": 8818581,
+        "iqr": 264699.5,
+        "p95": 9319116.8,
+        "ci95": [
+          8818581,
+          9347980
+        ],
+        "cv": 0.0292,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2256896,
+      "inst_rss_delta": 2240512,
+      "exec_rss_delta": 3092480,
+      "peak_rss": 24502272,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-fill-small-chunks": {
+      "status": "ok",
+      "sha256": "da222e0c2d3ade488e9caf9261977c9681bd357011e90f0cb9e67154fe047f9e",
+      "bytes": 153,
+      "compile": {
+        "med": 353024,
+        "min": 344064,
+        "iqr": 8320,
+        "p95": 359936,
+        "ci95": [
+          344064,
+          360704
+        ],
+        "cv": 0.0236,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2362.72,
+      "inst": {
+        "med": 29184,
+        "min": 22016,
+        "iqr": 5504,
+        "p95": 32640,
+        "ci95": [
+          22016,
+          33024
+        ],
+        "cv": 0.199,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 823040,
+        "min": 815360,
+        "iqr": 5376,
+        "p95": 825804.8,
+        "ci95": [
+          815360,
+          826112
+        ],
+        "cv": 0.0067,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 820992,
+        "min": 795136,
+        "iqr": 9984,
+        "p95": 836864,
+        "ci95": [
+          806912,
+          826112
+        ],
+        "cv": 0.0166,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9534861,
+        "min": 9461403,
+        "iqr": 57717,
+        "p95": 9572639.4,
+        "ci95": [
+          9461403,
+          9576837
+        ],
+        "cv": 0.0061,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2068480,
+      "inst_rss_delta": 2088960,
+      "exec_rss_delta": 2985984,
+      "peak_rss": 24395776,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-init-tile-blit": {
+      "status": "ok",
+      "sha256": "8a5f6ae82593cf4dd502da4e2216734e3a8bf4da5f2598368f3beccef02df3ba",
+      "bytes": 233,
+      "compile": {
+        "med": 357888,
+        "min": 336896,
+        "iqr": 15040,
+        "p95": 368128,
+        "ci95": [
+          341888,
+          367104
+        ],
+        "cv": 0.0339,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1572.86,
+      "inst": {
+        "med": 13952,
+        "min": 12800,
+        "iqr": 2368,
+        "p95": 17664,
+        "ci95": [
+          12928,
+          17152
+        ],
+        "cv": 0.1416,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 512512,
+        "min": 471040,
+        "iqr": 54912,
+        "p95": 571264,
+        "ci95": [
+          482048,
+          565504
+        ],
+        "cv": 0.0784,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 482944,
+        "min": 428032,
+        "iqr": 66752,
+        "p95": 527296,
+        "ci95": [
+          435968,
+          508928
+        ],
+        "cv": 0.0782,
+        "launches": 6,
+        "n": 20,
+        "outliers_removed": 1,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9910907.5,
+        "min": 9217698,
+        "iqr": 669089.75,
+        "p95": 10528699.75,
+        "ci95": [
+          9324687,
+          10456238.5
+        ],
+        "cv": 0.0524,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2088960,
+      "inst_rss_delta": 2076672,
+      "exec_rss_delta": 3035136,
+      "peak_rss": 24444928,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/table-copy-init-dispatch": {
+      "status": "ok",
+      "sha256": "9a7db5051e577f200108f9c8ebe3b9f79bc291b06f7364a5659e90b17b946d55",
+      "bytes": 230,
+      "compile": {
+        "med": 425984,
+        "min": 412928,
+        "iqr": 44544,
+        "p95": 494412.8,
+        "ci95": [
+          412928,
+          502016
+        ],
+        "cv": 0.1076,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1896.55,
+      "inst": {
+        "med": 17152,
+        "min": 14080,
+        "iqr": 4992,
+        "p95": 23372.8,
+        "ci95": [
+          14080,
+          24064
+        ],
+        "cv": 0.2774,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 665856,
+        "min": 665088,
+        "iqr": 3456,
+        "p95": 671385.6,
+        "ci95": [
+          665088,
+          672000
+        ],
+        "cv": 0.0057,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 665856,
+        "min": 654848,
+        "iqr": 17152,
+        "p95": 678912,
+        "ci95": [
+          655872,
+          678912
+        ],
+        "cv": 0.0143,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10241425,
+        "min": 9910961,
+        "iqr": 267871.5,
+        "p95": 10426176.1,
+        "ci95": [
+          9910961,
+          10446704
+        ],
+        "cv": 0.0265,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2301952,
+      "inst_rss_delta": 2125824,
+      "exec_rss_delta": 3354624,
+      "peak_rss": 24764416,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/custom-page-sizes/page-size-1-compact-arena": {
+      "status": "failed",
+      "error": "CompileError: at offset 23: unexpected bits set in flags: 8",
+      "sha256": "1796462da65dbcbe10b274be401c36b597e726d5dc9b8865ee972fbe70fc4a67",
+      "bytes": 196,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/custom-page-sizes/page-size-1-micro-alloc": {
+      "status": "failed",
+      "error": "CompileError: at offset 23: unexpected bits set in flags: 8",
+      "sha256": "8f0ec9d8868b47edefaf50f6f82abf3fd86d057494349fc5fcdd943b4d4f6a91",
+      "bytes": 219,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/custom-page-sizes/page-size-1-vs-64k-copy": {
+      "status": "failed",
+      "error": "CompileError: at offset 23: unexpected bits set in flags: 8",
+      "sha256": "0b899bd4c954638af96c0e7e07f7ba6c3d01c2ccc7478f342ce4dc7461714277",
+      "bytes": 205,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/exceptions/parser-backtrack-exn": {
+      "status": "ok",
+      "sha256": "c3c5b0d5a358423cffcdf8b0a15880109a9cb6a6de530aa514ea6d3ac7b58ac0",
+      "bytes": 221,
+      "compile": {
+        "med": 495872,
+        "min": 487936,
+        "iqr": 18432,
+        "p95": 521907.2,
+        "ci95": [
+          487936,
+          524800
+        ],
+        "cv": 0.0386,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2297.62,
+      "inst": {
+        "med": 9984,
+        "min": 6912,
+        "iqr": 2560,
+        "p95": 11827.2,
+        "ci95": [
+          6912,
+          12032
+        ],
+        "cv": 0.2673,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 5141760,
+        "min": 5111040,
+        "iqr": 135424,
+        "p95": 5357875.2,
+        "ci95": [
+          5111040,
+          5381888
+        ],
+        "cv": 0.0285,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 5167872,
+        "min": 5088000,
+        "iqr": 251136,
+        "p95": 5405132.8,
+        "ci95": [
+          5111040,
+          5403904
+        ],
+        "cv": 0.0255,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 15016092,
+        "min": 11968387,
+        "iqr": 1943032.5,
+        "p95": 15770616,
+        "ci95": [
+          11968387,
+          15854452
+        ],
+        "cv": 0.1432,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2342912,
+      "inst_rss_delta": 2617344,
+      "exec_rss_delta": 3760128,
+      "peak_rss": 25169920,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/exceptions/throw-catch-deep-unwind": {
+      "status": "ok",
+      "sha256": "cb394670462bfde7b90357b27b246dff5d4da6808e5c5bdb5712cec008929c1f",
+      "bytes": 189,
+      "compile": {
+        "med": 556032,
+        "min": 511744,
+        "iqr": 22656,
+        "p95": 556953.6,
+        "ci95": [
+          511744,
+          557056
+        ],
+        "cv": 0.0478,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 3012.58,
+      "inst": {
+        "med": 14080,
+        "min": 8960,
+        "iqr": 5376,
+        "p95": 19148.8,
+        "ci95": [
+          8960,
+          19712
+        ],
+        "cv": 0.3774,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 8935936,
+        "min": 8815104,
+        "iqr": 105984,
+        "p95": 9017958.4,
+        "ci95": [
+          8815104,
+          9027072
+        ],
+        "cv": 0.0119,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 8983808,
+        "min": 8753920,
+        "iqr": 92160,
+        "p95": 9049344,
+        "ci95": [
+          8815104,
+          9040896
+        ],
+        "cv": 0.0115,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 20183485,
+        "min": 19408377,
+        "iqr": 635437.5,
+        "p95": 20629675.3,
+        "ci95": [
+          19408377,
+          20679252
+        ],
+        "cv": 0.0319,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2416640,
+      "inst_rss_delta": 2486272,
+      "exec_rss_delta": 3977216,
+      "peak_rss": 25387008,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/exceptions/throw-catch-shallow": {
+      "status": "ok",
+      "sha256": "f130a0fc098f6ba4e0e313cbd2aa364b052ac488976d40ccfe2f98d6249ef68d",
+      "bytes": 154,
+      "compile": {
+        "med": 528128,
+        "min": 446976,
+        "iqr": 44416,
+        "p95": 535040,
+        "ci95": [
+          446976,
+          535808
+        ],
+        "cv": 0.0977,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 3511.71,
+      "inst": {
+        "med": 11008,
+        "min": 11008,
+        "iqr": 6528,
+        "p95": 22758.4,
+        "ci95": [
+          11008,
+          24064
+        ],
+        "cv": 0.4907,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 15693056,
+        "min": 15398912,
+        "iqr": 197888,
+        "p95": 15784524.8,
+        "ci95": [
+          15398912,
+          15794688
+        ],
+        "cv": 0.0132,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 15693056,
+        "min": 14767872,
+        "iqr": 375808,
+        "p95": 15884851.2,
+        "ci95": [
+          15102976,
+          15794688
+        ],
+        "cv": 0.0246,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 27228098,
+        "min": 25686183,
+        "iqr": 921286,
+        "p95": 27498689.3,
+        "ci95": [
+          25686183,
+          27528755
+        ],
+        "cv": 0.0369,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2183168,
+      "inst_rss_delta": 2457600,
+      "exec_rss_delta": 5160960,
+      "peak_rss": 26570752,
+      "vm_bytes": 2488557568,
+      "checksum_ok": true
+    },
+    "feature-perf/exceptions/throw-ref-rethrow-chain": {
+      "status": "ok",
+      "sha256": "3bd7b20f60de18847e11f64b35994d3417a46448b55780ea237acb143e4b8a3e",
+      "bytes": 247,
+      "compile": {
+        "med": 546048,
+        "min": 534272,
+        "iqr": 7296,
+        "p95": 548582.4,
+        "ci95": [
+          534272,
+          548864
+        ],
+        "cv": 0.0143,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2263.78,
+      "inst": {
+        "med": 6912,
+        "min": 6656,
+        "iqr": 1280,
+        "p95": 8985.6,
+        "ci95": [
+          6656,
+          9216
+        ],
+        "cv": 0.1856,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 15636224,
+        "min": 15379200,
+        "iqr": 137856,
+        "p95": 15653043.2,
+        "ci95": [
+          15379200,
+          15654912
+        ],
+        "cv": 0.0099,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 15649792,
+        "min": 15379200,
+        "iqr": 187136,
+        "p95": 15713024,
+        "ci95": [
+          15451136,
+          15696128
+        ],
+        "cv": 0.0079,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 26344432,
+        "min": 25439296,
+        "iqr": 816274.5,
+        "p95": 26999103.7,
+        "ci95": [
+          25439296,
+          27071845
+        ],
+        "cv": 0.0311,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2691072,
+      "inst_rss_delta": 2478080,
+      "exec_rss_delta": 4333568,
+      "peak_rss": 25743360,
+      "vm_bytes": 2487508992,
+      "checksum_ok": true
+    },
+    "feature-perf/exceptions/try-table-zero-cost-happy": {
+      "status": "ok",
+      "sha256": "e3004c503e5a50b7019aaef7506dfebf8fd91ec649c3003007c8404fa33037f1",
+      "bytes": 183,
+      "compile": {
+        "med": 539648,
+        "min": 508928,
+        "iqr": 18944,
+        "p95": 546099.2,
+        "ci95": [
+          508928,
+          546816
+        ],
+        "cv": 0.0378,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 3019.67,
+      "inst": {
+        "med": 14848,
+        "min": 13824,
+        "iqr": 640,
+        "p95": 15078.4,
+        "ci95": [
+          13824,
+          15104
+        ],
+        "cv": 0.0464,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 747008,
+        "min": 741888,
+        "iqr": 4480,
+        "p95": 750464,
+        "ci95": [
+          741888,
+          750848
+        ],
+        "cv": 0.006,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 747008,
+        "min": 728064,
+        "iqr": 16896,
+        "p95": 757043.2,
+        "ci95": [
+          728064,
+          755200
+        ],
+        "cv": 0.0154,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 11456386,
+        "min": 11169565,
+        "iqr": 149541,
+        "p95": 11467420.9,
+        "ci95": [
+          11169565,
+          11468647
+        ],
+        "cv": 0.0149,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2646016,
+      "inst_rss_delta": 2207744,
+      "exec_rss_delta": 3244032,
+      "peak_rss": 24653824,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/extended-const/computed-elem-dispatch": {
+      "status": "ok",
+      "sha256": "b59f0be7c7243da4a76566a2591d385ab298cb6f17c92609add3abb8a802eca5",
+      "bytes": 240,
+      "compile": {
+        "med": 346880,
+        "min": 333056,
+        "iqr": 29952,
+        "p95": 388352,
+        "ci95": [
+          333056,
+          392960
+        ],
+        "cv": 0.0877,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1480.02,
+      "inst": {
+        "med": 14080,
+        "min": 13056,
+        "iqr": 1920,
+        "p95": 16614.4,
+        "ci95": [
+          13056,
+          16896
+        ],
+        "cv": 0.1355,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 2169088,
+        "min": 2168064,
+        "iqr": 16384,
+        "p95": 2197657.6,
+        "ci95": [
+          2168064,
+          2200832
+        ],
+        "cv": 0.0085,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 2190080,
+        "min": 2167040,
+        "iqr": 31744,
+        "p95": 2214860.8,
+        "ci95": [
+          2168064,
+          2205952
+        ],
+        "cv": 0.0088,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 11122615,
+        "min": 10508045,
+        "iqr": 452540.5,
+        "p95": 11384074.9,
+        "ci95": [
+          10508045,
+          11413126
+        ],
+        "cv": 0.042,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2088960,
+      "inst_rss_delta": 1949696,
+      "exec_rss_delta": 2932736,
+      "peak_rss": 24342528,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/extended-const/const-expr-global-chain": {
+      "status": "ok",
+      "sha256": "902989d0115ef4c2b79e0db29bb5c2761ec241215b62278bea98ce1d583c7db9",
+      "bytes": 262,
+      "compile": {
+        "med": 383232,
+        "min": 355072,
+        "iqr": 14848,
+        "p95": 384614.4,
+        "ci95": [
+          355072,
+          384768
+        ],
+        "cv": 0.0447,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1497.82,
+      "inst": {
+        "med": 13824,
+        "min": 12032,
+        "iqr": 1408,
+        "p95": 14745.6,
+        "ci95": [
+          12032,
+          14848
+        ],
+        "cv": 0.1051,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 146944,
+        "min": 146176,
+        "iqr": 1408,
+        "p95": 148787.2,
+        "ci95": [
+          146176,
+          148992
+        ],
+        "cv": 0.0099,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 146176,
+        "min": 140288,
+        "iqr": 6912,
+        "p95": 158924.8,
+        "ci95": [
+          141312,
+          148992
+        ],
+        "cv": 0.0455,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9476505,
+        "min": 9075872,
+        "iqr": 399535.5,
+        "p95": 9835099.2,
+        "ci95": [
+          9075872,
+          9874943
+        ],
+        "cv": 0.0422,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2125824,
+      "inst_rss_delta": 2207744,
+      "exec_rss_delta": 2965504,
+      "peak_rss": 24375296,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/extended-const/relocated-data-segments": {
+      "status": "ok",
+      "sha256": "703218273c0811c362f7a1250f04963ed84c0d123a6b891ce599a5f4280b22d7",
+      "bytes": 295,
+      "compile": {
+        "med": 355072,
+        "min": 323072,
+        "iqr": 18944,
+        "p95": 360371.2,
+        "ci95": [
+          323072,
+          360960
+        ],
+        "cv": 0.0589,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1232.52,
+      "inst": {
+        "med": 22016,
+        "min": 18944,
+        "iqr": 2048,
+        "p95": 22937.6,
+        "ci95": [
+          18944,
+          23040
+        ],
+        "cv": 0.0999,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 211968,
+        "min": 210432,
+        "iqr": 896,
+        "p95": 212198.4,
+        "ci95": [
+          210432,
+          212224
+        ],
+        "cv": 0.0046,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 207744,
+        "min": 203008,
+        "iqr": 7168,
+        "p95": 212915.2,
+        "ci95": [
+          204032,
+          211968
+        ],
+        "cv": 0.0195,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9022748,
+        "min": 8983968,
+        "iqr": 32210.5,
+        "p95": 9045824.9,
+        "ci95": [
+          8983968,
+          9048389
+        ],
+        "cv": 0.0036,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2195456,
+      "inst_rss_delta": 2285568,
+      "exec_rss_delta": 2924544,
+      "peak_rss": 24334336,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/array-bulk-copy-fill": {
+      "status": "ok",
+      "sha256": "ae3044ac63bba9ba1d4a41322da16129c6a868f9631951423b5c3890ae3b523f",
+      "bytes": 204,
+      "compile": {
+        "med": 601088,
+        "min": 594944,
+        "iqr": 8448,
+        "p95": 610764.8,
+        "ci95": [
+          594944,
+          611840
+        ],
+        "cv": 0.0142,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 3017.23,
+      "inst": {
+        "med": 12032,
+        "min": 12032,
+        "iqr": 5888,
+        "p95": 22630.4,
+        "ci95": [
+          12032,
+          23808
+        ],
+        "cv": 0.4261,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1911808,
+        "min": 1881088,
+        "iqr": 89984,
+        "p95": 2046131.2,
+        "ci95": [
+          1881088,
+          2061056
+        ],
+        "cv": 0.0493,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1911808,
+        "min": 1849856,
+        "iqr": 180224,
+        "p95": 2181580.8,
+        "ci95": [
+          1874944,
+          2064128
+        ],
+        "cv": 0.0662,
+        "launches": 3,
+        "n": 13,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 13733450,
+        "min": 13173942,
+        "iqr": 2475320.5,
+        "p95": 17685469.7,
+        "ci95": [
+          13173942,
+          18124583
+        ],
+        "cv": 0.1806,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2646016,
+      "inst_rss_delta": 2482176,
+      "exec_rss_delta": 3272704,
+      "peak_rss": 24682496,
+      "vm_bytes": 2487508992,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/array-i32-shellsort": {
+      "status": "ok",
+      "sha256": "47c0fd143bcf40d163642bebfaebac5eb82940ebbbc9f448dfc308b9c178d073",
+      "bytes": 369,
+      "compile": {
+        "med": 561152,
+        "min": 548096,
+        "iqr": 19968,
+        "p95": 573542.4,
+        "ci95": [
+          548096,
+          573952
+        ],
+        "cv": 0.0206,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 1557.23,
+      "inst": {
+        "med": 8960,
+        "min": 6912,
+        "iqr": 3072,
+        "p95": 11827.2,
+        "ci95": [
+          6912,
+          12032
+        ],
+        "cv": 0.2266,
+        "unstable": true,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 366080,
+        "min": 358912,
+        "iqr": 15104,
+        "p95": 387686.4,
+        "ci95": [
+          358912,
+          389888
+        ],
+        "cv": 0.0341,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 343040,
+        "min": 327936,
+        "iqr": 24320,
+        "p95": 409523.2,
+        "ci95": [
+          335616,
+          366089.6
+        ],
+        "cv": 0.075,
+        "launches": 6,
+        "n": 23,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 11223192.5,
+        "min": 10661333,
+        "iqr": 411805.75,
+        "p95": 11683984,
+        "ci95": [
+          10719458.5,
+          11552188
+        ],
+        "cv": 0.0371,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2297856,
+      "inst_rss_delta": 2568192,
+      "exec_rss_delta": 3268608,
+      "peak_rss": 24678400,
+      "vm_bytes": 2487508992,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/binary-tree-build-sum": {
+      "status": "ok",
+      "sha256": "ece5f05de4e9d46e2c069610e9debb1cfa85d419137bd7683ff877d3de8ee025",
+      "bytes": 267,
+      "compile": {
+        "med": 538112,
+        "min": 532992,
+        "iqr": 29568,
+        "p95": 586726.4,
+        "ci95": [
+          532992,
+          592128
+        ],
+        "cv": 0.0591,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2063.77,
+      "inst": {
+        "med": 8960,
+        "min": 7936,
+        "iqr": 2048,
+        "p95": 11724.8,
+        "ci95": [
+          7936,
+          12032
+        ],
+        "cv": 0.2211,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1684992,
+        "min": 1657088,
+        "iqr": 27520,
+        "p95": 1709414.4,
+        "ci95": [
+          1657088,
+          1712128
+        ],
+        "cv": 0.0163,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1457920,
+        "min": 1414912,
+        "iqr": 37888,
+        "p95": 1503232,
+        "ci95": [
+          1426944,
+          1473792
+        ],
+        "cv": 0.0203,
+        "launches": 3,
+        "n": 11,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 13012468,
+        "min": 12884003,
+        "iqr": 349469.5,
+        "p95": 13525894.6,
+        "ci95": [
+          12884003,
+          13582942
+        ],
+        "cv": 0.0283,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2240512,
+      "inst_rss_delta": 2207744,
+      "exec_rss_delta": 10285056,
+      "peak_rss": 31694848,
+      "vm_bytes": 2492751872,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/closure-env-dispatch": {
+      "status": "ok",
+      "sha256": "1e99602a14a074403ca496c6e15a18185f58245a8d3a976ca49476f006514705",
+      "bytes": 280,
+      "compile": {
+        "med": 468992,
+        "min": 462336,
+        "iqr": 5376,
+        "p95": 472678.4,
+        "ci95": [
+          462336,
+          473088
+        ],
+        "cv": 0.0116,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1715.17,
+      "inst": {
+        "med": 11008,
+        "min": 8960,
+        "iqr": 2048,
+        "p95": 12851.2,
+        "ci95": [
+          8960,
+          13056
+        ],
+        "cv": 0.186,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1212928,
+        "min": 1198080,
+        "iqr": 16384,
+        "p95": 1229056,
+        "ci95": [
+          1198080,
+          1230848
+        ],
+        "cv": 0.0135,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1219840,
+        "min": 1185024,
+        "iqr": 32768,
+        "p95": 1261465.6,
+        "ci95": [
+          1186048,
+          1242880
+        ],
+        "cv": 0.0235,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 11011458,
+        "min": 11001053,
+        "iqr": 285952,
+        "p95": 11516807.1,
+        "ci95": [
+          11001053,
+          11572957
+        ],
+        "cv": 0.0292,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2437120,
+      "inst_rss_delta": 2215936,
+      "exec_rss_delta": 2949120,
+      "peak_rss": 24358912,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/gc-graph-bfs": {
+      "status": "ok",
+      "sha256": "1c96c7ef112504c344248c347737944ff5520c14b0bb3a7cff2b5815457e81bf",
+      "bytes": 542,
+      "compile": {
+        "med": 537088,
+        "min": 515840,
+        "iqr": 16896,
+        "p95": 548377.6,
+        "ci95": [
+          515840,
+          549632
+        ],
+        "cv": 0.032,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1014.72,
+      "inst": {
+        "med": 8960,
+        "min": 7168,
+        "iqr": 2944,
+        "p95": 12646.4,
+        "ci95": [
+          7168,
+          13056
+        ],
+        "cv": 0.3103,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 334080,
+        "min": 332800,
+        "iqr": 23040,
+        "p95": 374400,
+        "ci95": [
+          332800,
+          378880
+        ],
+        "cv": 0.0753,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 327552,
+        "min": 304128,
+        "iqr": 19456,
+        "p95": 358003.2,
+        "ci95": [
+          313088,
+          334080
+        ],
+        "cv": 0.0589,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10563558,
+        "min": 10337027,
+        "iqr": 166653,
+        "p95": 10659655.5,
+        "ci95": [
+          10337027,
+          10670333
+        ],
+        "cv": 0.0162,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2310144,
+      "inst_rss_delta": 2428928,
+      "exec_rss_delta": 3264512,
+      "peak_rss": 24674304,
+      "vm_bytes": 2487508992,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/i31-tagged-values": {
+      "status": "ok",
+      "sha256": "c6ded4867ca8637d1fb660c144ff6d85ee96cacc5c2a79c634b812210941d7fe",
+      "bytes": 292,
+      "compile": {
+        "med": 509952,
+        "min": 489984,
+        "iqr": 185984,
+        "p95": 826752,
+        "ci95": [
+          489984,
+          861952
+        ],
+        "cv": 0.3371,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1788.32,
+      "inst": {
+        "med": 9984,
+        "min": 6912,
+        "iqr": 4096,
+        "p95": 14592,
+        "ci95": [
+          6912,
+          15104
+        ],
+        "cv": 0.388,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 280064,
+        "min": 278784,
+        "iqr": 4096,
+        "p95": 286284.8,
+        "ci95": [
+          278784,
+          286976
+        ],
+        "cv": 0.0156,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 279424,
+        "min": 242944,
+        "iqr": 7552,
+        "p95": 297331.2,
+        "ci95": [
+          275968,
+          285952
+        ],
+        "cv": 0.0507,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10838319,
+        "min": 10323328,
+        "iqr": 328786,
+        "p95": 10966641.9,
+        "ci95": [
+          10323328,
+          10980900
+        ],
+        "cv": 0.0323,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2207744,
+      "inst_rss_delta": 2396160,
+      "exec_rss_delta": 3575808,
+      "peak_rss": 24985600,
+      "vm_bytes": 2487508992,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/linked-list-reverse-map": {
+      "status": "ok",
+      "sha256": "5d526f05cbc76651c9d43f987e2833fb7c5bf5bc8b17b2724f681d8394c72acc",
+      "bytes": 325,
+      "compile": {
+        "med": 579584,
+        "min": 565248,
+        "iqr": 20736,
+        "p95": 594816,
+        "ci95": [
+          565248,
+          595968
+        ],
+        "cv": 0.0249,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 1826.14,
+      "inst": {
+        "med": 12544,
+        "min": 8960,
+        "iqr": 1984,
+        "p95": 13708.8,
+        "ci95": [
+          8960,
+          13824
+        ],
+        "cv": 0.1784,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 1002752,
+        "min": 964096,
+        "iqr": 16640,
+        "p95": 1008729.6,
+        "ci95": [
+          964096,
+          1009152
+        ],
+        "cv": 0.0209,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 815104,
+        "min": 789248,
+        "iqr": 35200,
+        "p95": 898201.6,
+        "ci95": [
+          796160,
+          835840
+        ],
+        "cv": 0.0449,
+        "launches": 4,
+        "n": 15,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 12104717.5,
+        "min": 11787911,
+        "iqr": 398523,
+        "p95": 12813435.5,
+        "ci95": [
+          11787911,
+          12925064
+        ],
+        "cv": 0.0401,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2203648,
+      "inst_rss_delta": 2236416,
+      "exec_rss_delta": 7692288,
+      "peak_rss": 29102080,
+      "vm_bytes": 2490654720,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/struct-alloc-churn": {
+      "status": "ok",
+      "sha256": "21faf909b33b3533c944fbdcaf710e623944aef0f95e17e6fcb22a39161c5ab6",
+      "bytes": 150,
+      "compile": {
+        "med": 397824,
+        "min": 393984,
+        "iqr": 5504,
+        "p95": 404275.2,
+        "ci95": [
+          393984,
+          404992
+        ],
+        "cv": 0.014,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2715.81,
+      "inst": {
+        "med": 11264,
+        "min": 9984,
+        "iqr": 1024,
+        "p95": 11955.2,
+        "ci95": [
+          9984,
+          12032
+        ],
+        "cv": 0.0933,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 245760,
+        "min": 245760,
+        "iqr": 1152,
+        "p95": 247833.6,
+        "ci95": [
+          245760,
+          248064
+        ],
+        "cv": 0.0054,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 245760,
+        "min": 238080,
+        "iqr": 9984,
+        "p95": 255590.4,
+        "ci95": [
+          239104,
+          249088
+        ],
+        "cv": 0.0269,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10512186,
+        "min": 10197222,
+        "iqr": 246495,
+        "p95": 10672409.4,
+        "ci95": [
+          10197222,
+          10690212
+        ],
+        "cv": 0.0239,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 1781760,
+      "inst_rss_delta": 2039808,
+      "exec_rss_delta": 2691072,
+      "peak_rss": 24100864,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/struct-field-get-set": {
+      "status": "ok",
+      "sha256": "84b374ddaa4083bff0cfd644202ca682d1963e5862825498d93bf45c3b343a37",
+      "bytes": 206,
+      "compile": {
+        "med": 489984,
+        "min": 433920,
+        "iqr": 188544,
+        "p95": 778905.6,
+        "ci95": [
+          433920,
+          811008
+        ],
+        "cv": 0.3518,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2435.65,
+      "inst": {
+        "med": 7936,
+        "min": 7168,
+        "iqr": 1920,
+        "p95": 10700.8,
+        "ci95": [
+          7168,
+          11008
+        ],
+        "cv": 0.2334,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 141312,
+        "min": 140800,
+        "iqr": 640,
+        "p95": 142003.2,
+        "ci95": [
+          140800,
+          142080
+        ],
+        "cv": 0.0046,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 141056,
+        "min": 132864,
+        "iqr": 10816,
+        "p95": 156262.4,
+        "ci95": [
+          134144,
+          145920
+        ],
+        "cv": 0.0565,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10680372,
+        "min": 10310468,
+        "iqr": 294637.5,
+        "p95": 10877805.9,
+        "ci95": [
+          10310468,
+          10899743
+        ],
+        "cv": 0.028,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2297856,
+      "inst_rss_delta": 2293760,
+      "exec_rss_delta": 2879488,
+      "peak_rss": 24289280,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/gc/subtyping-ast-eval": {
+      "status": "ok",
+      "sha256": "4938faf81221689b1d678f0d29430e8f5c2368f000ff35b255f93318804892ff",
+      "bytes": 434,
+      "compile": {
+        "med": 570112,
+        "min": 545792,
+        "iqr": 22784,
+        "p95": 589619.2,
+        "ci95": [
+          545792,
+          590080
+        ],
+        "cv": 0.0317,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 1345.15,
+      "inst": {
+        "med": 9984,
+        "min": 7168,
+        "iqr": 3264,
+        "p95": 13888,
+        "ci95": [
+          7168,
+          12928
+        ],
+        "cv": 0.2881,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 776960,
+        "min": 761856,
+        "iqr": 14080,
+        "p95": 799283.2,
+        "ci95": [
+          761856,
+          803072
+        ],
+        "cv": 0.0201,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 796032,
+        "min": 715008,
+        "iqr": 122240,
+        "p95": 1066508.8,
+        "ci95": [
+          765952,
+          929664
+        ],
+        "cv": 0.1363,
+        "unstable": true,
+        "launches": 6,
+        "n": 22,
+        "warmup": "never_steadies",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 11586101,
+        "min": 10685441,
+        "iqr": 749898,
+        "p95": 12282904.5,
+        "ci95": [
+          10776133.5,
+          12120335
+        ],
+        "cv": 0.0562,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2686976,
+      "inst_rss_delta": 2621440,
+      "exec_rss_delta": 3977216,
+      "peak_rss": 25387008,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-bulk-copy-fill": {
+      "status": "ok",
+      "sha256": "7dc9ba0a974deb281cfbf8f6d65e3e06c5e8d6b8c11c334b1b3a8dfbed218587",
+      "bytes": 146,
+      "compile": {
+        "med": 455936,
+        "min": 427008,
+        "iqr": 50176,
+        "p95": 493926.4,
+        "ci95": [
+          427008,
+          497152
+        ],
+        "cv": 0.0669,
+        "launches": 5,
+        "n": 5
+      },
+      "compile_us_per_kb": 3197.8,
+      "inst": {
+        "med": 24064,
+        "min": 20992,
+        "iqr": 256,
+        "p95": 28160,
+        "ci95": [
+          20992,
+          29184
+        ],
+        "cv": 0.1212,
+        "launches": 5,
+        "n": 5
+      },
+      "first": {
+        "med": 240128,
+        "min": 231168,
+        "iqr": 8704,
+        "p95": 246988.8,
+        "ci95": [
+          231168,
+          247808
+        ],
+        "cv": 0.0277,
+        "launches": 5,
+        "n": 5
+      },
+      "steady": {
+        "med": 201600,
+        "min": 184064,
+        "iqr": 16448,
+        "p95": 223590.4,
+        "ci95": [
+          197120,
+          215040
+        ],
+        "cv": 0.0598,
+        "launches": 5,
+        "n": 18,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10367664,
+        "min": 10199372,
+        "iqr": 418449,
+        "p95": 11192760.8,
+        "ci95": [
+          10199372,
+          11315728
+        ],
+        "cv": 0.0432,
+        "launches": 5,
+        "n": 5
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2572288,
+      "inst_rss_delta": 2535424,
+      "exec_rss_delta": 3686400,
+      "peak_rss": 25096192,
+      "vm_bytes": 2486792192,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-hash-table": {
+      "status": "ok",
+      "sha256": "6375c8720a5b50f2f4c727b9befb04e268837b39b186cdd12a5f08567c7dfb2c",
+      "bytes": 357,
+      "compile": {
+        "med": 489984,
+        "min": 482304,
+        "iqr": 10240,
+        "p95": 501452.8,
+        "ci95": [
+          482304,
+          502016
+        ],
+        "cv": 0.0163,
+        "launches": 5,
+        "n": 5
+      },
+      "compile_us_per_kb": 1405.44,
+      "inst": {
+        "med": 33024,
+        "min": 22016,
+        "iqr": 10752,
+        "p95": 34662.4,
+        "ci95": [
+          22016,
+          35072
+        ],
+        "cv": 0.2197,
+        "unstable": true,
+        "launches": 5,
+        "n": 5
+      },
+      "first": {
+        "med": 210176,
+        "min": 206080,
+        "iqr": 8192,
+        "p95": 216883.2,
+        "ci95": [
+          206080,
+          217088
+        ],
+        "cv": 0.0232,
+        "launches": 5,
+        "n": 5
+      },
+      "steady": {
+        "med": 195840,
+        "min": 174080,
+        "iqr": 20864,
+        "p95": 210060.8,
+        "ci95": [
+          184832,
+          199936
+        ],
+        "cv": 0.0641,
+        "launches": 5,
+        "n": 22,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10002069,
+        "min": 9784419,
+        "iqr": 212724,
+        "p95": 10076434,
+        "ci95": [
+          9784419,
+          10088687
+        ],
+        "cv": 0.0136,
+        "launches": 5,
+        "n": 5
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2842624,
+      "inst_rss_delta": 2818048,
+      "exec_rss_delta": 3715072,
+      "peak_rss": 25124864,
+      "vm_bytes": 2486661120,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-random-gather": {
+      "status": "ok",
+      "sha256": "c093d0c23979b8c17758bfe56d32f4c7ea05573076fa869df25083ea3af30f7b",
+      "bytes": 221,
+      "compile": {
+        "med": 512000,
+        "min": 486656,
+        "iqr": 32256,
+        "p95": 547251.2,
+        "ci95": [
+          486656,
+          551168
+        ],
+        "cv": 0.0629,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2372.34,
+      "inst": {
+        "med": 34048,
+        "min": 22016,
+        "iqr": 8576,
+        "p95": 38656,
+        "ci95": [
+          22016,
+          39168
+        ],
+        "cv": 0.2774,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 323072,
+        "min": 317952,
+        "iqr": 4608,
+        "p95": 326758.4,
+        "ci95": [
+          317952,
+          327168
+        ],
+        "cv": 0.0143,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 252928,
+        "min": 235264,
+        "iqr": 18816,
+        "p95": 266368,
+        "ci95": [
+          237056,
+          260864
+        ],
+        "cv": 0.0465,
+        "launches": 3,
+        "n": 11,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10573666,
+        "min": 10165131,
+        "iqr": 205720.5,
+        "p95": 10576281.4,
+        "ci95": [
+          10165131,
+          10576572
+        ],
+        "cv": 0.0227,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2674688,
+      "inst_rss_delta": 2691072,
+      "exec_rss_delta": 3739648,
+      "peak_rss": 25149440,
+      "vm_bytes": 2486792192,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-sequential-sum": {
+      "status": "ok",
+      "sha256": "444b3fa3bb1b6864bcde1862a252107ad843385c16698bc319d5ea5c434e6077",
+      "bytes": 200,
+      "compile": {
+        "med": 502272,
+        "min": 486656,
+        "iqr": 21120,
+        "p95": 526233.6,
+        "ci95": [
+          486656,
+          528896
+        ],
+        "cv": 0.0422,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2571.63,
+      "inst": {
+        "med": 28160,
+        "min": 23808,
+        "iqr": 6656,
+        "p95": 36224,
+        "ci95": [
+          23808,
+          37120
+        ],
+        "cv": 0.2286,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 354048,
+        "min": 352256,
+        "iqr": 5376,
+        "p95": 362112,
+        "ci95": [
+          352256,
+          363008
+        ],
+        "cv": 0.0162,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 286080,
+        "min": 272896,
+        "iqr": 16640,
+        "p95": 301312,
+        "ci95": [
+          279040,
+          298496
+        ],
+        "cv": 0.0371,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10766527,
+        "min": 10452710,
+        "iqr": 180191.5,
+        "p95": 10808436.4,
+        "ci95": [
+          10452710,
+          10813093
+        ],
+        "cv": 0.0184,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2543616,
+      "inst_rss_delta": 2355200,
+      "exec_rss_delta": 3682304,
+      "peak_rss": 25092096,
+      "vm_bytes": 2486792192,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-shellsort": {
+      "status": "ok",
+      "sha256": "5f6778c9c155516ba1ecab09ffc926346cdbdf0aecf707a5874fddfa63f2e2f8",
+      "bytes": 358,
+      "compile": {
+        "med": 521984,
+        "min": 516096,
+        "iqr": 4096,
+        "p95": 524057.6,
+        "ci95": [
+          516096,
+          524288
+        ],
+        "cv": 0.0081,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1493.05,
+      "inst": {
+        "med": 27136,
+        "min": 22016,
+        "iqr": 7552,
+        "p95": 36121.6,
+        "ci95": [
+          22016,
+          37120
+        ],
+        "cv": 0.2671,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 782080,
+        "min": 781056,
+        "iqr": 43008,
+        "p95": 858572.8,
+        "ci95": [
+          781056,
+          867072
+        ],
+        "cv": 0.0609,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 763904,
+        "min": 749056,
+        "iqr": 19584,
+        "p95": 785024,
+        "ci95": [
+          755968,
+          782080
+        ],
+        "cv": 0.0166,
+        "launches": 3,
+        "n": 11,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10729059,
+        "min": 10645302,
+        "iqr": 59695,
+        "p95": 10761128.7,
+        "ci95": [
+          10645302,
+          10764692
+        ],
+        "cv": 0.0057,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2740224,
+      "inst_rss_delta": 2535424,
+      "exec_rss_delta": 3710976,
+      "peak_rss": 25120768,
+      "vm_bytes": 2486595584,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/table64-indirect-dispatch": {
+      "status": "ok",
+      "sha256": "d94f345fe922901b95a9769ad48a415d6f4c8185278ffe3c1975d38094c1a8d2",
+      "bytes": 204,
+      "compile": {
+        "med": 489984,
+        "min": 419072,
+        "iqr": 70912,
+        "p95": 553804.8,
+        "ci95": [
+          419072,
+          560896
+        ],
+        "cv": 0.1447,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2459.53,
+      "inst": {
+        "med": 13824,
+        "min": 11776,
+        "iqr": 8192,
+        "p95": 26726.4,
+        "ci95": [
+          11776,
+          28160
+        ],
+        "cv": 0.4982,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 507136,
+        "min": 502016,
+        "iqr": 4608,
+        "p95": 510822.4,
+        "ci95": [
+          502016,
+          511232
+        ],
+        "cv": 0.0091,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 507136,
+        "min": 489984,
+        "iqr": 18048,
+        "p95": 525900.8,
+        "ci95": [
+          497920,
+          520960
+        ],
+        "cv": 0.0235,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 11717046,
+        "min": 10605721,
+        "iqr": 763860.5,
+        "p95": 12091802.4,
+        "ci95": [
+          10605721,
+          12133442
+        ],
+        "cv": 0.0688,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2482176,
+      "inst_rss_delta": 2306048,
+      "exec_rss_delta": 3354624,
+      "peak_rss": 24764416,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-memory/cross-mem-bulk-copy": {
+      "status": "ok",
+      "sha256": "c282af17a682f478217c7aed26288281761c5b4dcbff6af9cbcc93f5dcae688e",
+      "bytes": 203,
+      "compile": {
+        "med": 401920,
+        "min": 369152,
+        "iqr": 22400,
+        "p95": 412748.8,
+        "ci95": [
+          369152,
+          413952
+        ],
+        "cv": 0.0587,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2027.42,
+      "inst": {
+        "med": 24320,
+        "min": 20992,
+        "iqr": 5504,
+        "p95": 31232,
+        "ci95": [
+          20992,
+          32000
+        ],
+        "cv": 0.2191,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 503040,
+        "min": 489984,
+        "iqr": 11008,
+        "p95": 511104,
+        "ci95": [
+          489984,
+          512000
+        ],
+        "cv": 0.0221,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 404992,
+        "min": 397056,
+        "iqr": 14848,
+        "p95": 416921.6,
+        "ci95": [
+          401664,
+          416768
+        ],
+        "cv": 0.02,
+        "launches": 3,
+        "n": 9,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9703800,
+        "min": 9284004,
+        "iqr": 310998,
+        "p95": 9885780,
+        "ci95": [
+          9284004,
+          9906000
+        ],
+        "cv": 0.0329,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 1994752,
+      "inst_rss_delta": 2367488,
+      "exec_rss_delta": 3059712,
+      "peak_rss": 24469504,
+      "vm_bytes": 11143643136,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-memory/dual-mem-stream-filter": {
+      "status": "ok",
+      "sha256": "2e04e3dca4a1892846f36ca08accc8c0f98615bbbea8b843df9a371a7fd76a3a",
+      "bytes": 268,
+      "compile": {
+        "med": 416512,
+        "min": 400128,
+        "iqr": 12096,
+        "p95": 436928,
+        "ci95": [
+          405120,
+          433024
+        ],
+        "cv": 0.0332,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1591.45,
+      "inst": {
+        "med": 20992,
+        "min": 16128,
+        "iqr": 9536,
+        "p95": 32320,
+        "ci95": [
+          17152,
+          31616
+        ],
+        "cv": 0.2934,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 374016,
+        "min": 368896,
+        "iqr": 33024,
+        "p95": 405606.4,
+        "ci95": [
+          368896,
+          406016
+        ],
+        "cv": 0.0483,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 368640,
+        "min": 325120,
+        "iqr": 34240,
+        "p95": 415078.4,
+        "ci95": [
+          353536,
+          403968
+        ],
+        "cv": 0.0746,
+        "launches": 6,
+        "n": 24,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9251737,
+        "min": 9154735,
+        "iqr": 285831.75,
+        "p95": 9600591,
+        "ci95": [
+          9178882,
+          9589666
+        ],
+        "cv": 0.0212,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 1941504,
+      "inst_rss_delta": 2449408,
+      "exec_rss_delta": 3014656,
+      "peak_rss": 24424448,
+      "vm_bytes": 11143643136,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-memory/mem-sandbox-checksum": {
+      "status": "ok",
+      "sha256": "f263e3fc8650fead773149b7899150ffe5c719604ad0f17a5f565c47fe9cbf3c",
+      "bytes": 269,
+      "compile": {
+        "med": 382976,
+        "min": 381952,
+        "iqr": 8448,
+        "p95": 397260.8,
+        "ci95": [
+          381952,
+          398848
+        ],
+        "cv": 0.0244,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1457.87,
+      "inst": {
+        "med": 15872,
+        "min": 14848,
+        "iqr": 640,
+        "p95": 16102.4,
+        "ci95": [
+          14848,
+          16128
+        ],
+        "cv": 0.0434,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 268032,
+        "min": 267008,
+        "iqr": 2432,
+        "p95": 271488,
+        "ci95": [
+          267008,
+          271872
+        ],
+        "cv": 0.0095,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 267008,
+        "min": 257792,
+        "iqr": 10624,
+        "p95": 278105.6,
+        "ci95": [
+          259072,
+          271872
+        ],
+        "cv": 0.0271,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9022160,
+        "min": 8723533,
+        "iqr": 216005,
+        "p95": 9142204.7,
+        "ci95": [
+          8723533,
+          9155543
+        ],
+        "cv": 0.0247,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2097152,
+      "inst_rss_delta": 2322432,
+      "exec_rss_delta": 3092480,
+      "peak_rss": 24502272,
+      "vm_bytes": 11143643136,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-memory/quad-mem-interleaved-access": {
+      "status": "ok",
+      "sha256": "6ea646c1238d913950a9b20133ed2780cd75f564970343f1d7d6a2643a30b3e7",
+      "bytes": 320,
+      "compile": {
+        "med": 404992,
+        "min": 393984,
+        "iqr": 16512,
+        "p95": 424806.4,
+        "ci95": [
+          393984,
+          427008
+        ],
+        "cv": 0.0411,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1295.97,
+      "inst": {
+        "med": 24832,
+        "min": 22016,
+        "iqr": 2432,
+        "p95": 26675.2,
+        "ci95": [
+          22016,
+          26880
+        ],
+        "cv": 0.0994,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 509184,
+        "min": 504832,
+        "iqr": 3072,
+        "p95": 510796.8,
+        "ci95": [
+          504832,
+          510976
+        ],
+        "cv": 0.0062,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 504832,
+        "min": 491008,
+        "iqr": 16256,
+        "p95": 516608,
+        "ci95": [
+          492755.2,
+          510976
+        ],
+        "cv": 0.0195,
+        "launches": 3,
+        "n": 11,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9255946,
+        "min": 9030880,
+        "iqr": 273747,
+        "p95": 9546131.2,
+        "ci95": [
+          9030880,
+          9578374
+        ],
+        "cv": 0.0296,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2224128,
+      "inst_rss_delta": 1978368,
+      "exec_rss_delta": 2863104,
+      "peak_rss": 24272896,
+      "vm_bytes": 19800825856,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-memory/triple-mem-soa-join": {
+      "status": "ok",
+      "sha256": "d6492425d4a897abc4c98188ce47cd0591fbc6f57524d9dd9375640f7bd68863",
+      "bytes": 288,
+      "compile": {
+        "med": 379136,
+        "min": 377856,
+        "iqr": 5504,
+        "p95": 387891.2,
+        "ci95": [
+          377856,
+          388864
+        ],
+        "cv": 0.0158,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1348.04,
+      "inst": {
+        "med": 22784,
+        "min": 20992,
+        "iqr": 7040,
+        "p95": 33843.2,
+        "ci95": [
+          20992,
+          35072
+        ],
+        "cv": 0.2916,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 337920,
+        "min": 332800,
+        "iqr": 4608,
+        "p95": 341606.4,
+        "ci95": [
+          332800,
+          342016
+        ],
+        "cv": 0.0137,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 326912,
+        "min": 306176,
+        "iqr": 22784,
+        "p95": 339558.4,
+        "ci95": [
+          313088,
+          337920
+        ],
+        "cv": 0.039,
+        "launches": 3,
+        "n": 13,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 8900132,
+        "min": 8871171,
+        "iqr": 146686.5,
+        "p95": 9138102.8,
+        "ci95": [
+          8871171,
+          9164544
+        ],
+        "cv": 0.018,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2007040,
+      "inst_rss_delta": 2121728,
+      "exec_rss_delta": 2940928,
+      "peak_rss": 24350720,
+      "vm_bytes": 15472234496,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/block-if-multi-select": {
+      "status": "ok",
+      "sha256": "c9c40371bb90ab8ebc35d5df741678d316c74ad15278a89512c55d95305f4e4b",
+      "bytes": 182,
+      "compile": {
+        "med": 303872,
+        "min": 302848,
+        "iqr": 29056,
+        "p95": 355251.2,
+        "ci95": [
+          302848,
+          360960
+        ],
+        "cv": 0.1031,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1709.7,
+      "inst": {
+        "med": 5888,
+        "min": 5632,
+        "iqr": 1664,
+        "p95": 8652.8,
+        "ci95": [
+          5632,
+          8960
+        ],
+        "cv": 0.2713,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 205824,
+        "min": 202752,
+        "iqr": 1664,
+        "p95": 206054.4,
+        "ci95": [
+          202752,
+          206080
+        ],
+        "cv": 0.009,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 205952,
+        "min": 198144,
+        "iqr": 6976,
+        "p95": 351603.2,
+        "ci95": [
+          199168,
+          207104
+        ],
+        "cv": 0.3905,
+        "unstable": true,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9098431,
+        "min": 8732162,
+        "iqr": 385104,
+        "p95": 9461976.1,
+        "ci95": [
+          8732162,
+          9502370
+        ],
+        "cv": 0.0423,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 1855488,
+      "inst_rss_delta": 2076672,
+      "exec_rss_delta": 2596864,
+      "peak_rss": 24006656,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/complex-fft-butterfly": {
+      "status": "ok",
+      "sha256": "3473a7a48cfde7e6e916841b0f12d20b7154f83ff83f3499b82682eb8dc28642",
+      "bytes": 415,
+      "compile": {
+        "med": 439040,
+        "min": 409856,
+        "iqr": 14592,
+        "p95": 439040,
+        "ci95": [
+          409856,
+          439040
+        ],
+        "cv": 0.0392,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1083.32,
+      "inst": {
+        "med": 8192,
+        "min": 7936,
+        "iqr": 1536,
+        "p95": 10726.4,
+        "ci95": [
+          7936,
+          11008
+        ],
+        "cv": 0.1884,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 2885888,
+        "min": 2852608,
+        "iqr": 21120,
+        "p95": 2893952,
+        "ci95": [
+          2852608,
+          2894848
+        ],
+        "cv": 0.0077,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 2864128,
+        "min": 2842880,
+        "iqr": 33280,
+        "p95": 2898380.8,
+        "ci95": [
+          2844928,
+          2894848
+        ],
+        "cv": 0.0075,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 12094837,
+        "min": 11884029,
+        "iqr": 201991,
+        "p95": 12268693.6,
+        "ci95": [
+          11884029,
+          12288011
+        ],
+        "cv": 0.0167,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2523136,
+      "inst_rss_delta": 2506752,
+      "exec_rss_delta": 3330048,
+      "peak_rss": 24739840,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/divmod-pair-calls": {
+      "status": "ok",
+      "sha256": "7e2fa450f2e57facdee82586499a31596e18acd775b2e7dc09142fed30105365",
+      "bytes": 219,
+      "compile": {
+        "med": 421120,
+        "min": 408064,
+        "iqr": 262016,
+        "p95": 880998.4,
+        "ci95": [
+          408064,
+          932096
+        ],
+        "cv": 0.509,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1969.07,
+      "inst": {
+        "med": 7168,
+        "min": 5888,
+        "iqr": 1408,
+        "p95": 8550.4,
+        "ci95": [
+          5888,
+          8704
+        ],
+        "cv": 0.1944,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1109248,
+        "min": 1092864,
+        "iqr": 24064,
+        "p95": 1137817.6,
+        "ci95": [
+          1092864,
+          1140992
+        ],
+        "cv": 0.022,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1109248,
+        "min": 1092864,
+        "iqr": 12800,
+        "p95": 1132492.8,
+        "ci95": [
+          1097728,
+          1119744
+        ],
+        "cv": 0.0131,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10666154,
+        "min": 10089759,
+        "iqr": 352625.5,
+        "p95": 10782124.4,
+        "ci95": [
+          10089759,
+          10795010
+        ],
+        "cv": 0.0357,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2629632,
+      "inst_rss_delta": 2682880,
+      "exec_rss_delta": 3428352,
+      "peak_rss": 24838144,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/extended-gcd-triple": {
+      "status": "ok",
+      "sha256": "1cf69b3da29e50a99f2fa66d24438696a819be1a4224e18bf5068c175da2521a",
+      "bytes": 245,
+      "compile": {
+        "med": 486144,
+        "min": 460032,
+        "iqr": 62464,
+        "p95": 575078.4,
+        "ci95": [
+          460032,
+          584960
+        ],
+        "cv": 0.1291,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2031.88,
+      "inst": {
+        "med": 8192,
+        "min": 6144,
+        "iqr": 11904,
+        "p95": 27776,
+        "ci95": [
+          6144,
+          29952
+        ],
+        "cv": 0.8938,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1272064,
+        "min": 1268992,
+        "iqr": 4992,
+        "p95": 1278284.8,
+        "ci95": [
+          1268992,
+          1278976
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1280000,
+        "min": 1268992,
+        "iqr": 16640,
+        "p95": 1306521.6,
+        "ci95": [
+          1272064,
+          1304064
+        ],
+        "cv": 0.0107,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 11491123,
+        "min": 10808299,
+        "iqr": 566805.5,
+        "p95": 11896831.3,
+        "ci95": [
+          10808299,
+          11941910
+        ],
+        "cv": 0.05,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2916352,
+      "inst_rss_delta": 2727936,
+      "exec_rss_delta": 3403776,
+      "peak_rss": 24813568,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/loop-carried-fib-matrix": {
+      "status": "ok",
+      "sha256": "d30e6ae0e56fc2011d093d3e0373bd1c7256e34fa79b1df360614d36549bd397",
+      "bytes": 149,
+      "compile": {
+        "med": 376064,
+        "min": 366848,
+        "iqr": 14080,
+        "p95": 393113.6,
+        "ci95": [
+          366848,
+          395008
+        ],
+        "cv": 0.0379,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2584.49,
+      "inst": {
+        "med": 7168,
+        "min": 6144,
+        "iqr": 512,
+        "p95": 7168,
+        "ci95": [
+          6144,
+          7168
+        ],
+        "cv": 0.0866,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 188928,
+        "min": 187904,
+        "iqr": 8960,
+        "p95": 204134.4,
+        "ci95": [
+          187904,
+          205824
+        ],
+        "cv": 0.0518,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 188928,
+        "min": 181760,
+        "iqr": 5824,
+        "p95": 197376,
+        "ci95": [
+          183552,
+          190976
+        ],
+        "cv": 0.0304,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9221738,
+        "min": 9019557,
+        "iqr": 255933,
+        "p95": 9500454.5,
+        "ci95": [
+          9019557,
+          9531423
+        ],
+        "cv": 0.0278,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2252800,
+      "inst_rss_delta": 2170880,
+      "exec_rss_delta": 3145728,
+      "peak_rss": 24555520,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/counter-hot-loop": {
+      "status": "ok",
+      "sha256": "9f33550b6af750d775eab7e015b9f5ce70d577b0472046f677ee024b0d159b22",
+      "bytes": 267,
+      "compile": {
+        "med": 407168,
+        "min": 376064,
+        "iqr": 577600,
+        "p95": 2304652.8,
+        "ci95": [
+          376064,
+          2638080
+        ],
+        "cv": 1.171,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 1561.57,
+      "inst": {
+        "med": 16000,
+        "min": 13824,
+        "iqr": 3072,
+        "p95": 18892.8,
+        "ci95": [
+          13824,
+          19200
+        ],
+        "cv": 0.148,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 556160,
+        "min": 518912,
+        "iqr": 106048,
+        "p95": 701952,
+        "ci95": [
+          518912,
+          721152
+        ],
+        "cv": 0.1621,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 523136,
+        "min": 500224,
+        "iqr": 25152,
+        "p95": 562752,
+        "ci95": [
+          514048,
+          555008
+        ],
+        "cv": 0.0408,
+        "launches": 4,
+        "n": 14,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9745066,
+        "min": 9454763,
+        "iqr": 760723.5,
+        "p95": 11319226.1,
+        "ci95": [
+          9454763,
+          11569727
+        ],
+        "cv": 0.0966,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2342912,
+      "inst_rss_delta": 2355200,
+      "exec_rss_delta": 3080192,
+      "peak_rss": 24489984,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/fp-pid-controller": {
+      "status": "ok",
+      "sha256": "8239bd0f387a9e5eb88b031a588f0970033d7e09ea25d1901ce0277eeb175873",
+      "bytes": 458,
+      "compile": {
+        "med": 468992,
+        "min": 383232,
+        "iqr": 121472,
+        "p95": 610457.6,
+        "ci95": [
+          383232,
+          626176
+        ],
+        "cv": 0.25,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1048.58,
+      "inst": {
+        "med": 22016,
+        "min": 17152,
+        "iqr": 5504,
+        "p95": 27545.6,
+        "ci95": [
+          17152,
+          28160
+        ],
+        "cv": 0.2458,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 2761984,
+        "min": 2748160,
+        "iqr": 41472,
+        "p95": 2824192,
+        "ci95": [
+          2748160,
+          2831104
+        ],
+        "cv": 0.016,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 2759168,
+        "min": 2714112,
+        "iqr": 13824,
+        "p95": 2805504,
+        "ci95": [
+          2716160,
+          2767104
+        ],
+        "cv": 0.0123,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 12272635,
+        "min": 11773303,
+        "iqr": 346137.5,
+        "p95": 12446283.7,
+        "ci95": [
+          11773303,
+          12465578
+        ],
+        "cv": 0.0294,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2248704,
+      "inst_rss_delta": 2461696,
+      "exec_rss_delta": 3186688,
+      "peak_rss": 24596480,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/lexer-cursor-state": {
+      "status": "ok",
+      "sha256": "775f30a13046ab9a002d23dd44960db2c99601a5e319ea804f75f58d22bb791c",
+      "bytes": 482,
+      "compile": {
+        "med": 489984,
+        "min": 475904,
+        "iqr": 46848,
+        "p95": 546918.4,
+        "ci95": [
+          475904,
+          550912
+        ],
+        "cv": 0.0646,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 1040.96,
+      "inst": {
+        "med": 23680,
+        "min": 19968,
+        "iqr": 3456,
+        "p95": 28032,
+        "ci95": [
+          20480,
+          27136
+        ],
+        "cv": 0.1351,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 427520,
+        "min": 422912,
+        "iqr": 7744,
+        "p95": 434944,
+        "ci95": [
+          423552,
+          434688
+        ],
+        "cv": 0.0119,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 417792,
+        "min": 374016,
+        "iqr": 43520,
+        "p95": 595712,
+        "ci95": [
+          386048,
+          431104
+        ],
+        "cv": 0.1532,
+        "unstable": true,
+        "launches": 6,
+        "n": 23,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9747573.5,
+        "min": 9539360,
+        "iqr": 477634.5,
+        "p95": 10108014.5,
+        "ci95": [
+          9557746,
+          10107670
+        ],
+        "cv": 0.0275,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2469888,
+      "inst_rss_delta": 2326528,
+      "exec_rss_delta": 3428352,
+      "peak_rss": 24838144,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/xorshift-prng-state": {
+      "status": "ok",
+      "sha256": "6eb601c45dcb0aae388036a88d6805fc5d777743f8c00de2197d13cfdab1dfe2",
+      "bytes": 258,
+      "compile": {
+        "med": 364032,
+        "min": 331264,
+        "iqr": 13440,
+        "p95": 404736,
+        "ci95": [
+          344192,
+          393472
+        ],
+        "cv": 0.0759,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1444.84,
+      "inst": {
+        "med": 19840,
+        "min": 15104,
+        "iqr": 15680,
+        "p95": 39424,
+        "ci95": [
+          15488,
+          37888
+        ],
+        "cv": 0.4492,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 556032,
+        "min": 521984,
+        "iqr": 33792,
+        "p95": 564787.2,
+        "ci95": [
+          521984,
+          564992
+        ],
+        "cv": 0.0365,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 514048,
+        "min": 470016,
+        "iqr": 61376,
+        "p95": 583488,
+        "ci95": [
+          475904,
+          542208
+        ],
+        "cv": 0.0748,
+        "launches": 6,
+        "n": 24,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10038033,
+        "min": 9402890,
+        "iqr": 622942.25,
+        "p95": 10334603.5,
+        "ci95": [
+          9493234.5,
+          10319317
+        ],
+        "cv": 0.0401,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2318336,
+      "inst_rss_delta": 2162688,
+      "exec_rss_delta": 3108864,
+      "peak_rss": 24518656,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/externref-slot-ring": {
+      "status": "ok",
+      "sha256": "74bd2f2371fe5d62db564e625a4dbdc93f98200f1667f3e1356ee54fe1373fd7",
+      "bytes": 166,
+      "compile": {
+        "med": 347904,
+        "min": 343808,
+        "iqr": 2560,
+        "p95": 348825.6,
+        "ci95": [
+          343808,
+          348928
+        ],
+        "cv": 0.0078,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2146.11,
+      "inst": {
+        "med": 18176,
+        "min": 15872,
+        "iqr": 1408,
+        "p95": 18636.8,
+        "ci95": [
+          15872,
+          18688
+        ],
+        "cv": 0.0853,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1790976,
+        "min": 1790976,
+        "iqr": 11520,
+        "p95": 1811712,
+        "ci95": [
+          1790976,
+          1814016
+        ],
+        "cv": 0.0074,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1790976,
+        "min": 1786112,
+        "iqr": 4864,
+        "p95": 1805926.4,
+        "ci95": [
+          1787136,
+          1793792
+        ],
+        "cv": 0.0047,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10665927,
+        "min": 10479993,
+        "iqr": 313319.5,
+        "p95": 11062561.5,
+        "ci95": [
+          10479993,
+          11106632
+        ],
+        "cv": 0.0299,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2465792,
+      "inst_rss_delta": 2560000,
+      "exec_rss_delta": 3284992,
+      "peak_rss": 24694784,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/funcref-select-pipeline": {
+      "status": "ok",
+      "sha256": "ed8a0f4e482ac35e8cce69a08c86be36d36d3bbfd04b8a4469f54f27e5470612",
+      "bytes": 239,
+      "compile": {
+        "med": 460032,
+        "min": 454144,
+        "iqr": 32384,
+        "p95": 513024,
+        "ci95": [
+          454144,
+          518912
+        ],
+        "cv": 0.075,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1971.02,
+      "inst": {
+        "med": 12800,
+        "min": 12032,
+        "iqr": 1408,
+        "p95": 14643.2,
+        "ci95": [
+          12032,
+          14848
+        ],
+        "cv": 0.1101,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 4921856,
+        "min": 4822016,
+        "iqr": 144512,
+        "p95": 5092121.6,
+        "ci95": [
+          4822016,
+          5111040
+        ],
+        "cv": 0.0296,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 4752256,
+        "min": 4727040,
+        "iqr": 55232,
+        "p95": 4876928,
+        "ci95": [
+          4728064,
+          4822016
+        ],
+        "cv": 0.0129,
+        "launches": 3,
+        "n": 10,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 14918566,
+        "min": 14454952,
+        "iqr": 559282.5,
+        "p95": 15508021.9,
+        "ci95": [
+          14454952,
+          15573517
+        ],
+        "cv": 0.0375,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2457600,
+      "inst_rss_delta": 2330624,
+      "exec_rss_delta": 3395584,
+      "peak_rss": 24805376,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/multi-table-call-indirect": {
+      "status": "ok",
+      "sha256": "f5993c26af2395e4d3f3462707005e8aa94927ffe0deda663ea63359a30ab4a5",
+      "bytes": 395,
+      "compile": {
+        "med": 448768,
+        "min": 435968,
+        "iqr": 17920,
+        "p95": 469504,
+        "ci95": [
+          435968,
+          471808
+        ],
+        "cv": 0.0402,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1163.39,
+      "inst": {
+        "med": 14080,
+        "min": 13056,
+        "iqr": 896,
+        "p95": 14771.2,
+        "ci95": [
+          13056,
+          14848
+        ],
+        "cv": 0.0642,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1273088,
+        "min": 1263104,
+        "iqr": 10496,
+        "p95": 1282995.2,
+        "ci95": [
+          1263104,
+          1284096
+        ],
+        "cv": 0.0082,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1284096,
+        "min": 1262080,
+        "iqr": 18944,
+        "p95": 1296998.4,
+        "ci95": [
+          1263104,
+          1294080
+        ],
+        "cv": 0.0107,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10473689,
+        "min": 10462228,
+        "iqr": 152484,
+        "p95": 10737845.3,
+        "ci95": [
+          10462228,
+          10767196
+        ],
+        "cv": 0.0164,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2457600,
+      "inst_rss_delta": 2428928,
+      "exec_rss_delta": 3166208,
+      "peak_rss": 24576000,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/table-get-set-churn": {
+      "status": "ok",
+      "sha256": "5dce9fdb12568d0c0ff5bcd1c6df85f3a6449d2c0461418b81386565f913c299",
+      "bytes": 229,
+      "compile": {
+        "med": 420096,
+        "min": 393984,
+        "iqr": 28032,
+        "p95": 447052.8,
+        "ci95": [
+          393984,
+          450048
+        ],
+        "cv": 0.0666,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1878.51,
+      "inst": {
+        "med": 12800,
+        "min": 9984,
+        "iqr": 1536,
+        "p95": 13030.4,
+        "ci95": [
+          9984,
+          13056
+        ],
+        "cv": 0.1427,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1817088,
+        "min": 1716992,
+        "iqr": 84992,
+        "p95": 1879987.2,
+        "ci95": [
+          1716992,
+          1886976
+        ],
+        "cv": 0.0473,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1564032,
+        "min": 1536000,
+        "iqr": 35584,
+        "p95": 1623961.6,
+        "ci95": [
+          1547008,
+          1596928
+        ],
+        "cv": 0.0205,
+        "launches": 3,
+        "n": 10,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 11180701,
+        "min": 10790526,
+        "iqr": 471850.5,
+        "p95": 11678874.4,
+        "ci95": [
+          10790526,
+          11734227
+        ],
+        "cv": 0.0422,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2359296,
+      "inst_rss_delta": 2560000,
+      "exec_rss_delta": 3198976,
+      "peak_rss": 24608768,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/table-grow-dynamic-dispatch": {
+      "status": "ok",
+      "sha256": "a9d514195c7da57416e79689b674a2dbd1db95fab43f76f8049ef8a3a64d7562",
+      "bytes": 227,
+      "compile": {
+        "med": 406784,
+        "min": 401152,
+        "iqr": 2816,
+        "p95": 406784,
+        "ci95": [
+          401152,
+          406784
+        ],
+        "cv": 0.008,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1835.01,
+      "inst": {
+        "med": 13056,
+        "min": 9984,
+        "iqr": 1920,
+        "p95": 13747.2,
+        "ci95": [
+          9984,
+          13824
+        ],
+        "cv": 0.1654,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1081088,
+        "min": 1075200,
+        "iqr": 10496,
+        "p95": 1094681.6,
+        "ci95": [
+          1075200,
+          1096192
+        ],
+        "cv": 0.01,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1086976,
+        "min": 1073152,
+        "iqr": 20992,
+        "p95": 1801574.4,
+        "ci95": [
+          1074944,
+          1128960
+        ],
+        "cv": 0.3184,
+        "unstable": true,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10085660,
+        "min": 10016351,
+        "iqr": 197096.5,
+        "p95": 10378055.6,
+        "ci95": [
+          10016351,
+          10410544
+        ],
+        "cv": 0.0207,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2273280,
+      "inst_rss_delta": 2297856,
+      "exec_rss_delta": 3227648,
+      "peak_rss": 24637440,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/f32x4-fma-gemm": {
+      "status": "ok",
+      "sha256": "9ce532ff4b016c9fc2f4b9fcf91704b0c5a20549553d99d496c03849774b3cfc",
+      "bytes": 418,
+      "compile": {
+        "med": 474112,
+        "min": 450816,
+        "iqr": 17152,
+        "p95": 484019.2,
+        "ci95": [
+          450816,
+          485120
+        ],
+        "cv": 0.0373,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1161.46,
+      "inst": {
+        "med": 13056,
+        "min": 12032,
+        "iqr": 1408,
+        "p95": 14668.8,
+        "ci95": [
+          12032,
+          14848
+        ],
+        "cv": 0.1071,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 161024,
+        "min": 161024,
+        "iqr": 1536,
+        "p95": 163788.8,
+        "ci95": [
+          161024,
+          164096
+        ],
+        "cv": 0.0109,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 159232,
+        "min": 148992,
+        "iqr": 12032,
+        "p95": 169881.6,
+        "ci95": [
+          150016,
+          164096
+        ],
+        "cv": 0.0487,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9116822,
+        "min": 9103239,
+        "iqr": 30681,
+        "p95": 9159823.1,
+        "ci95": [
+          9103239,
+          9164601
+        ],
+        "cv": 0.0035,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2727936,
+      "inst_rss_delta": 2723840,
+      "exec_rss_delta": 3411968,
+      "peak_rss": 24821760,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/f32x4-relaxed-minmax-clamp": {
+      "status": "ok",
+      "sha256": "a24d486ed122a5ae97d91d9b1be83b3441266d2f60f83e0c831520e9904d7545",
+      "bytes": 329,
+      "compile": {
+        "med": 508928,
+        "min": 496128,
+        "iqr": 11584,
+        "p95": 522227.2,
+        "ci95": [
+          496128,
+          524032
+        ],
+        "cv": 0.0229,
+        "launches": 4,
+        "n": 4,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 1584.02,
+      "inst": {
+        "med": 17152,
+        "min": 16128,
+        "iqr": 3072,
+        "p95": 20787.2,
+        "ci95": [
+          16128,
+          20992
+        ],
+        "cv": 0.1164,
+        "launches": 5,
+        "n": 5
+      },
+      "first": {
+        "med": 89088,
+        "min": 88832,
+        "iqr": 320,
+        "p95": 89958.4,
+        "ci95": [
+          88832,
+          90112
+        ],
+        "cv": 0.0064,
+        "launches": 4,
+        "n": 4,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 85888,
+        "min": 76288,
+        "iqr": 8576,
+        "p95": 99955.2,
+        "ci95": [
+          82176,
+          89856
+        ],
+        "cv": 0.085,
+        "launches": 5,
+        "n": 20,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10419446.5,
+        "min": 10095221,
+        "iqr": 286506.75,
+        "p95": 10544686.1,
+        "ci95": [
+          10095221,
+          10546349
+        ],
+        "cv": 0.0207,
+        "launches": 4,
+        "n": 4,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 1089536,
+      "inst_rss_delta": 2441216,
+      "exec_rss_delta": 3166208,
+      "peak_rss": 24576000,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/f64x2-fma-poly": {
+      "status": "ok",
+      "sha256": "c339199ce7e25bc87a4c3e7e41b5387d1ad9948ba2c16d8a562e9c4f60e5a523",
+      "bytes": 402,
+      "compile": {
+        "med": 599040,
+        "min": 454144,
+        "iqr": 140928,
+        "p95": 664384,
+        "ci95": [
+          469504,
+          661888
+        ],
+        "cv": 0.1554,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1525.91,
+      "inst": {
+        "med": 17920,
+        "min": 13824,
+        "iqr": 2816,
+        "p95": 18892.8,
+        "ci95": [
+          13824,
+          18944
+        ],
+        "cv": 0.1272,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 112128,
+        "min": 105984,
+        "iqr": 4096,
+        "p95": 113920,
+        "ci95": [
+          105984,
+          114176
+        ],
+        "cv": 0.0302,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 102144,
+        "min": 90112,
+        "iqr": 19968,
+        "p95": 119552,
+        "ci95": [
+          92160,
+          113923.2
+        ],
+        "cv": 0.1056,
+        "launches": 6,
+        "n": 23,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10905293.5,
+        "min": 9108466,
+        "iqr": 1537866.25,
+        "p95": 12365998.5,
+        "ci95": [
+          9360396,
+          12082269
+        ],
+        "cv": 0.1197,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2777088,
+      "inst_rss_delta": 2637824,
+      "exec_rss_delta": 3538944,
+      "peak_rss": 24948736,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/i32x4-dot-i8x16-quantized": {
+      "status": "ok",
+      "sha256": "7a1e60ddec48d3fd90213b320406c386b8fc2c5d7494b4305f6a699f7ba68c2c",
+      "bytes": 326,
+      "compile": {
+        "med": 563584,
+        "min": 534784,
+        "iqr": 24704,
+        "p95": 611059.2,
+        "ci95": [
+          534784,
+          619008
+        ],
+        "cv": 0.0619,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 1770.28,
+      "inst": {
+        "med": 18432,
+        "min": 18176,
+        "iqr": 768,
+        "p95": 19558.4,
+        "ci95": [
+          18176,
+          19712
+        ],
+        "cv": 0.0387,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 152960,
+        "min": 142848,
+        "iqr": 5760,
+        "p95": 158246.4,
+        "ci95": [
+          142848,
+          158976
+        ],
+        "cv": 0.0445,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 132096,
+        "min": 126976,
+        "iqr": 8704,
+        "p95": 151193.6,
+        "ci95": [
+          131072,
+          140800
+        ],
+        "cv": 0.0592,
+        "launches": 4,
+        "n": 13,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 11201284,
+        "min": 10895620,
+        "iqr": 598179,
+        "p95": 11832838,
+        "ci95": [
+          10895620,
+          11903560
+        ],
+        "cv": 0.0413,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2899968,
+      "inst_rss_delta": 3039232,
+      "exec_rss_delta": 3395584,
+      "peak_rss": 24805376,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/i8x16-relaxed-swizzle-lut": {
+      "status": "ok",
+      "sha256": "97a55980c8e49837c314a13c88e1e7d8e729f53db3fdcf3f65d516fd7f678a4b",
+      "bytes": 342,
+      "compile": {
+        "med": 546432,
+        "min": 508928,
+        "iqr": 41216,
+        "p95": 583488,
+        "ci95": [
+          514432,
+          578944
+        ],
+        "cv": 0.0549,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1636.1,
+      "inst": {
+        "med": 17536,
+        "min": 13824,
+        "iqr": 3648,
+        "p95": 21248,
+        "ci95": [
+          14080,
+          20480
+        ],
+        "cv": 0.175,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 171392,
+        "min": 161024,
+        "iqr": 15872,
+        "p95": 185216,
+        "ci95": [
+          163072,
+          184576
+        ],
+        "cv": 0.0591,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 167424,
+        "min": 145920,
+        "iqr": 16384,
+        "p95": 184025.6,
+        "ci95": [
+          156672,
+          175104
+        ],
+        "cv": 0.0691,
+        "launches": 6,
+        "n": 24,
+        "outliers_removed": 2,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10980234,
+        "min": 10174712,
+        "iqr": 1031449.25,
+        "p95": 11607664.25,
+        "ci95": [
+          10232648.5,
+          11603525.5
+        ],
+        "cv": 0.0566,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2777088,
+      "inst_rss_delta": 2605056,
+      "exec_rss_delta": 3342336,
+      "peak_rss": 24752128,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/v128-relaxed-laneselect-sort": {
+      "status": "ok",
+      "sha256": "7b8c141cdb5b0ad139c754719eb9a51426756b70664d345637b73c006d613d2c",
+      "bytes": 293,
+      "compile": {
+        "med": 487424,
+        "min": 468992,
+        "iqr": 19648,
+        "p95": 508288,
+        "ci95": [
+          471424,
+          504576
+        ],
+        "cv": 0.0325,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1703.49,
+      "inst": {
+        "med": 16896,
+        "min": 16128,
+        "iqr": 1280,
+        "p95": 18124.8,
+        "ci95": [
+          16128,
+          18176
+        ],
+        "cv": 0.0506,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 392448,
+        "min": 373760,
+        "iqr": 15296,
+        "p95": 411008,
+        "ci95": [
+          379776,
+          409344
+        ],
+        "cv": 0.0355,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 363008,
+        "min": 313856,
+        "iqr": 30912,
+        "p95": 402163.2,
+        "ci95": [
+          337920,
+          372224
+        ],
+        "cv": 0.0765,
+        "launches": 6,
+        "n": 22,
+        "outliers_removed": 1,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10820857.5,
+        "min": 10699294,
+        "iqr": 209491,
+        "p95": 11006746.25,
+        "ci95": [
+          10717563,
+          10996278.5
+        ],
+        "cv": 0.0122,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2342912,
+      "inst_rss_delta": 2326528,
+      "exec_rss_delta": 3133440,
+      "peak_rss": 24543232,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/audio-softclip-pcm": {
+      "status": "ok",
+      "sha256": "737fb4e1398c11cb1bc2c382dddc3f493d7c079724de8cb60a0e767b703b24c6",
+      "bytes": 229,
+      "compile": {
+        "med": 372992,
+        "min": 354048,
+        "iqr": 11520,
+        "p95": 376678.4,
+        "ci95": [
+          354048,
+          377088
+        ],
+        "cv": 0.0334,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1667.88,
+      "inst": {
+        "med": 13056,
+        "min": 12032,
+        "iqr": 896,
+        "p95": 13747.2,
+        "ci95": [
+          12032,
+          13824
+        ],
+        "cv": 0.0693,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 728064,
+        "min": 721920,
+        "iqr": 5632,
+        "p95": 732672,
+        "ci95": [
+          721920,
+          733184
+        ],
+        "cv": 0.0077,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 564736,
+        "min": 557056,
+        "iqr": 9792,
+        "p95": 584896,
+        "ci95": [
+          561024,
+          574880
+        ],
+        "cv": 0.0173,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9750411,
+        "min": 9489358,
+        "iqr": 194231,
+        "p95": 9865079.1,
+        "ci95": [
+          9489358,
+          9877820
+        ],
+        "cv": 0.0204,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2220032,
+      "inst_rss_delta": 2314240,
+      "exec_rss_delta": 2863104,
+      "peak_rss": 24272896,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/f32-trunc-sat-clamp": {
+      "status": "ok",
+      "sha256": "11d9216b31d2c822d1253ead97a8b6395920b90e1866cb408b2bb0dbfbafe7a2",
+      "bytes": 168,
+      "compile": {
+        "med": 354560,
+        "min": 338944,
+        "iqr": 35456,
+        "p95": 459302.4,
+        "ci95": [
+          338944,
+          477696
+        ],
+        "cv": 0.1693,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 2161.13,
+      "inst": {
+        "med": 6656,
+        "min": 6144,
+        "iqr": 1216,
+        "p95": 7820.8,
+        "ci95": [
+          6144,
+          7936
+        ],
+        "cv": 0.1272,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 404992,
+        "min": 384000,
+        "iqr": 10048,
+        "p95": 416243.2,
+        "ci95": [
+          384000,
+          418048
+        ],
+        "cv": 0.035,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 393216,
+        "min": 361984,
+        "iqr": 27136,
+        "p95": 421478.4,
+        "ci95": [
+          374912,
+          403968
+        ],
+        "cv": 0.05,
+        "launches": 4,
+        "n": 17,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9914879.5,
+        "min": 9259579,
+        "iqr": 243429.25,
+        "p95": 10047975.5,
+        "ci95": [
+          9259579,
+          10066559
+        ],
+        "cv": 0.0369,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2232320,
+      "inst_rss_delta": 1900544,
+      "exec_rss_delta": 3067904,
+      "peak_rss": 24477696,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/f64-trunc-sat-clamp": {
+      "status": "ok",
+      "sha256": "d98f0b0577350e4c80ca8a4b6e40bb6d85ab9ef49f203cf99faddfa7826a8919",
+      "bytes": 335,
+      "compile": {
+        "med": 396800,
+        "min": 379648,
+        "iqr": 27136,
+        "p95": 413593.6,
+        "ci95": [
+          379648,
+          414976
+        ],
+        "cv": 0.0399,
+        "launches": 5,
+        "n": 5
+      },
+      "compile_us_per_kb": 1212.91,
+      "inst": {
+        "med": 14848,
+        "min": 12032,
+        "iqr": 3328,
+        "p95": 16742.4,
+        "ci95": [
+          12032,
+          16896
+        ],
+        "cv": 0.1438,
+        "launches": 5,
+        "n": 5
+      },
+      "first": {
+        "med": 326912,
+        "min": 323072,
+        "iqr": 25088,
+        "p95": 352409.6,
+        "ci95": [
+          323072,
+          353024
+        ],
+        "cv": 0.0436,
+        "launches": 5,
+        "n": 5
+      },
+      "steady": {
+        "med": 342528,
+        "min": 317184,
+        "iqr": 22336,
+        "p95": 383667.2,
+        "ci95": [
+          338044.8,
+          369920
+        ],
+        "cv": 0.0525,
+        "launches": 5,
+        "n": 22,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10120707,
+        "min": 8988131,
+        "iqr": 1168578,
+        "p95": 10233898.8,
+        "ci95": [
+          8988131,
+          10235065
+        ],
+        "cv": 0.0661,
+        "launches": 5,
+        "n": 5
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2289664,
+      "inst_rss_delta": 2248704,
+      "exec_rss_delta": 2928640,
+      "peak_rss": 24338432,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/hdr-tonemap-quantize": {
+      "status": "ok",
+      "sha256": "c783f49e612c3491fbd370304cf0fddf45d03c3e12149cb8f32a19dd2aea57df",
+      "bytes": 324,
+      "compile": {
+        "med": 446592,
+        "min": 388096,
+        "iqr": 46144,
+        "p95": 502336,
+        "ci95": [
+          397568,
+          489856
+        ],
+        "cv": 0.1006,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1411.45,
+      "inst": {
+        "med": 16128,
+        "min": 13824,
+        "iqr": 1536,
+        "p95": 17088,
+        "ci95": [
+          14336,
+          17024
+        ],
+        "cv": 0.0802,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 430848,
+        "min": 407808,
+        "iqr": 26240,
+        "p95": 455808,
+        "ci95": [
+          408576,
+          446336
+        ],
+        "cv": 0.0465,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 302592,
+        "min": 291072,
+        "iqr": 37568,
+        "p95": 352857.6,
+        "ci95": [
+          294016,
+          332032
+        ],
+        "cv": 0.078,
+        "launches": 6,
+        "n": 20,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9737276,
+        "min": 9061559,
+        "iqr": 592541.5,
+        "p95": 10787653.25,
+        "ci95": [
+          9269823,
+          10595068.5
+        ],
+        "cv": 0.0673,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2031616,
+      "inst_rss_delta": 2248704,
+      "exec_rss_delta": 3354624,
+      "peak_rss": 24764416,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/delta-varint-decode": {
+      "status": "ok",
+      "sha256": "2850c7bcd32d23518b69f3e6d126d072ba1ced37ce7b6169855663ed270b2561",
+      "bytes": 265,
+      "compile": {
+        "med": 430848,
+        "min": 423168,
+        "iqr": 13568,
+        "p95": 446566.4,
+        "ci95": [
+          423168,
+          449024
+        ],
+        "cv": 0.025,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 1664.86,
+      "inst": {
+        "med": 13568,
+        "min": 11776,
+        "iqr": 3328,
+        "p95": 17600,
+        "ci95": [
+          11776,
+          17024
+        ],
+        "cv": 0.1781,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 153088,
+        "min": 152064,
+        "iqr": 0,
+        "p95": 155340.8,
+        "ci95": [
+          152064,
+          155904
+        ],
+        "cv": 0.0094,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 146560,
+        "min": 136960,
+        "iqr": 17600,
+        "p95": 195456,
+        "ci95": [
+          138240,
+          156579.2
+        ],
+        "cv": 0.1228,
+        "launches": 6,
+        "n": 20,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9334500.5,
+        "min": 9055628,
+        "iqr": 266210.75,
+        "p95": 9747593.5,
+        "ci95": [
+          9188373,
+          9721317
+        ],
+        "cv": 0.0279,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2314240,
+      "inst_rss_delta": 2428928,
+      "exec_rss_delta": 3203072,
+      "peak_rss": 24612864,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/i32-extend-throughput": {
+      "status": "ok",
+      "sha256": "d1bfbeb09f0fc654aa968f7400f840320c13c6ce23e41704189d2144bfd2fb23",
+      "bytes": 154,
+      "compile": {
+        "med": 408832,
+        "min": 370176,
+        "iqr": 22912,
+        "p95": 415283.2,
+        "ci95": [
+          370176,
+          416000
+        ],
+        "cv": 0.0619,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2718.47,
+      "inst": {
+        "med": 9984,
+        "min": 8960,
+        "iqr": 1024,
+        "p95": 10905.6,
+        "ci95": [
+          8960,
+          11008
+        ],
+        "cv": 0.1026,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 523264,
+        "min": 509952,
+        "iqr": 20608,
+        "p95": 548377.6,
+        "ci95": [
+          509952,
+          551168
+        ],
+        "cv": 0.0398,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 523264,
+        "min": 483840,
+        "iqr": 16128,
+        "p95": 544640,
+        "ci95": [
+          484096,
+          532233.6
+        ],
+        "cv": 0.0397,
+        "launches": 3,
+        "n": 11,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9567785,
+        "min": 9412014,
+        "iqr": 120817.5,
+        "p95": 9645062.6,
+        "ci95": [
+          9412014,
+          9653649
+        ],
+        "cv": 0.0128,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2244608,
+      "inst_rss_delta": 2154496,
+      "exec_rss_delta": 2625536,
+      "peak_rss": 24035328,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/i64-extend-throughput": {
+      "status": "ok",
+      "sha256": "2a5840b4901e97a29a91878032600557de31fc06de674f02e06843ea4226a24e",
+      "bytes": 168,
+      "compile": {
+        "med": 395008,
+        "min": 390144,
+        "iqr": 12288,
+        "p95": 412748.8,
+        "ci95": [
+          390144,
+          414720
+        ],
+        "cv": 0.0325,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2407.67,
+      "inst": {
+        "med": 6912,
+        "min": 6144,
+        "iqr": 512,
+        "p95": 7142.4,
+        "ci95": [
+          6144,
+          7168
+        ],
+        "cv": 0.0791,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 462336,
+        "min": 461824,
+        "iqr": 640,
+        "p95": 463027.2,
+        "ci95": [
+          461824,
+          463104
+        ],
+        "cv": 0.0014,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 463104,
+        "min": 450048,
+        "iqr": 16000,
+        "p95": 500403.2,
+        "ci95": [
+          457984,
+          475904
+        ],
+        "cv": 0.0406,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10268102,
+        "min": 9683627,
+        "iqr": 303611,
+        "p95": 10288574.3,
+        "ci95": [
+          9683627,
+          10290849
+        ],
+        "cv": 0.0341,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2170880,
+      "inst_rss_delta": 2347008,
+      "exec_rss_delta": 3096576,
+      "peak_rss": 24506368,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/pcm-audio-mix": {
+      "status": "ok",
+      "sha256": "45a82f4adf972d783081951989d91e892cec858415e633a509cb7f654f30af76",
+      "bytes": 254,
+      "compile": {
+        "med": 401152,
+        "min": 400896,
+        "iqr": 9728,
+        "p95": 418432,
+        "ci95": [
+          400896,
+          420352
+        ],
+        "cv": 0.0274,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1617.24,
+      "inst": {
+        "med": 15104,
+        "min": 12032,
+        "iqr": 2432,
+        "p95": 16716.8,
+        "ci95": [
+          12032,
+          16896
+        ],
+        "cv": 0.1676,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 226048,
+        "min": 220928,
+        "iqr": 4608,
+        "p95": 229734.4,
+        "ci95": [
+          220928,
+          230144
+        ],
+        "cv": 0.0205,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 220928,
+        "min": 211968,
+        "iqr": 15744,
+        "p95": 236467.2,
+        "ci95": [
+          213235.2,
+          229888
+        ],
+        "cv": 0.0398,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9079298,
+        "min": 8602993,
+        "iqr": 247960,
+        "p95": 9096951.5,
+        "ci95": [
+          8602993,
+          9098913
+        ],
+        "cv": 0.0315,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2097152,
+      "inst_rss_delta": 1990656,
+      "exec_rss_delta": 2842624,
+      "peak_rss": 24252416,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/f32x4-dot-product": {
+      "status": "ok",
+      "sha256": "70841e8dceb9d60c93570ee489ef909e3420d7b90ddbb0c8a813b927b310a431",
+      "bytes": 285,
+      "compile": {
+        "med": 425216,
+        "min": 401152,
+        "iqr": 13824,
+        "p95": 428441.6,
+        "ci95": [
+          401152,
+          428800
+        ],
+        "cv": 0.0359,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1527.79,
+      "inst": {
+        "med": 14848,
+        "min": 12800,
+        "iqr": 1664,
+        "p95": 16000,
+        "ci95": [
+          12800,
+          16128
+        ],
+        "cv": 0.115,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 284928,
+        "min": 283136,
+        "iqr": 896,
+        "p95": 284928,
+        "ci95": [
+          283136,
+          284928
+        ],
+        "cv": 0.0036,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 280064,
+        "min": 269824,
+        "iqr": 12928,
+        "p95": 293555.2,
+        "ci95": [
+          271872,
+          284928
+        ],
+        "cv": 0.0312,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9071756,
+        "min": 9021366,
+        "iqr": 103027.5,
+        "p95": 9211854.5,
+        "ci95": [
+          9021366,
+          9227421
+        ],
+        "cv": 0.0118,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2543616,
+      "inst_rss_delta": 2637824,
+      "exec_rss_delta": 3112960,
+      "peak_rss": 24522752,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/f32x4-matmul-4x4": {
+      "status": "ok",
+      "sha256": "fedeb86c6c26f6c887deee84b427e28c6fc53d7fb10da3e3a1089d561dd156b3",
+      "bytes": 426,
+      "compile": {
+        "med": 468224,
+        "min": 452096,
+        "iqr": 10368,
+        "p95": 472371.2,
+        "ci95": [
+          452096,
+          472832
+        ],
+        "cv": 0.0234,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1125.5,
+      "inst": {
+        "med": 14080,
+        "min": 12800,
+        "iqr": 2688,
+        "p95": 17766.4,
+        "ci95": [
+          12800,
+          18176
+        ],
+        "cv": 0.187,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 165120,
+        "min": 160768,
+        "iqr": 23168,
+        "p95": 202905.6,
+        "ci95": [
+          160768,
+          207104
+        ],
+        "cv": 0.144,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 138240,
+        "min": 136960,
+        "iqr": 8192,
+        "p95": 146790.4,
+        "ci95": [
+          136960,
+          146176
+        ],
+        "cv": 0.0311,
+        "launches": 3,
+        "n": 9,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9202858,
+        "min": 9062195,
+        "iqr": 86662,
+        "p95": 9232252.9,
+        "ci95": [
+          9062195,
+          9235519
+        ],
+        "cv": 0.01,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2420736,
+      "inst_rss_delta": 2760704,
+      "exec_rss_delta": 3350528,
+      "peak_rss": 24760320,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/f32x4-minmax-clamp-blur": {
+      "status": "ok",
+      "sha256": "a7c65bede9310eecc31baab7b153e6fe758984cc4fd85f4fccef99111debf3ee",
+      "bytes": 376,
+      "compile": {
+        "med": 473088,
+        "min": 453888,
+        "iqr": 19968,
+        "p95": 495718.4,
+        "ci95": [
+          453888,
+          498944
+        ],
+        "cv": 0.037,
+        "launches": 5,
+        "n": 5
+      },
+      "compile_us_per_kb": 1288.41,
+      "inst": {
+        "med": 15872,
+        "min": 14848,
+        "iqr": 320,
+        "p95": 16089.6,
+        "ci95": [
+          14848,
+          16128
+        ],
+        "cv": 0.0362,
+        "launches": 4,
+        "n": 4,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 148608,
+        "min": 147968,
+        "iqr": 1408,
+        "p95": 150950.4,
+        "ci95": [
+          147968,
+          151296
+        ],
+        "cv": 0.0102,
+        "launches": 4,
+        "n": 4,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 137984,
+        "min": 136960,
+        "iqr": 11520,
+        "p95": 158028.8,
+        "ci95": [
+          136960,
+          148992
+        ],
+        "cv": 0.0526,
+        "launches": 5,
+        "n": 19,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9319436.5,
+        "min": 8821636,
+        "iqr": 289027.5,
+        "p95": 9508697.5,
+        "ci95": [
+          8821636,
+          9528895
+        ],
+        "cv": 0.0332,
+        "launches": 4,
+        "n": 4,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2744320,
+      "inst_rss_delta": 2560000,
+      "exec_rss_delta": 3538944,
+      "peak_rss": 24948736,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/f64x2-nbody-step": {
+      "status": "ok",
+      "sha256": "697b6e6fadb08def3736c6276dd6dea9d49878ba5f6760eb8f30d1e11c3ac0fa",
+      "bytes": 369,
+      "compile": {
+        "med": 455936,
+        "min": 439040,
+        "iqr": 20992,
+        "p95": 478515.2,
+        "ci95": [
+          439040,
+          481024
+        ],
+        "cv": 0.0461,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1265.25,
+      "inst": {
+        "med": 16128,
+        "min": 13056,
+        "iqr": 4096,
+        "p95": 20736,
+        "ci95": [
+          13056,
+          21248
+        ],
+        "cv": 0.2462,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 107776,
+        "min": 107008,
+        "iqr": 2048,
+        "p95": 110771.2,
+        "ci95": [
+          107008,
+          111104
+        ],
+        "cv": 0.02,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 104064,
+        "min": 99840,
+        "iqr": 7424,
+        "p95": 110540.8,
+        "ci95": [
+          100352,
+          109184
+        ],
+        "cv": 0.0427,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 8943572,
+        "min": 8634353,
+        "iqr": 360501,
+        "p95": 9314176.7,
+        "ci95": [
+          8634353,
+          9355355
+        ],
+        "cv": 0.0403,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2560000,
+      "inst_rss_delta": 2691072,
+      "exec_rss_delta": 3547136,
+      "peak_rss": 24956928,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/i16x8-fir-filter": {
+      "status": "ok",
+      "sha256": "f21e2d4bc73fe3a3124fc77fd167f5265eac9712c557db7ec183c20547311bd8",
+      "bytes": 338,
+      "compile": {
+        "med": 430080,
+        "min": 425984,
+        "iqr": 3840,
+        "p95": 433305.6,
+        "ci95": [
+          425984,
+          433664
+        ],
+        "cv": 0.0089,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1302.96,
+      "inst": {
+        "med": 12032,
+        "min": 12032,
+        "iqr": 1920,
+        "p95": 15488,
+        "ci95": [
+          12032,
+          15872
+        ],
+        "cv": 0.1665,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 108032,
+        "min": 102912,
+        "iqr": 4608,
+        "p95": 111718.4,
+        "ci95": [
+          102912,
+          112128
+        ],
+        "cv": 0.0429,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 107008,
+        "min": 101120,
+        "iqr": 9152,
+        "p95": 117401.6,
+        "ci95": [
+          102528,
+          112128
+        ],
+        "cv": 0.0551,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9037764,
+        "min": 8715925,
+        "iqr": 237577.5,
+        "p95": 9175748.4,
+        "ci95": [
+          8715925,
+          9191080
+        ],
+        "cv": 0.027,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2621440,
+      "inst_rss_delta": 2662400,
+      "exec_rss_delta": 3207168,
+      "peak_rss": 24616960,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/i16x8-rgba-grayscale": {
+      "status": "ok",
+      "sha256": "2f4eb53f46bc44511ea66cb9d1ea73d7786ffaa1188150aae8ec9454743d41c5",
+      "bytes": 363,
+      "compile": {
+        "med": 443520,
+        "min": 420864,
+        "iqr": 33216,
+        "p95": 464192,
+        "ci95": [
+          422016,
+          462464
+        ],
+        "cv": 0.045,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1251.14,
+      "inst": {
+        "med": 14976,
+        "min": 13056,
+        "iqr": 3328,
+        "p95": 18432,
+        "ci95": [
+          13056,
+          17920
+        ],
+        "cv": 0.1537,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 506880,
+        "min": 478976,
+        "iqr": 23808,
+        "p95": 510976,
+        "ci95": [
+          478976,
+          510976
+        ],
+        "cv": 0.0299,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 461056,
+        "min": 443904,
+        "iqr": 29824,
+        "p95": 571212.8,
+        "ci95": [
+          446976,
+          547968
+        ],
+        "cv": 0.0976,
+        "launches": 6,
+        "n": 22,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9491854,
+        "min": 9414818,
+        "iqr": 141392,
+        "p95": 9627330.8,
+        "ci95": [
+          9414818,
+          9638089
+        ],
+        "cv": 0.0099,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2539520,
+      "inst_rss_delta": 733184,
+      "exec_rss_delta": 3338240,
+      "peak_rss": 24748032,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/i32x4-chacha-quarter": {
+      "status": "ok",
+      "sha256": "5ce7518064013415b9e2675634fe955e804ed26e22d834625cb92b0cb6c2aa5e",
+      "bytes": 380,
+      "compile": {
+        "med": 329984,
+        "min": 326912,
+        "iqr": 12544,
+        "p95": 349798.4,
+        "ci95": [
+          326912,
+          352000
+        ],
+        "cv": 0.0407,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 889.22,
+      "inst": {
+        "med": 6912,
+        "min": 5888,
+        "iqr": 1024,
+        "p95": 7833.6,
+        "ci95": [
+          5888,
+          7936
+        ],
+        "cv": 0.1481,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 280064,
+        "min": 279808,
+        "iqr": 640,
+        "p95": 280985.6,
+        "ci95": [
+          279808,
+          281088
+        ],
+        "cv": 0.0024,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 280448,
+        "min": 274176,
+        "iqr": 7296,
+        "p95": 293043.2,
+        "ci95": [
+          274944,
+          285952
+        ],
+        "cv": 0.0235,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9108376,
+        "min": 8977196,
+        "iqr": 272498.5,
+        "p95": 9480811.3,
+        "ci95": [
+          8977196,
+          9522193
+        ],
+        "cv": 0.0309,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2437120,
+      "inst_rss_delta": 2379776,
+      "exec_rss_delta": 2985984,
+      "peak_rss": 24395776,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/i64x2-bitmix-hash": {
+      "status": "ok",
+      "sha256": "6ba9979e06fb00c2d696aa3ddcfab7326b10d4c1c26d23258d6b5fdfa9c71dc5",
+      "bytes": 271,
+      "compile": {
+        "med": 393216,
+        "min": 381952,
+        "iqr": 7040,
+        "p95": 395750.4,
+        "ci95": [
+          381952,
+          396032
+        ],
+        "cv": 0.0191,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1485.81,
+      "inst": {
+        "med": 5888,
+        "min": 5120,
+        "iqr": 2048,
+        "p95": 8883.2,
+        "ci95": [
+          5120,
+          9216
+        ],
+        "cv": 0.323,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 205056,
+        "min": 204800,
+        "iqr": 128,
+        "p95": 205056,
+        "ci95": [
+          204800,
+          205056
+        ],
+        "cv": 0.0007,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 205056,
+        "min": 199936,
+        "iqr": 6912,
+        "p95": 215654.4,
+        "ci95": [
+          200960,
+          208128
+        ],
+        "cv": 0.0302,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 8791649,
+        "min": 8553225,
+        "iqr": 146858.5,
+        "p95": 8841412.7,
+        "ci95": [
+          8553225,
+          8846942
+        ],
+        "cv": 0.0179,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2785280,
+      "inst_rss_delta": 2744320,
+      "exec_rss_delta": 3235840,
+      "peak_rss": 24645632,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/i8x16-ascii-utf8-scan": {
+      "status": "ok",
+      "sha256": "12a573a7a9c73554e45385cb2deeec9f3eff17dc181ee621a552c8ba012e1009",
+      "bytes": 329,
+      "compile": {
+        "med": 382976,
+        "min": 380928,
+        "iqr": 8960,
+        "p95": 397260.8,
+        "ci95": [
+          380928,
+          398848
+        ],
+        "cv": 0.0253,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1192,
+      "inst": {
+        "med": 14848,
+        "min": 14080,
+        "iqr": 384,
+        "p95": 14848,
+        "ci95": [
+          14080,
+          14848
+        ],
+        "cv": 0.0304,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 423168,
+        "min": 401152,
+        "iqr": 16384,
+        "p95": 432844.8,
+        "ci95": [
+          401152,
+          433920
+        ],
+        "cv": 0.0398,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 401152,
+        "min": 376320,
+        "iqr": 20736,
+        "p95": 429952,
+        "ci95": [
+          378880,
+          403769.6
+        ],
+        "cv": 0.0471,
+        "launches": 3,
+        "n": 11,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9025548,
+        "min": 8990321,
+        "iqr": 111644,
+        "p95": 9194802.9,
+        "ci95": [
+          8990321,
+          9213609
+        ],
+        "cv": 0.0132,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2498560,
+      "inst_rss_delta": 2756608,
+      "exec_rss_delta": 3248128,
+      "peak_rss": 24657920,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/i8x16-swizzle-lut": {
+      "status": "ok",
+      "sha256": "b7f593b52d160fd1d7156474ea462adf8331a9d1aba1adccded38352889d9dea",
+      "bytes": 340,
+      "compile": {
+        "med": 400896,
+        "min": 397056,
+        "iqr": 6144,
+        "p95": 409907.2,
+        "ci95": [
+          397056,
+          411136
+        ],
+        "cv": 0.014,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 1207.4,
+      "inst": {
+        "med": 13824,
+        "min": 12800,
+        "iqr": 1024,
+        "p95": 14694.4,
+        "ci95": [
+          12800,
+          14848
+        ],
+        "cv": 0.0599,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 171520,
+        "min": 164864,
+        "iqr": 16192,
+        "p95": 188928,
+        "ci95": [
+          165376,
+          187648
+        ],
+        "cv": 0.061,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 167936,
+        "min": 146176,
+        "iqr": 11136,
+        "p95": 187776,
+        "ci95": [
+          164864,
+          179712
+        ],
+        "cv": 0.0698,
+        "launches": 6,
+        "n": 27,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 8744031.5,
+        "min": 8517937,
+        "iqr": 420121,
+        "p95": 9389142,
+        "ci95": [
+          8524226,
+          9277010
+        ],
+        "cv": 0.0425,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2752512,
+      "inst_rss_delta": 2887680,
+      "exec_rss_delta": 3301376,
+      "peak_rss": 24711168,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/v128-load-splat-stride": {
+      "status": "ok",
+      "sha256": "6bbbbe433ca83e9039ee16983ff0fd607be6336790b5e16bf785a7044547fd73",
+      "bytes": 295,
+      "compile": {
+        "med": 386944,
+        "min": 365824,
+        "iqr": 22272,
+        "p95": 423552,
+        "ci95": [
+          373504,
+          419072
+        ],
+        "cv": 0.0566,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 1343.15,
+      "inst": {
+        "med": 14848,
+        "min": 12032,
+        "iqr": 1536,
+        "p95": 15232,
+        "ci95": [
+          12416,
+          15104
+        ],
+        "cv": 0.0962,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 180608,
+        "min": 175872,
+        "iqr": 4608,
+        "p95": 186688,
+        "ci95": [
+          178048,
+          186496
+        ],
+        "cv": 0.0227,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 173056,
+        "min": 155904,
+        "iqr": 18368,
+        "p95": 198707.2,
+        "ci95": [
+          163072,
+          185856
+        ],
+        "cv": 0.0811,
+        "launches": 6,
+        "n": 24,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 9123635,
+        "min": 8911552,
+        "iqr": 142317.25,
+        "p95": 9194845.75,
+        "ci95": [
+          8960275.5,
+          9191834.5
+        ],
+        "cv": 0.0123,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2650112,
+      "inst_rss_delta": 2691072,
+      "exec_rss_delta": 3436544,
+      "peak_rss": 24846336,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/v128-shuffle-transpose": {
+      "status": "ok",
+      "sha256": "8052e7188414b5bbb270cc41a75002ed477b18c9ed2fece8cacc0d28fd908bea",
+      "bytes": 484,
+      "compile": {
+        "med": 430976,
+        "min": 414208,
+        "iqr": 44544,
+        "p95": 474432,
+        "ci95": [
+          415104,
+          472960
+        ],
+        "cv": 0.0621,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 911.82,
+      "inst": {
+        "med": 16768,
+        "min": 13056,
+        "iqr": 1408,
+        "p95": 26176,
+        "ci95": [
+          14208,
+          23168
+        ],
+        "cv": 0.3137,
+        "unstable": true,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 376576,
+        "min": 357888,
+        "iqr": 28224,
+        "p95": 399616,
+        "ci95": [
+          361984,
+          399104
+        ],
+        "cv": 0.0468,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 336128,
+        "min": 283904,
+        "iqr": 50944,
+        "p95": 397056,
+        "ci95": [
+          305152,
+          367872
+        ],
+        "cv": 0.1235,
+        "unstable": true,
+        "launches": 6,
+        "n": 21,
+        "warmup": "never_steadies",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9171991.5,
+        "min": 8928131,
+        "iqr": 687606,
+        "p95": 10515237.75,
+        "ci95": [
+          8994201.5,
+          10319875.5
+        ],
+        "cv": 0.0729,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2416640,
+      "inst_rss_delta": 2584576,
+      "exec_rss_delta": 3158016,
+      "peak_rss": 24567808,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/stack-switching/cont-bind-pipeline": {
+      "status": "failed",
+      "error": "CompileError: at offset 23: stack switching is not enabled",
+      "sha256": "eddccd837c5372b57bc2ff7f988622fcc7448293c617bffa393b94247d2bd921",
+      "bytes": 265,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/cooperative-scheduler-ring": {
+      "status": "failed",
+      "error": "CompileError: at offset 17: stack switching is not enabled",
+      "sha256": "b8bfb653e42aaba2773eafae4a810f9fc15632559708918230f5c27c0df8a6f0",
+      "bytes": 354,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/generator-fibonacci-stream": {
+      "status": "failed",
+      "error": "CompileError: at offset 16: stack switching is not enabled",
+      "sha256": "91a1de43eed6855685bf3ecc5d4ddc595eec1c054f8c1849c009f6cabe1927c6",
+      "bytes": 254,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/suspend-resume-pingpong": {
+      "status": "failed",
+      "error": "CompileError: at offset 17: stack switching is not enabled",
+      "sha256": "52db3ba0f728ef409312b6705c5e265141b1b19510bc7eb3af88ed9c22e472a1",
+      "bytes": 231,
+      "baseline_rss": 21409792,
+      "checksum_ok": false
+    },
+    "feature-perf/tail-call/bytecode-vm-threaded": {
+      "status": "ok",
+      "sha256": "1cdb5b1a037a9ddeb250da42ccb3cebd620590aba3993fdbd01b50a42f84b31c",
+      "bytes": 661,
+      "compile": {
+        "med": 471808,
+        "min": 464896,
+        "iqr": 17152,
+        "p95": 496460.8,
+        "ci95": [
+          464896,
+          499200
+        ],
+        "cv": 0.0379,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 730.91,
+      "inst": {
+        "med": 19968,
+        "min": 17152,
+        "iqr": 2944,
+        "p95": 22732.8,
+        "ci95": [
+          17152,
+          23040
+        ],
+        "cv": 0.1469,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 276992,
+        "min": 265216,
+        "iqr": 8832,
+        "p95": 282291.2,
+        "ci95": [
+          265216,
+          282880
+        ],
+        "cv": 0.0327,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 269056,
+        "min": 237824,
+        "iqr": 11776,
+        "p95": 288563.2,
+        "ci95": [
+          258048,
+          282880
+        ],
+        "cv": 0.0521,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9717747,
+        "min": 9475288,
+        "iqr": 153583,
+        "p95": 9775983.3,
+        "ci95": [
+          9475288,
+          9782454
+        ],
+        "cv": 0.0168,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2572288,
+      "inst_rss_delta": 2506752,
+      "exec_rss_delta": 3444736,
+      "peak_rss": 24854528,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/cps-accumulator-fold": {
+      "status": "ok",
+      "sha256": "4cbd625856b894eae76ae0e90865b245ce74ecfe305f11002048c0f5ec55641f",
+      "bytes": 184,
+      "compile": {
+        "med": 383744,
+        "min": 375040,
+        "iqr": 4480,
+        "p95": 383974.4,
+        "ci95": [
+          375040,
+          384000
+        ],
+        "cv": 0.0134,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2135.62,
+      "inst": {
+        "med": 9216,
+        "min": 7936,
+        "iqr": 1536,
+        "p95": 10828.8,
+        "ci95": [
+          7936,
+          11008
+        ],
+        "cv": 0.1644,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1489152,
+        "min": 1484800,
+        "iqr": 128512,
+        "p95": 1716556.8,
+        "ci95": [
+          1484800,
+          1741824
+        ],
+        "cv": 0.0936,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1501952,
+        "min": 1484800,
+        "iqr": 16000,
+        "p95": 1539072,
+        "ci95": [
+          1489148.8,
+          1519488
+        ],
+        "cv": 0.0125,
+        "launches": 3,
+        "n": 11,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10506136,
+        "min": 10498408,
+        "iqr": 99830.5,
+        "p95": 10678875.7,
+        "ci95": [
+          10498408,
+          10698069
+        ],
+        "cv": 0.0107,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2609152,
+      "inst_rss_delta": 2531328,
+      "exec_rss_delta": 2994176,
+      "peak_rss": 24403968,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/mutual-recursion-fsm": {
+      "status": "ok",
+      "sha256": "8555a55236300a0a03118702594135797062cd99929227526d02243bbfc054ef",
+      "bytes": 438,
+      "compile": {
+        "med": 448768,
+        "min": 433920,
+        "iqr": 13056,
+        "p95": 458905.6,
+        "ci95": [
+          433920,
+          460032
+        ],
+        "cv": 0.0293,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1049.17,
+      "inst": {
+        "med": 17152,
+        "min": 15872,
+        "iqr": 640,
+        "p95": 17152,
+        "ci95": [
+          15872,
+          17152
+        ],
+        "cv": 0.0442,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 210176,
+        "min": 204032,
+        "iqr": 11520,
+        "p95": 225382.4,
+        "ci95": [
+          204032,
+          227072
+        ],
+        "cv": 0.0558,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 182528,
+        "min": 174080,
+        "iqr": 8448,
+        "p95": 193497.6,
+        "ci95": [
+          175104,
+          186880
+        ],
+        "cv": 0.0401,
+        "launches": 3,
+        "n": 10,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 9215733,
+        "min": 9195033,
+        "iqr": 46103,
+        "p95": 9280088.4,
+        "ci95": [
+          9195033,
+          9287239
+        ],
+        "cv": 0.0052,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2502656,
+      "inst_rss_delta": 2502656,
+      "exec_rss_delta": 3293184,
+      "peak_rss": 24702976,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/return-call-countdown": {
+      "status": "ok",
+      "sha256": "234f8cea0ba8f0075a121c0eb9c484eff23c427b85b110e428ec945173b8781e",
+      "bytes": 116,
+      "compile": {
+        "med": 344064,
+        "min": 339200,
+        "iqr": 5504,
+        "p95": 349593.6,
+        "ci95": [
+          339200,
+          350208
+        ],
+        "cv": 0.016,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 3037.25,
+      "inst": {
+        "med": 7936,
+        "min": 6144,
+        "iqr": 1920,
+        "p95": 9779.2,
+        "ci95": [
+          6144,
+          9984
+        ],
+        "cv": 0.2395,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 212992,
+        "min": 211968,
+        "iqr": 2048,
+        "p95": 215756.8,
+        "ci95": [
+          211968,
+          216064
+        ],
+        "cv": 0.01,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 211968,
+        "min": 203776,
+        "iqr": 8512,
+        "p95": 224217.6,
+        "ci95": [
+          205056,
+          214665.6
+        ],
+        "cv": 0.0331,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9235839,
+        "min": 9169333,
+        "iqr": 199851,
+        "p95": 9535715.4,
+        "ci95": [
+          9169333,
+          9569035
+        ],
+        "cv": 0.023,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2138112,
+      "inst_rss_delta": 2273280,
+      "exec_rss_delta": 3067904,
+      "peak_rss": 24477696,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/tail-call-multi-value": {
+      "status": "ok",
+      "sha256": "1a1848fa3455d18edeaa7df43283c41e20e7e326369f6f1d4cf870332598cd4f",
+      "bytes": 158,
+      "compile": {
+        "med": 367872,
+        "min": 346880,
+        "iqr": 19072,
+        "p95": 383308.8,
+        "ci95": [
+          346880,
+          385024
+        ],
+        "cv": 0.0521,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2384.18,
+      "inst": {
+        "med": 5888,
+        "min": 5888,
+        "iqr": 1152,
+        "p95": 7961.6,
+        "ci95": [
+          5888,
+          8192
+        ],
+        "cv": 0.1999,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 645888,
+        "min": 645120,
+        "iqr": 27392,
+        "p95": 694502.4,
+        "ci95": [
+          645120,
+          699904
+        ],
+        "cv": 0.0473,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 648960,
+        "min": 637952,
+        "iqr": 11008,
+        "p95": 662016,
+        "ci95": [
+          642048,
+          658944
+        ],
+        "cv": 0.0132,
+        "launches": 3,
+        "n": 11,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9557957,
+        "min": 9421464,
+        "iqr": 111656,
+        "p95": 9636094.1,
+        "ci95": [
+          9421464,
+          9644776
+        ],
+        "cv": 0.0118,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2686976,
+      "inst_rss_delta": 2756608,
+      "exec_rss_delta": 3551232,
+      "peak_rss": 24961024,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/threads/atomic-bitmap-bitset": {
+      "status": "ok",
+      "sha256": "adb567d419716077549dd1740a80bbd4c3adda56d4fa28a73f0873e70847f1bc",
+      "bytes": 215,
+      "compile": {
+        "med": 443904,
+        "min": 433152,
+        "iqr": 39936,
+        "p95": 506112,
+        "ci95": [
+          433152,
+          513024
+        ],
+        "cv": 0.0935,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2114.22,
+      "inst": {
+        "med": 25088,
+        "min": 23296,
+        "iqr": 1024,
+        "p95": 25318.4,
+        "ci95": [
+          23296,
+          25344
+        ],
+        "cv": 0.0454,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 645888,
+        "min": 623872,
+        "iqr": 12544,
+        "p95": 648652.8,
+        "ci95": [
+          623872,
+          648960
+        ],
+        "cv": 0.0214,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 638336,
+        "min": 623104,
+        "iqr": 23232,
+        "p95": 649382.4,
+        "ci95": [
+          623872,
+          648960
+        ],
+        "cv": 0.0186,
+        "launches": 3,
+        "n": 10,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10948905,
+        "min": 10348532,
+        "iqr": 796556,
+        "p95": 11842370.1,
+        "ci95": [
+          10348532,
+          11941644
+        ],
+        "cv": 0.0726,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2392064,
+      "inst_rss_delta": 2564096,
+      "exec_rss_delta": 3399680,
+      "peak_rss": 24809472,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/threads/atomic-cmpxchg-cas-loop": {
+      "status": "ok",
+      "sha256": "e12a452c6a22adaf6b68e11af6290a381363779a3882da543b86d832d038a96a",
+      "bytes": 237,
+      "compile": {
+        "med": 417024,
+        "min": 412160,
+        "iqr": 7424,
+        "p95": 426009.6,
+        "ci95": [
+          412160,
+          427008
+        ],
+        "cv": 0.0181,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1801.83,
+      "inst": {
+        "med": 23040,
+        "min": 20224,
+        "iqr": 2816,
+        "p95": 25574.4,
+        "ci95": [
+          20224,
+          25856
+        ],
+        "cv": 0.1222,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 167936,
+        "min": 166912,
+        "iqr": 512,
+        "p95": 167936,
+        "ci95": [
+          166912,
+          167936
+        ],
+        "cv": 0.0035,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 166912,
+        "min": 161024,
+        "iqr": 5888,
+        "p95": 178841.6,
+        "ci95": [
+          164352,
+          174080
+        ],
+        "cv": 0.0354,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10151541,
+        "min": 9944376,
+        "iqr": 106560,
+        "p95": 10156900.5,
+        "ci95": [
+          9944376,
+          10157496
+        ],
+        "cv": 0.012,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2465792,
+      "inst_rss_delta": 2793472,
+      "exec_rss_delta": 3244032,
+      "peak_rss": 24653824,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/threads/atomic-load-store-seqcst": {
+      "status": "ok",
+      "sha256": "6741949a41ae3c8f7911c06279fce6f13fb5c36bd0d20c2cf6447a834beb2556",
+      "bytes": 192,
+      "compile": {
+        "med": 483840,
+        "min": 480000,
+        "iqr": 13440,
+        "p95": 504576,
+        "ci95": [
+          480000,
+          506880
+        ],
+        "cv": 0.0297,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2580.48,
+      "inst": {
+        "med": 40960,
+        "min": 39168,
+        "iqr": 1792,
+        "p95": 42572.8,
+        "ci95": [
+          39168,
+          42752
+        ],
+        "cv": 0.0438,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 5651712,
+        "min": 5611264,
+        "iqr": 50816,
+        "p95": 5706777.6,
+        "ci95": [
+          5611264,
+          5712896
+        ],
+        "cv": 0.009,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 5646848,
+        "min": 5604864,
+        "iqr": 71424,
+        "p95": 5702144,
+        "ci95": [
+          5605888,
+          5686016
+        ],
+        "cv": 0.0068,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 17140654,
+        "min": 16648092,
+        "iqr": 367170,
+        "p95": 17358254.2,
+        "ci95": [
+          16648092,
+          17382432
+        ],
+        "cv": 0.0219,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2244608,
+      "inst_rss_delta": 2392064,
+      "exec_rss_delta": 3092480,
+      "peak_rss": 24502272,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/threads/atomic-rmw-add-throughput": {
+      "status": "ok",
+      "sha256": "8f4c213170b3c6b6ab23093b0b3ebf7e8465f0b9fb92fc42e934416b7e9c65cb",
+      "bytes": 144,
+      "compile": {
+        "med": 381184,
+        "min": 362752,
+        "iqr": 12544,
+        "p95": 387174.4,
+        "ci95": [
+          362752,
+          387840
+        ],
+        "cv": 0.0344,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2710.64,
+      "inst": {
+        "med": 20992,
+        "min": 19968,
+        "iqr": 512,
+        "p95": 20992,
+        "ci95": [
+          19968,
+          20992
+        ],
+        "cv": 0.0286,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 221184,
+        "min": 218880,
+        "iqr": 5120,
+        "p95": 228326.4,
+        "ci95": [
+          218880,
+          229120
+        ],
+        "cv": 0.0241,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 220928,
+        "min": 214784,
+        "iqr": 9216,
+        "p95": 232908.8,
+        "ci95": [
+          217856,
+          229120
+        ],
+        "cv": 0.0293,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 9767422,
+        "min": 9747330,
+        "iqr": 28680.5,
+        "p95": 9800964.1,
+        "ci95": [
+          9747330,
+          9804691
+        ],
+        "cv": 0.003,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2375680,
+      "inst_rss_delta": 2211840,
+      "exec_rss_delta": 3117056,
+      "peak_rss": 24526848,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/threads/atomic-spinlock-queue": {
+      "status": "ok",
+      "sha256": "6b3f9ce6a26c0ba6eaf029777a68d74ab2696199e844020ef02c6717240b65db",
+      "bytes": 285,
+      "compile": {
+        "med": 505088,
+        "min": 476672,
+        "iqr": 35712,
+        "p95": 543795.2,
+        "ci95": [
+          476672,
+          548096
+        ],
+        "cv": 0.0705,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1814.77,
+      "inst": {
+        "med": 36864,
+        "min": 30208,
+        "iqr": 4864,
+        "p95": 39628.8,
+        "ci95": [
+          30208,
+          39936
+        ],
+        "cv": 0.1394,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 4658944,
+        "min": 4608768,
+        "iqr": 56704,
+        "p95": 4715852.8,
+        "ci95": [
+          4608768,
+          4722176
+        ],
+        "cv": 0.0122,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 4672000,
+        "min": 4554752,
+        "iqr": 79616,
+        "p95": 4734003.2,
+        "ci95": [
+          4608768,
+          4722176
+        ],
+        "cv": 0.0128,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 15893089,
+        "min": 15117946,
+        "iqr": 392260,
+        "p95": 15901528.3,
+        "ci95": [
+          15117946,
+          15902466
+        ],
+        "cv": 0.0288,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2383872,
+      "inst_rss_delta": 2207744,
+      "exec_rss_delta": 3014656,
+      "peak_rss": 24424448,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/typed-function-references/br-on-null-option-chain": {
+      "status": "ok",
+      "sha256": "2f45247146c546695a4b9641a8a70fdad98700f248b401eda643c8eaef461dfc",
+      "bytes": 239,
+      "compile": {
+        "med": 489984,
+        "min": 438016,
+        "iqr": 37888,
+        "p95": 511411.2,
+        "ci95": [
+          438016,
+          513792
+        ],
+        "cv": 0.0806,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2099.35,
+      "inst": {
+        "med": 23808,
+        "min": 17920,
+        "iqr": 37504,
+        "p95": 86016,
+        "ci95": [
+          17920,
+          92928
+        ],
+        "cv": 0.9293,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 3569920,
+        "min": 3556864,
+        "iqr": 8576,
+        "p95": 3573606.4,
+        "ci95": [
+          3556864,
+          3574016
+        ],
+        "cv": 0.0025,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 3552000,
+        "min": 3439104,
+        "iqr": 52736,
+        "p95": 3622092.8,
+        "ci95": [
+          3487232,
+          3574016
+        ],
+        "cv": 0.0171,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 15907822,
+        "min": 15290379,
+        "iqr": 539927,
+        "p95": 16323991.9,
+        "ci95": [
+          15290379,
+          16370233
+        ],
+        "cv": 0.0342,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2334720,
+      "inst_rss_delta": 2490368,
+      "exec_rss_delta": 3018752,
+      "peak_rss": 24428544,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/typed-function-references/call-ref-direct-loop": {
+      "status": "ok",
+      "sha256": "48e945ccc7fcb8e85ce1fc02b2f027c0611b5496585fca82d271fb8177f51e1b",
+      "bytes": 168,
+      "compile": {
+        "med": 425984,
+        "min": 388096,
+        "iqr": 20864,
+        "p95": 429440,
+        "ci95": [
+          388096,
+          429824
+        ],
+        "cv": 0.0556,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2596.47,
+      "inst": {
+        "med": 9984,
+        "min": 5888,
+        "iqr": 2560,
+        "p95": 10905.6,
+        "ci95": [
+          5888,
+          11008
+        ],
+        "cv": 0.3024,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 570880,
+        "min": 570112,
+        "iqr": 2432,
+        "p95": 574566.4,
+        "ci95": [
+          570112,
+          574976
+        ],
+        "cv": 0.0046,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 570880,
+        "min": 562944,
+        "iqr": 10752,
+        "p95": 587520,
+        "ci95": [
+          563968,
+          582144
+        ],
+        "cv": 0.0159,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10288436,
+        "min": 10117471,
+        "iqr": 324188,
+        "p95": 10718105.9,
+        "ci95": [
+          10117471,
+          10765847
+        ],
+        "cv": 0.0323,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2125824,
+      "inst_rss_delta": 2236416,
+      "exec_rss_delta": 2863104,
+      "peak_rss": 24272896,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/typed-function-references/call-ref-polymorphic-map": {
+      "status": "ok",
+      "sha256": "eb1af3d4b7f8a43ea9c378aaa99eb145b5f37c0764bb78e1ca895b7f010ca7c4",
+      "bytes": 359,
+      "compile": {
+        "med": 564992,
+        "min": 564992,
+        "iqr": 21120,
+        "p95": 603008,
+        "ci95": [
+          564992,
+          607232
+        ],
+        "cv": 0.0421,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1611.56,
+      "inst": {
+        "med": 18688,
+        "min": 16128,
+        "iqr": 1920,
+        "p95": 19840,
+        "ci95": [
+          16128,
+          19968
+        ],
+        "cv": 0.1071,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1965056,
+        "min": 1960192,
+        "iqr": 39936,
+        "p95": 2032563.2,
+        "ci95": [
+          1960192,
+          2040064
+        ],
+        "cv": 0.0225,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1991168,
+        "min": 1960192,
+        "iqr": 72960,
+        "p95": 2102016,
+        "ci95": [
+          1968896,
+          2049792
+        ],
+        "cv": 0.0276,
+        "launches": 3,
+        "n": 11,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 12868157,
+        "min": 12612228,
+        "iqr": 264064.5,
+        "p95": 13113137,
+        "ci95": [
+          12612228,
+          13140357
+        ],
+        "cv": 0.0205,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2174976,
+      "inst_rss_delta": 2600960,
+      "exec_rss_delta": 2973696,
+      "peak_rss": 24383488,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/typed-function-references/non-null-table-pipeline": {
+      "status": "ok",
+      "sha256": "7985770c142876969a0b29e765144edea615df1dec3035262f742a4a25ac9034",
+      "bytes": 250,
+      "compile": {
+        "med": 546048,
+        "min": 513024,
+        "iqr": 38016,
+        "p95": 584755.2,
+        "ci95": [
+          513024,
+          589056
+        ],
+        "cv": 0.0694,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2236.61,
+      "inst": {
+        "med": 27136,
+        "min": 17920,
+        "iqr": 9088,
+        "p95": 35200,
+        "ci95": [
+          17920,
+          36096
+        ],
+        "cv": 0.336,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 5417984,
+        "min": 5360128,
+        "iqr": 43008,
+        "p95": 5443328,
+        "ci95": [
+          5360128,
+          5446144
+        ],
+        "cv": 0.0081,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 5417984,
+        "min": 5327104,
+        "iqr": 86016,
+        "p95": 5485926.4,
+        "ci95": [
+          5346816,
+          5449984
+        ],
+        "cv": 0.0108,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 16982457,
+        "min": 15920873,
+        "iqr": 575738,
+        "p95": 17063359.8,
+        "ci95": [
+          15920873,
+          17072349
+        ],
+        "cv": 0.0384,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2547712,
+      "inst_rss_delta": 2371584,
+      "exec_rss_delta": 3137536,
+      "peak_rss": 24547328,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/typed-function-references/return-call-ref-fsm": {
+      "status": "ok",
+      "sha256": "2bd455c35a5acc38159c7e360784143850c9861503537906d6e98fa7d6fd90a6",
+      "bytes": 221,
+      "compile": {
+        "med": 524288,
+        "min": 517120,
+        "iqr": 7424,
+        "p95": 531200,
+        "ci95": [
+          517120,
+          531968
+        ],
+        "cv": 0.0142,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2429.28,
+      "inst": {
+        "med": 14080,
+        "min": 5888,
+        "iqr": 4224,
+        "p95": 14310.4,
+        "ci95": [
+          5888,
+          14336
+        ],
+        "cv": 0.4202,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 9294080,
+        "min": 9286912,
+        "iqr": 72960,
+        "p95": 9418956.8,
+        "ci95": [
+          9286912,
+          9432832
+        ],
+        "cv": 0.0088,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 9335424,
+        "min": 9278976,
+        "iqr": 74304,
+        "p95": 9414054.4,
+        "ci95": [
+          9294080,
+          9371683.2
+        ],
+        "cv": 0.0055,
+        "launches": 3,
+        "n": 10,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 19956535,
+        "min": 19896391,
+        "iqr": 202193,
+        "p95": 20266352.8,
+        "ci95": [
+          19896391,
+          20300777
+        ],
+        "cv": 0.0109,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2519040,
+      "inst_rss_delta": 2465792,
+      "exec_rss_delta": 3497984,
+      "peak_rss": 24907776,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/i64-add128-chain": {
+      "status": "ok",
+      "sha256": "bf46a3306bdac6f6e7b080f31bf00b7a8f59a574582617ef85988c8bcf972ef3",
+      "bytes": 193,
+      "compile": {
+        "med": 454912,
+        "min": 444928,
+        "iqr": 59008,
+        "p95": 552140.8,
+        "ci95": [
+          444928,
+          562944
+        ],
+        "cv": 0.1342,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2413.63,
+      "inst": {
+        "med": 8960,
+        "min": 7936,
+        "iqr": 512,
+        "p95": 8960,
+        "ci95": [
+          7936,
+          8960
+        ],
+        "cv": 0.0686,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 200704,
+        "min": 198912,
+        "iqr": 4480,
+        "p95": 207155.2,
+        "ci95": [
+          198912,
+          207872
+        ],
+        "cv": 0.0234,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 200704,
+        "min": 190720,
+        "iqr": 14208,
+        "p95": 219289.6,
+        "ci95": [
+          193024,
+          207872
+        ],
+        "cv": 0.0506,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10743686,
+        "min": 10061994,
+        "iqr": 559532,
+        "p95": 11137320.8,
+        "ci95": [
+          10061994,
+          11181058
+        ],
+        "cv": 0.0529,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2265088,
+      "inst_rss_delta": 2625536,
+      "exec_rss_delta": 3088384,
+      "peak_rss": 24498176,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/i64-mul-wide-throughput": {
+      "status": "ok",
+      "sha256": "1e2e5bdcdc8104480f94a1bb7e50137bc6e6e9ff3e77b3e080e21a482fe83e6a",
+      "bytes": 179,
+      "compile": {
+        "med": 468992,
+        "min": 467968,
+        "iqr": 1536,
+        "p95": 470835.2,
+        "ci95": [
+          467968,
+          471040
+        ],
+        "cv": 0.0033,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 2682.95,
+      "inst": {
+        "med": 7168,
+        "min": 6144,
+        "iqr": 1024,
+        "p95": 8089.6,
+        "ci95": [
+          6144,
+          8192
+        ],
+        "cv": 0.1429,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 467968,
+        "min": 462336,
+        "iqr": 4352,
+        "p95": 470732.8,
+        "ci95": [
+          462336,
+          471040
+        ],
+        "cv": 0.0095,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 469504,
+        "min": 462336,
+        "iqr": 15296,
+        "p95": 486592,
+        "ci95": [
+          464128,
+          483072
+        ],
+        "cv": 0.0199,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 10372265,
+        "min": 10016308,
+        "iqr": 229990.5,
+        "p95": 10465886.6,
+        "ci95": [
+          10016308,
+          10476289
+        ],
+        "cv": 0.0234,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2289664,
+      "inst_rss_delta": 2695168,
+      "exec_rss_delta": 3055616,
+      "peak_rss": 24465408,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/poly1305-mac-128": {
+      "status": "ok",
+      "sha256": "5bd9d2c0203f8c10477b51bb18c361806339fc957073f03488b6a933fcbf0050",
+      "bytes": 311,
+      "compile": {
+        "med": 556032,
+        "min": 542976,
+        "iqr": 26560,
+        "p95": 575680,
+        "ci95": [
+          542976,
+          577024
+        ],
+        "cv": 0.0308,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 1830.79,
+      "inst": {
+        "med": 14592,
+        "min": 13056,
+        "iqr": 4736,
+        "p95": 26854.4,
+        "ci95": [
+          13056,
+          28928
+        ],
+        "cv": 0.4199,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 186624,
+        "min": 175872,
+        "iqr": 7040,
+        "p95": 198886.4,
+        "ci95": [
+          175872,
+          200960
+        ],
+        "cv": 0.0549,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 180992,
+        "min": 161792,
+        "iqr": 16896,
+        "p95": 194816,
+        "ci95": [
+          168192,
+          186112
+        ],
+        "cv": 0.0738,
+        "launches": 4,
+        "n": 17,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 10300576.5,
+        "min": 9971986,
+        "iqr": 369837,
+        "p95": 10929223.15,
+        "ci95": [
+          9971986,
+          11027701
+        ],
+        "cv": 0.0432,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2527232,
+      "inst_rss_delta": 2678784,
+      "exec_rss_delta": 3301376,
+      "peak_rss": 24711168,
+      "vm_bytes": 6815051776,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/u256-limb-multiply": {
+      "status": "ok",
+      "sha256": "2418a3ad3cbb92c5e4863f7b1cd4577f7e5e82e0407d46384b53d0d1544434d5",
+      "bytes": 374,
+      "compile": {
+        "med": 489984,
+        "min": 467968,
+        "iqr": 16000,
+        "p95": 498969.6,
+        "ci95": [
+          467968,
+          499968
+        ],
+        "cv": 0.0337,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 1341.56,
+      "inst": {
+        "med": 7168,
+        "min": 5888,
+        "iqr": 2048,
+        "p95": 9702.4,
+        "ci95": [
+          5888,
+          9984
+        ],
+        "cv": 0.2728,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 882944,
+        "min": 881152,
+        "iqr": 1024,
+        "p95": 883174.4,
+        "ci95": [
+          881152,
+          883200
+        ],
+        "cv": 0.0013,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 883200,
+        "min": 866048,
+        "iqr": 19712,
+        "p95": 918732.8,
+        "ci95": [
+          873216,
+          912128
+        ],
+        "cv": 0.0208,
+        "launches": 3,
+        "n": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 11176601,
+        "min": 10677551,
+        "iqr": 255590.5,
+        "p95": 11187518.9,
+        "ci95": [
+          10677551,
+          11188732
+        ],
+        "cv": 0.0265,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 21409792,
+      "compile_rss_delta": 2789376,
+      "inst_rss_delta": 2699264,
+      "exec_rss_delta": 3301376,
+      "peak_rss": 24711168,
+      "vm_bytes": 2486460416,
+      "checksum_ok": true
+    }
+  }
+}
