@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22T07:41:29Z",
-  "wall_time_s": 0.153,
+  "generated_at": "2026-12-28T08:30:41Z",
+  "wall_time_s": 34.91,
   "machine": {
-    "id": "linux-amd64-5950x",
+    "id": "linux-amd64",
     "label": "AMD Ryzen 9 5950X 16-Core Processor \u00b7 linux/amd64",
     "os": "linux",
     "arch": "amd64",
@@ -20,7 +20,7 @@
     "name": "wasm2c",
     "backend": "cc",
     "kind": "aot",
-    "version": "1.0.13",
+    "version": "1.0.42",
     "language": "C/C++",
     "repository": "https://github.com/WebAssembly/wabt",
     "flags": [
@@ -31,7 +31,7 @@
   "corpus_sha256": "1bac4671c433b7be71ddfddaf3d802efe07c39d952c092e44a0d275d39ee8764",
   "policy": {
     "launches": 3,
-    "max_launches": 6,
+    "max_launches": 50,
     "target_err": 0.05,
     "outlier_filter": "tukey-iqr-1.5",
     "iterations": 5,
@@ -40,812 +40,3888 @@
   },
   "results": {
     "feature-perf/bulk-memory/memory-copy-nonoverlap": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "98524785faab979f4c65871c504a8fb1e936a0086adf0f944bb88f6fe2ede04d",
       "bytes": 196,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 35859635,
+        "min": 35582420,
+        "iqr": 250981,
+        "p95": 36061907.3,
+        "ci95": [
+          35582420,
+          36084382
+        ],
+        "cv": 0.007,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 187348.3,
+      "inst": {
+        "med": 1744,
+        "min": 1673,
+        "iqr": 215.5,
+        "p95": 2068,
+        "ci95": [
+          1673,
+          2104
+        ],
+        "cv": 0.1256,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 272497,
+        "min": 250265,
+        "iqr": 13210,
+        "p95": 276266.2,
+        "ci95": [
+          250265,
+          276685
+        ],
+        "cv": 0.0533,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 228448,
+        "min": 218785,
+        "iqr": 7091.75,
+        "p95": 243718.2,
+        "ci95": [
+          219045.5,
+          237030
+        ],
+        "cv": 0.0367,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 171060808,
+        "min": 171053323,
+        "iqr": 230628,
+        "p95": 171469201.9,
+        "ci95": [
+          171053323,
+          171514579
+        ],
+        "cv": 0.0015,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28188672,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30674944,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-copy-overlap-shift": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "61ab4ee784fdfc72c51fa807e6df09dd96306c52d4b43d4b6f93d5a352c5ca5b",
       "bytes": 189,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 38309514,
+        "min": 37871753,
+        "iqr": 389149,
+        "p95": 38615997.3,
+        "ci95": [
+          37871753,
+          38650051
+        ],
+        "cv": 0.0102,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 207560.54,
+      "inst": {
+        "med": 1743,
+        "min": 1673,
+        "iqr": 160,
+        "p95": 1968,
+        "ci95": [
+          1673,
+          1993
+        ],
+        "cv": 0.0933,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 192104,
+        "min": 178719,
+        "iqr": 9748.5,
+        "p95": 197604.8,
+        "ci95": [
+          178719,
+          198216
+        ],
+        "cv": 0.0526,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 181414,
+        "min": 172667,
+        "iqr": 5851,
+        "p95": 191238.8,
+        "ci95": [
+          173079,
+          184570
+        ],
+        "cv": 0.032,
+        "launches": 3,
+        "n": 13,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 176550236,
+        "min": 176008988,
+        "iqr": 13776160.5,
+        "p95": 200860201.7,
+        "ci95": [
+          176008988,
+          203561309
+        ],
+        "cv": 0.085,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28569600,
+      "exec_rss_delta": 565248,
+      "peak_rss": 31055872,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-fill-large-buf": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "ab99d2acee9628ae31c2b71950ba4c479f50296998870e38c5641c05bd3df37c",
       "bytes": 126,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 34385919,
+        "min": 33935756,
+        "iqr": 456245.5,
+        "p95": 34802014.2,
+        "ci95": [
+          33935756,
+          34848247
+        ],
+        "cv": 0.0133,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 279453.82,
+      "inst": {
+        "med": 1713,
+        "min": 1703,
+        "iqr": 15,
+        "p95": 1731,
+        "ci95": [
+          1703,
+          1733
+        ],
+        "cv": 0.0089,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 203336,
+        "min": 203156,
+        "iqr": 976.5,
+        "p95": 204931.7,
+        "ci95": [
+          203156,
+          205109
+        ],
+        "cv": 0.0053,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 162358,
+        "min": 160825,
+        "iqr": 2697.5,
+        "p95": 165667.35,
+        "ci95": [
+          162096.5,
+          164953
+        ],
+        "cv": 0.0107,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 173161224,
+        "min": 168829122,
+        "iqr": 6082387.5,
+        "p95": 180210629.7,
+        "ci95": [
+          168829122,
+          180993897
+        ],
+        "cv": 0.0354,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27357184,
+      "exec_rss_delta": 565248,
+      "peak_rss": 29843456,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-fill-small-chunks": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "da222e0c2d3ade488e9caf9261977c9681bd357011e90f0cb9e67154fe047f9e",
       "bytes": 153,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 35275187,
+        "min": 35050129,
+        "iqr": 546162,
+        "p95": 36055726.4,
+        "ci95": [
+          35050129,
+          36142453
+        ],
+        "cv": 0.0163,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 236090.14,
+      "inst": {
+        "med": 1703,
+        "min": 1693,
+        "iqr": 35,
+        "p95": 1757,
+        "ci95": [
+          1693,
+          1763
+        ],
+        "cv": 0.022,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 309708,
+        "min": 308135,
+        "iqr": 3601.5,
+        "p95": 314775,
+        "ci95": [
+          308135,
+          315338
+        ],
+        "cv": 0.0122,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 292545.5,
+        "min": 289720,
+        "iqr": 6943,
+        "p95": 308685.55,
+        "ci95": [
+          289900,
+          297765
+        ],
+        "cv": 0.0223,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 172558529,
+        "min": 169954348,
+        "iqr": 1337422,
+        "p95": 172622125.7,
+        "ci95": [
+          169954348,
+          172629192
+        ],
+        "cv": 0.0089,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27398144,
+      "exec_rss_delta": 561152,
+      "peak_rss": 29884416,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-init-tile-blit": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "8a5f6ae82593cf4dd502da4e2216734e3a8bf4da5f2598368f3beccef02df3ba",
       "bytes": 233,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 36472448,
+        "min": 36359244,
+        "iqr": 221424.5,
+        "p95": 36769128.5,
+        "ci95": [
+          36359244,
+          36802093
+        ],
+        "cv": 0.0063,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 160290.93,
+      "inst": {
+        "med": 1683,
+        "min": 1653,
+        "iqr": 65.5,
+        "p95": 1773.9,
+        "ci95": [
+          1653,
+          1784
+        ],
+        "cv": 0.0402,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 501511,
+        "min": 496482,
+        "iqr": 3677,
+        "p95": 503603.5,
+        "ci95": [
+          496482,
+          503836
+        ],
+        "cv": 0.0075,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 490029,
+        "min": 483217,
+        "iqr": 8216,
+        "p95": 504108.2,
+        "ci95": [
+          485912,
+          501511
+        ],
+        "cv": 0.0146,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 175494481,
+        "min": 174328138,
+        "iqr": 17595469.5,
+        "p95": 206116617.4,
+        "ci95": [
+          174328138,
+          209519077
+        ],
+        "cv": 0.1072,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27447296,
+      "exec_rss_delta": 561152,
+      "peak_rss": 29933568,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/table-copy-init-dispatch": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "9a7db5051e577f200108f9c8ebe3b9f79bc291b06f7364a5659e90b17b946d55",
       "bytes": 230,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 46592813,
+        "min": 46413321,
+        "iqr": 598271,
+        "p95": 47508158,
+        "ci95": [
+          46413321,
+          47609863
+        ],
+        "cv": 0.0138,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 207439.31,
+      "inst": {
+        "med": 391,
+        "min": 391,
+        "iqr": 0,
+        "p95": 391,
+        "ci95": [
+          391,
+          391
+        ],
+        "cv": 0,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 77477,
+        "min": 70224,
+        "iqr": 3812,
+        "p95": 77810.9,
+        "ci95": [
+          70224,
+          77848
+        ],
+        "cv": 0.0572,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 70043,
+        "min": 69732,
+        "iqr": 477,
+        "p95": 70478.5,
+        "ci95": [
+          69832,
+          70464
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 178851319,
+        "min": 178510125,
+        "iqr": 2176674.5,
+        "p95": 182462258.5,
+        "ci95": [
+          178510125,
+          182863474
+        ],
+        "cv": 0.0134,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28516352,
+      "exec_rss_delta": 565248,
+      "peak_rss": 31002624,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/custom-page-sizes/page-size-1-compact-arena": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: custom page sizes not allowed",
       "sha256": "1796462da65dbcbe10b274be401c36b597e726d5dc9b8865ee972fbe70fc4a67",
       "bytes": 196,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/custom-page-sizes/page-size-1-micro-alloc": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: custom page sizes not allowed",
       "sha256": "8f0ec9d8868b47edefaf50f6f82abf3fd86d057494349fc5fcdd943b4d4f6a91",
       "bytes": 219,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/custom-page-sizes/page-size-1-vs-64k-copy": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: custom page sizes not allowed",
       "sha256": "0b899bd4c954638af96c0e7e07f7ba6c3d01c2ccc7478f342ce4dc7461714277",
       "bytes": 205,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/exceptions/parser-backtrack-exn": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "link harness: exit status 1: /usr/bin/ld: /tmp/wasmfyi-wasm2c-459511671/mod.o: in function `w2c_mod_run_0.isra.0':\nmod.c:(.text+0x46): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x64): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xa3): undefined reference to `wasm_rt_get_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xcd): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xd2): undefined reference to `wasm_rt_exception_tag'\n/usr/bin/ld: mod.c:(.text+0xe3): undefined reference to `wasm_rt_exception'\n/usr/bin/ld: mod.c:(.text+0x12b): undefined reference to `wasm_rt_load_exception'\n/usr/bin/ld: mod.c:(.text+0x130): undefined reference to `wasm_rt_throw'\n/usr/bin/ld: mod.c:(.text+0x135): undefined reference to `wasm_rt_throw'\ncollect2: error: ld returned 1 exit status",
       "sha256": "c3c5b0d5a358423cffcdf8b0a15880109a9cb6a6de530aa514ea6d3ac7b58ac0",
       "bytes": 221,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/exceptions/throw-catch-deep-unwind": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "link harness: exit status 1: /usr/bin/ld: /tmp/wasmfyi-wasm2c-4037776782/mod.o: in function `w2c_mod_recurse':\nmod.c:(.text+0x60): undefined reference to `wasm_rt_load_exception'\n/usr/bin/ld: mod.c:(.text+0x65): undefined reference to `wasm_rt_throw'\n/usr/bin/ld: /tmp/wasmfyi-wasm2c-4037776782/mod.o: in function `w2c_mod_run_0':\nmod.c:(.text+0xb6): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xe2): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x10e): undefined reference to `wasm_rt_get_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x136): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x13b): undefined reference to `wasm_rt_exception_tag'\n/usr/bin/ld: mod.c:(.text+0x14c): undefined reference to `wasm_rt_exception'\n/usr/bin/ld: mod.c:(.text+0x181): undefined reference to `wasm_rt_throw'\ncollect2: error: ld returned 1 exit status",
       "sha256": "cb394670462bfde7b90357b27b246dff5d4da6808e5c5bdb5712cec008929c1f",
       "bytes": 189,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/exceptions/throw-catch-shallow": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "link harness: exit status 1: /usr/bin/ld: /tmp/wasmfyi-wasm2c-1765743622/mod.o: in function `w2c_mod_run_0.isra.0':\nmod.c:(.text+0x39): undefined reference to `wasm_rt_get_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x5f): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x64): undefined reference to `wasm_rt_exception_tag'\n/usr/bin/ld: mod.c:(.text+0x75): undefined reference to `wasm_rt_exception'\n/usr/bin/ld: mod.c:(.text+0xbd): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xe0): undefined reference to `wasm_rt_load_exception'\n/usr/bin/ld: mod.c:(.text+0xe5): undefined reference to `wasm_rt_throw'\n/usr/bin/ld: mod.c:(.text+0xea): undefined reference to `wasm_rt_throw'\ncollect2: error: ld returned 1 exit status",
       "sha256": "f130a0fc098f6ba4e0e313cbd2aa364b052ac488976d40ccfe2f98d6249ef68d",
       "bytes": 154,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/exceptions/throw-ref-rethrow-chain": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "link harness: exit status 1: /usr/bin/ld: /tmp/wasmfyi-wasm2c-2201941474/mod.o: in function `w2c_mod_middle.isra.0':\nmod.c:(.text+0x3d): undefined reference to `wasm_rt_get_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x65): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x86): undefined reference to `wasm_rt_load_exception'\n/usr/bin/ld: mod.c:(.text+0x8b): undefined reference to `wasm_rt_throw'\n/usr/bin/ld: mod.c:(.text+0xa5): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xaa): undefined reference to `wasm_rt_exception_tag'\n/usr/bin/ld: mod.c:(.text+0xb7): undefined reference to `wasm_rt_exception_size'\n/usr/bin/ld: mod.c:(.text+0xc3): undefined reference to `wasm_rt_exception_size'\n/usr/bin/ld: mod.c:(.text+0xcb): undefined reference to `wasm_rt_exception'\n/usr/bin/ld: mod.c:(.text+0x12c): undefined reference to `wasm_rt_load_exception'\n/usr/bin/ld: mod.c:(.text+0x131): undefined reference to `wasm_rt_throw'\n/usr/bin/ld: /tmp/wasmfyi-wasm2c-2201941474/mod.o: in function `w2c_mod_run_0':\nmod.c:(.text+0x189): undefined reference to `wasm_rt_get_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x1b1): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x1b6): undefined reference to `wasm_rt_exception_tag'\n/usr/bin/ld: mod.c:(.text+0x1c7): undefined reference to `wasm_rt_exception'\n/usr/bin/ld: mod.c:(.text+0x216): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x229): undefined reference to `wasm_rt_throw'\ncollect2: error: ld returned 1 exit status",
       "sha256": "3bd7b20f60de18847e11f64b35994d3417a46448b55780ea237acb143e4b8a3e",
       "bytes": 247,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/exceptions/try-table-zero-cost-happy": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "link harness: exit status 1: /usr/bin/ld: /tmp/wasmfyi-wasm2c-4169045505/mod.o: in function `w2c_mod_run_0.isra.0':\nmod.c:(.text+0x46): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x6f): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0x8d): undefined reference to `wasm_rt_get_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xb5): undefined reference to `wasm_rt_set_unwind_target'\n/usr/bin/ld: mod.c:(.text+0xba): undefined reference to `wasm_rt_exception_tag'\n/usr/bin/ld: mod.c:(.text+0xcb): undefined reference to `wasm_rt_exception'\n/usr/bin/ld: mod.c:(.text+0x11a): undefined reference to `wasm_rt_load_exception'\n/usr/bin/ld: mod.c:(.text+0x11f): undefined reference to `wasm_rt_throw'\n/usr/bin/ld: mod.c:(.text+0x124): undefined reference to `wasm_rt_throw'\ncollect2: error: ld returned 1 exit status",
       "sha256": "e3004c503e5a50b7019aaef7506dfebf8fd91ec649c3003007c8404fa33037f1",
       "bytes": 183,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/extended-const/computed-elem-dispatch": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: /root/wasm.fyi/corpora/feature-perf/extended-const/computed-elem-dispatch/out.wasm:000003e: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/computed-elem-dispatch/out.wasm:0000040: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/computed-elem-dispatch/out.wasm:000004d: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/computed-elem-dispatch/out.wasm:000004f: error: initializer expression can only reference an imported global",
       "sha256": "b59f0be7c7243da4a76566a2591d385ab298cb6f17c92609add3abb8a802eca5",
       "bytes": 240,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/extended-const/const-expr-global-chain": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: /root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000025: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000027: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000030: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000032: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:000003b: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000040: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000046: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:000005a: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/const-expr-global-chain/out.wasm:0000065: error: initializer expression can only reference an imported global",
       "sha256": "902989d0115ef4c2b79e0db29bb5c2761ec241215b62278bea98ce1d583c7db9",
       "bytes": 262,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/extended-const/relocated-data-segments": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: /root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:0000080: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:0000082: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:000009b: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:000009d: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:00000b6: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:00000b8: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:00000d1: error: initializer expression can only reference an imported global\n/root/wasm.fyi/corpora/feature-perf/extended-const/relocated-data-segments/out.wasm:00000d3: error: initializer expression can only reference an imported global",
       "sha256": "703218273c0811c362f7a1250f04963ed84c0d123a6b891ce599a5f4280b22d7",
       "bytes": 295,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/array-bulk-copy-fill": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5e)",
       "sha256": "ae3044ac63bba9ba1d4a41322da16129c6a868f9631951423b5c3890ae3b523f",
       "bytes": 204,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/array-i32-shellsort": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5e)",
       "sha256": "47c0fd143bcf40d163642bebfaebac5eb82940ebbbc9f448dfc308b9c178d073",
       "bytes": 369,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/binary-tree-build-sum": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5f)",
       "sha256": "ece5f05de4e9d46e2c069610e9debb1cfa85d419137bd7683ff877d3de8ee025",
       "bytes": 267,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/closure-env-dispatch": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x4e)",
       "sha256": "1e99602a14a074403ca496c6e15a18185f58245a8d3a976ca49476f006514705",
       "bytes": 280,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/gc-graph-bfs": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x4e)",
       "sha256": "1c96c7ef112504c344248c347737944ff5520c14b0bb3a7cff2b5815457e81bf",
       "bytes": 542,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/i31-tagged-values": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5f)",
       "sha256": "c6ded4867ca8637d1fb660c144ff6d85ee96cacc5c2a79c634b812210941d7fe",
       "bytes": 292,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/linked-list-reverse-map": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5f)",
       "sha256": "5d526f05cbc76651c9d43f987e2833fb7c5bf5bc8b17b2724f681d8394c72acc",
       "bytes": 325,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/struct-alloc-churn": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5f)",
       "sha256": "21faf909b33b3533c944fbdcaf710e623944aef0f95e17e6fcb22a39161c5ab6",
       "bytes": 150,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/struct-field-get-set": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x5f)",
       "sha256": "84b374ddaa4083bff0cfd644202ca682d1963e5862825498d93bf45c3b343a37",
       "bytes": 206,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/gc/subtyping-ast-eval": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000000c: error: unexpected type form (got 0x4e)",
       "sha256": "4938faf81221689b1d678f0d29430e8f5c2368f000ff35b255f93318804892ff",
       "bytes": 434,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/memory64/mem64-bulk-copy-fill": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "7dc9ba0a974deb281cfbf8f6d65e3e06c5e8d6b8c11c334b1b3a8dfbed218587",
       "bytes": 146,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 36270305,
+        "min": 36140639,
+        "iqr": 768433,
+        "p95": 37536785,
+        "ci95": [
+          36140639,
+          37677505
+        ],
+        "cv": 0.0232,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 254388.99,
+      "inst": {
+        "med": 2154,
+        "min": 2124,
+        "iqr": 40,
+        "p95": 2199,
+        "ci95": [
+          2124,
+          2204
+        ],
+        "cv": 0.0187,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 233183,
+        "min": 217753,
+        "iqr": 8771.5,
+        "p95": 235084.7,
+        "ci95": [
+          217753,
+          235296
+        ],
+        "cv": 0.0419,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 189455,
+        "min": 185963,
+        "iqr": 2312,
+        "p95": 196862.1,
+        "ci95": [
+          188227,
+          191198.74
+        ],
+        "cv": 0.0218,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 177015886,
+        "min": 174968762,
+        "iqr": 1507381,
+        "p95": 177886760.2,
+        "ci95": [
+          174968762,
+          177983524
+        ],
+        "cv": 0.0087,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27811840,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30298112,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-hash-table": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "6375c8720a5b50f2f4c727b9befb04e268837b39b186cdd12a5f08567c7dfb2c",
       "bytes": 357,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 40181055,
+        "min": 39878863,
+        "iqr": 364977.5,
+        "p95": 40566041.7,
+        "ci95": [
+          39878863,
+          40608818
+        ],
+        "cv": 0.0091,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 115253.22,
+      "inst": {
+        "med": 1933,
+        "min": 1854,
+        "iqr": 170,
+        "p95": 2167.9,
+        "ci95": [
+          1854,
+          2194
+        ],
+        "cv": 0.0892,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 171024,
+        "min": 169121,
+        "iqr": 1302.5,
+        "p95": 171655.8,
+        "ci95": [
+          169121,
+          171726
+        ],
+        "cv": 0.0079,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 149393,
+        "min": 141128,
+        "iqr": 6442,
+        "p95": 152525,
+        "ci95": [
+          141218,
+          151728
+        ],
+        "cv": 0.0289,
+        "launches": 3,
+        "n": 11,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 181190769,
+        "min": 178764055,
+        "iqr": 7792651.5,
+        "p95": 193033499.1,
+        "ci95": [
+          178764055,
+          194349358
+        ],
+        "cv": 0.0454,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27791360,
+      "exec_rss_delta": 557056,
+      "peak_rss": 30277632,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-random-gather": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "c093d0c23979b8c17758bfe56d32f4c7ea05573076fa869df25083ea3af30f7b",
       "bytes": 221,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 35561149,
+        "min": 35494012,
+        "iqr": 1055427.5,
+        "p95": 37400495.2,
+        "ci95": [
+          35494012,
+          37604867
+        ],
+        "cv": 0.0331,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 164772.02,
+      "inst": {
+        "med": 2344,
+        "min": 2335,
+        "iqr": 9.5,
+        "p95": 2353,
+        "ci95": [
+          2335,
+          2354
+        ],
+        "cv": 0.0041,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 289329,
+        "min": 279471,
+        "iqr": 4989,
+        "p95": 289437,
+        "ci95": [
+          279471,
+          289449
+        ],
+        "cv": 0.02,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 223023,
+        "min": 219136,
+        "iqr": 4683.5,
+        "p95": 227340.8,
+        "ci95": [
+          219707,
+          225498
+        ],
+        "cv": 0.0135,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 174618488,
+        "min": 173554189,
+        "iqr": 2552088,
+        "p95": 178254377.3,
+        "ci95": [
+          173554189,
+          178658365
+        ],
+        "cv": 0.0153,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27684864,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30171136,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-sequential-sum": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "444b3fa3bb1b6864bcde1862a252107ad843385c16698bc319d5ea5c434e6077",
       "bytes": 200,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 35285306,
+        "min": 34716497,
+        "iqr": 711795,
+        "p95": 36054608.9,
+        "ci95": [
+          34716497,
+          36140087
+        ],
+        "cv": 0.0203,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 180660.77,
+      "inst": {
+        "med": 2114,
+        "min": 1924,
+        "iqr": 461,
+        "p95": 2772.8,
+        "ci95": [
+          1924,
+          2846
+        ],
+        "cv": 0.2122,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 328694,
+        "min": 312884,
+        "iqr": 15975,
+        "p95": 343220,
+        "ci95": [
+          312884,
+          344834
+        ],
+        "cv": 0.0486,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 260339,
+        "min": 256466,
+        "iqr": 8813.75,
+        "p95": 272135.05,
+        "ci95": [
+          257278,
+          269676.5
+        ],
+        "cv": 0.0226,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 173974497,
+        "min": 170263626,
+        "iqr": 3734286,
+        "p95": 177356427.9,
+        "ci95": [
+          170263626,
+          177732198
+        ],
+        "cv": 0.0215,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27693056,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30179328,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-shellsort": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "5f6778c9c155516ba1ecab09ffc926346cdbdf0aecf707a5874fddfa63f2e2f8",
       "bytes": 358,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 43713900,
+        "min": 43200625,
+        "iqr": 776218,
+        "p95": 44649144.9,
+        "ci95": [
+          43200625,
+          44753061
+        ],
+        "cv": 0.018,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 125036.41,
+      "inst": {
+        "med": 17703,
+        "min": 16792,
+        "iqr": 2660,
+        "p95": 21671.1,
+        "ci95": [
+          16792,
+          22112
+        ],
+        "cv": 0.1508,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 816850,
+        "min": 813193,
+        "iqr": 7905.5,
+        "p95": 827788.6,
+        "ci95": [
+          813193,
+          829004
+        ],
+        "cv": 0.0101,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 815828.5,
+        "min": 799056,
+        "iqr": 9243,
+        "p95": 823170.1,
+        "ci95": [
+          807697.5,
+          819936
+        ],
+        "cv": 0.0089,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 182161903,
+        "min": 182053336,
+        "iqr": 1871266,
+        "p95": 185432471.5,
+        "ci95": [
+          182053336,
+          185795868
+        ],
+        "cv": 0.0116,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28241920,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30728192,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/memory64/table64-indirect-dispatch": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "d94f345fe922901b95a9769ad48a415d6f4c8185278ffe3c1975d38094c1a8d2",
       "bytes": 204,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 47170809,
+        "min": 46599605,
+        "iqr": 855098,
+        "p95": 48195901.8,
+        "ci95": [
+          46599605,
+          48309801
+        ],
+        "cv": 0.0184,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 236778.96,
+      "inst": {
+        "med": 390,
+        "min": 381,
+        "iqr": 606,
+        "p95": 1472.7,
+        "ci95": [
+          381,
+          1593
+        ],
+        "cv": 0.8847,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 280372,
+        "min": 280342,
+        "iqr": 3962.5,
+        "p95": 287477.5,
+        "ci95": [
+          280342,
+          288267
+        ],
+        "cv": 0.0161,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 283628.5,
+        "min": 280222,
+        "iqr": 5755.75,
+        "p95": 287921.85,
+        "ci95": [
+          280342,
+          286734
+        ],
+        "cv": 0.0106,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 183613176,
+        "min": 182554869,
+        "iqr": 2683497.5,
+        "p95": 187490995.2,
+        "ci95": [
+          182554869,
+          187921864
+        ],
+        "cv": 0.0154,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28434432,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30920704,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-memory/cross-mem-bulk-copy": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "c282af17a682f478217c7aed26288281761c5b4dcbff6af9cbcc93f5dcae688e",
       "bytes": 203,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 40779872,
+        "min": 40767118,
+        "iqr": 508224.5,
+        "p95": 41683197.5,
+        "ci95": [
+          40767118,
+          41783567
+        ],
+        "cv": 0.0142,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 205707.33,
+      "inst": {
+        "med": 2755,
+        "min": 2585,
+        "iqr": 5445.5,
+        "p95": 12403.9,
+        "ci95": [
+          2585,
+          13476
+        ],
+        "cv": 0.9948,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 433352,
+        "min": 431919,
+        "iqr": 8005.5,
+        "p95": 446472.2,
+        "ci95": [
+          431919,
+          447930
+        ],
+        "cv": 0.0202,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 394934,
+        "min": 390942,
+        "iqr": 13362.75,
+        "p95": 418273.15,
+        "ci95": [
+          392720.5,
+          409207
+        ],
+        "cv": 0.0279,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 196397193,
+        "min": 196359012,
+        "iqr": 3503388,
+        "p95": 202668928.5,
+        "ci95": [
+          196359012,
+          203365788
+        ],
+        "cv": 0.0203,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27709440,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30195712,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-memory/dual-mem-stream-filter": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "2e04e3dca4a1892846f36ca08accc8c0f98615bbbea8b843df9a371a7fd76a3a",
       "bytes": 268,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 42174338,
+        "min": 39446602,
+        "iqr": 2159267.5,
+        "p95": 43606057.1,
+        "ci95": [
+          39446602,
+          43765137
+        ],
+        "cv": 0.0523,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 161143.74,
+      "inst": {
+        "med": 2735,
+        "min": 2695,
+        "iqr": 30,
+        "p95": 2753,
+        "ci95": [
+          2695,
+          2755
+        ],
+        "cv": 0.0112,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 840334,
+        "min": 826227,
+        "iqr": 9824,
+        "p95": 845320.9,
+        "ci95": [
+          826227,
+          845875
+        ],
+        "cv": 0.0121,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 819169.5,
+        "min": 811800,
+        "iqr": 14860.75,
+        "p95": 838816.9,
+        "ci95": [
+          812642,
+          829504
+        ],
+        "cv": 0.0117,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 196441007,
+        "min": 195796174,
+        "iqr": 7767709.5,
+        "p95": 209842534.4,
+        "ci95": [
+          195796174,
+          211331593
+        ],
+        "cv": 0.0437,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27717632,
+      "exec_rss_delta": 557056,
+      "peak_rss": 30203904,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-memory/mem-sandbox-checksum": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "f263e3fc8650fead773149b7899150ffe5c719604ad0f17a5f565c47fe9cbf3c",
       "bytes": 269,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 39699272,
+        "min": 39601165,
+        "iqr": 74987.5,
+        "p95": 39745953.2,
+        "ci95": [
+          39601165,
+          39751140
+        ],
+        "cv": 0.0019,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 151122.88,
+      "inst": {
+        "med": 2715,
+        "min": 2595,
+        "iqr": 100,
+        "p95": 2787,
+        "ci95": [
+          2595,
+          2795
+        ],
+        "cv": 0.0373,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 259572,
+        "min": 259182,
+        "iqr": 5280,
+        "p95": 268725,
+        "ci95": [
+          259182,
+          269742
+        ],
+        "cv": 0.0228,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 259572,
+        "min": 253281,
+        "iqr": 7810,
+        "p95": 268963.6,
+        "ci95": [
+          254764,
+          263490
+        ],
+        "cv": 0.0202,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 190067974,
+        "min": 189305489,
+        "iqr": 1822808,
+        "p95": 192662791.9,
+        "ci95": [
+          189305489,
+          192951105
+        ],
+        "cv": 0.0101,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27684864,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30171136,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-memory/quad-mem-interleaved-access": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "6ea646c1238d913950a9b20133ed2780cd75f564970343f1d7d6a2643a30b3e7",
       "bytes": 320,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 41497414,
+        "min": 41302994,
+        "iqr": 135788,
+        "p95": 41566854.4,
+        "ci95": [
+          41302994,
+          41574570
+        ],
+        "cv": 0.0034,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 132791.72,
+      "inst": {
+        "med": 4018,
+        "min": 3797,
+        "iqr": 421,
+        "p95": 4576.9,
+        "ci95": [
+          3797,
+          4639
+        ],
+        "cv": 0.1052,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 11510452,
+        "min": 11480806,
+        "iqr": 355769.5,
+        "p95": 12124155.7,
+        "ci95": [
+          11480806,
+          12192345
+        ],
+        "cv": 0.0343,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 11441221,
+        "min": 11308959,
+        "iqr": 120901,
+        "p95": 11498266.6,
+        "ci95": [
+          11329058,
+          11484568
+        ],
+        "cv": 0.0064,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 205706009,
+        "min": 204940627,
+        "iqr": 14479634.5,
+        "p95": 231080507.3,
+        "ci95": [
+          204940627,
+          233899896
+        ],
+        "cv": 0.0768,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27738112,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30224384,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-memory/triple-mem-soa-join": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "d6492425d4a897abc4c98188ce47cd0591fbc6f57524d9dd9375640f7bd68863",
       "bytes": 288,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 39241343,
+        "min": 39088342,
+        "iqr": 761340,
+        "p95": 40474054.1,
+        "ci95": [
+          39088342,
+          40611022
+        ],
+        "cv": 0.0211,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 139524.78,
+      "inst": {
+        "med": 3296,
+        "min": 3236,
+        "iqr": 65.5,
+        "p95": 3359.9,
+        "ci95": [
+          3236,
+          3367
+        ],
+        "cv": 0.0199,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1422139,
+        "min": 1409865,
+        "iqr": 12794.5,
+        "p95": 1434122.5,
+        "ci95": [
+          1409865,
+          1435454
+        ],
+        "cv": 0.009,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1424153,
+        "min": 1409865,
+        "iqr": 9769,
+        "p95": 1434865.4,
+        "ci95": [
+          1418010,
+          1433991
+        ],
+        "cv": 0.0055,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 190757612,
+        "min": 189743607,
+        "iqr": 933473,
+        "p95": 191525258.9,
+        "ci95": [
+          189743607,
+          191610553
+        ],
+        "cv": 0.0049,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27701248,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30187520,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/block-if-multi-select": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "c9c40371bb90ab8ebc35d5df741678d316c74ad15278a89512c55d95305f4e4b",
       "bytes": 182,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 36213638,
+        "min": 35655288,
+        "iqr": 185454.5,
+        "p95": 38714037.25,
+        "ci95": [
+          35882889.5,
+          37923772.5
+        ],
+        "cv": 0.0384,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 203751.46,
+      "inst": {
+        "med": 160,
+        "min": 150,
+        "iqr": 1,
+        "p95": 168.2,
+        "ci95": [
+          150,
+          170
+        ],
+        "cv": 0.0442,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 130328,
+        "min": 124056,
+        "iqr": 7101.5,
+        "p95": 140008,
+        "ci95": [
+          126906.5,
+          138688
+        ],
+        "cv": 0.0477,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 118485,
+        "min": 115620,
+        "iqr": 10220.5,
+        "p95": 131151,
+        "ci95": [
+          116285.39,
+          126341.82
+        ],
+        "cv": 0.0484,
+        "launches": 6,
+        "n": 27,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 171696663,
+        "min": 169187523,
+        "iqr": 1515425,
+        "p95": 173636711.4,
+        "ci95": [
+          169187523,
+          173988643
+        ],
+        "cv": 0.0104,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27676672,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30162944,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/complex-fft-butterfly": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "3473a7a48cfde7e6e916841b0f12d20b7154f83ff83f3499b82682eb8dc28642",
       "bytes": 415,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 40606433,
+        "min": 39328608,
+        "iqr": 707557.5,
+        "p95": 40729994,
+        "ci95": [
+          39328608,
+          40743723
+        ],
+        "cv": 0.0194,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 100195.15,
+      "inst": {
+        "med": 161,
+        "min": 160,
+        "iqr": 5.5,
+        "p95": 170,
+        "ci95": [
+          160,
+          171
+        ],
+        "cv": 0.0371,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1449540,
+        "min": 1440944,
+        "iqr": 6126.5,
+        "p95": 1452831.3,
+        "ci95": [
+          1440944,
+          1453197
+        ],
+        "cv": 0.0043,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1442567.5,
+        "min": 1433240,
+        "iqr": 12920,
+        "p95": 1459778.2,
+        "ci95": [
+          1439030,
+          1453197
+        ],
+        "cv": 0.0068,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 170751200,
+        "min": 168436398,
+        "iqr": 7664523,
+        "p95": 182464019.6,
+        "ci95": [
+          168436398,
+          183765444
+        ],
+        "cv": 0.0474,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 29106176,
+      "exec_rss_delta": 565248,
+      "peak_rss": 31592448,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/divmod-pair-calls": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "7e2fa450f2e57facdee82586499a31596e18acd775b2e7dc09142fed30105365",
       "bytes": 219,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 36067821,
+        "min": 34629201,
+        "iqr": 15360562.5,
+        "p95": 62422075.5,
+        "ci95": [
+          34629201,
+          65350326
+        ],
+        "cv": 0.3823,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 168645.88,
+      "inst": {
+        "med": 161,
+        "min": 160,
+        "iqr": 70.5,
+        "p95": 287,
+        "ci95": [
+          160,
+          301
+        ],
+        "cv": 0.3913,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 572586,
+        "min": 570783,
+        "iqr": 7800,
+        "p95": 585003.3,
+        "ci95": [
+          570783,
+          586383
+        ],
+        "cv": 0.0148,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 572586,
+        "min": 569441,
+        "iqr": 7575,
+        "p95": 580493.2,
+        "ci95": [
+          570232,
+          579389
+        ],
+        "cv": 0.0074,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 171298058,
+        "min": 164984077,
+        "iqr": 21415863,
+        "p95": 204164028.5,
+        "ci95": [
+          164984077,
+          207815803
+        ],
+        "cv": 0.1275,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27684864,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30171136,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/extended-gcd-triple": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "1cf69b3da29e50a99f2fa66d24438696a819be1a4224e18bf5068c175da2521a",
       "bytes": 245,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 44745757,
+        "min": 43826613,
+        "iqr": 2563640,
+        "p95": 48533079.4,
+        "ci95": [
+          43826613,
+          48953893
+        ],
+        "cv": 0.0596,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 187019,
+      "inst": {
+        "med": 160,
+        "min": 160,
+        "iqr": 0.5,
+        "p95": 160.9,
+        "ci95": [
+          160,
+          161
+        ],
+        "cv": 0.0036,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1074108,
+        "min": 1056294,
+        "iqr": 12258.5,
+        "p95": 1080140.7,
+        "ci95": [
+          1056294,
+          1080811
+        ],
+        "cv": 0.0118,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1059641,
+        "min": 1049852,
+        "iqr": 13578.5,
+        "p95": 1104521.45,
+        "ci95": [
+          1056294,
+          1074108
+        ],
+        "cv": 0.0172,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 184158321,
+        "min": 177575701,
+        "iqr": 10402514,
+        "p95": 196958488.2,
+        "ci95": [
+          177575701,
+          198380729
+        ],
+        "cv": 0.057,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28344320,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30830592,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/loop-carried-fib-matrix": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "d30e6ae0e56fc2011d093d3e0373bd1c7256e34fa79b1df360614d36549bd397",
       "bytes": 149,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 35124561,
+        "min": 34179678,
+        "iqr": 648811,
+        "p95": 35442026.1,
+        "ci95": [
+          34179678,
+          35477300
+        ],
+        "cv": 0.0192,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 241392.96,
+      "inst": {
+        "med": 161,
+        "min": 161,
+        "iqr": 49.5,
+        "p95": 250.1,
+        "ci95": [
+          161,
+          260
+        ],
+        "cv": 0.2946,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 177176,
+        "min": 174291,
+        "iqr": 4839,
+        "p95": 183289.7,
+        "ci95": [
+          174291,
+          183969
+        ],
+        "cv": 0.0278,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 177146,
+        "min": 174270,
+        "iqr": 1943,
+        "p95": 182436.6,
+        "ci95": [
+          174601.24,
+          178499
+        ],
+        "cv": 0.0156,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 165931375,
+        "min": 165677772,
+        "iqr": 7573937.5,
+        "p95": 179336219.8,
+        "ci95": [
+          165677772,
+          180825647
+        ],
+        "cv": 0.0508,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27496448,
+      "exec_rss_delta": 565248,
+      "peak_rss": 29982720,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/counter-hot-loop": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "9f33550b6af750d775eab7e015b9f5ce70d577b0472046f677ee024b0d159b22",
       "bytes": 267,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 43922766,
+        "min": 42967763,
+        "iqr": 5830915,
+        "p95": 53558910.3,
+        "ci95": [
+          42967763,
+          54629593
+        ],
+        "cv": 0.1373,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 168452.86,
+      "inst": {
+        "med": 170,
+        "min": 160,
+        "iqr": 10.5,
+        "p95": 179.9,
+        "ci95": [
+          160,
+          181
+        ],
+        "cv": 0.0617,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 265223,
+        "min": 263701,
+        "iqr": 7293.5,
+        "p95": 276981.5,
+        "ci95": [
+          263701,
+          278288
+        ],
+        "cv": 0.0298,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 264422,
+        "min": 262798,
+        "iqr": 1939.25,
+        "p95": 265949.85,
+        "ci95": [
+          262813.5,
+          265223
+        ],
+        "cv": 0.0048,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 189625817,
+        "min": 188529045,
+        "iqr": 6713308.5,
+        "p95": 200722677.5,
+        "ci95": [
+          188529045,
+          201955662
+        ],
+        "cv": 0.0386,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27951104,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30437376,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/fp-pid-controller": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "8239bd0f387a9e5eb88b031a588f0970033d7e09ea25d1901ce0277eeb175873",
       "bytes": 458,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 44812534,
+        "min": 44612525,
+        "iqr": 672290.5,
+        "p95": 45842648.8,
+        "ci95": [
+          44612525,
+          45957106
+        ],
+        "cv": 0.0161,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 100192.22,
+      "inst": {
+        "med": 160,
+        "min": 160,
+        "iqr": 5.5,
+        "p95": 169.9,
+        "ci95": [
+          160,
+          171
+        ],
+        "cv": 0.0388,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1521287,
+        "min": 1510657,
+        "iqr": 7644,
+        "p95": 1525479.2,
+        "ci95": [
+          1510657,
+          1525945
+        ],
+        "cv": 0.0052,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1521287,
+        "min": 1510657,
+        "iqr": 5235,
+        "p95": 4270914.5,
+        "ci95": [
+          1511779,
+          1534161
+        ],
+        "cv": 0.819,
+        "unstable": true,
+        "launches": 3,
+        "n": 11,
+        "outliers_removed": 2,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 212971236,
+        "min": 190022029,
+        "iqr": 17329252,
+        "p95": 223509603.3,
+        "ci95": [
+          190022029,
+          224680533
+        ],
+        "cv": 0.0843,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 29077504,
+      "exec_rss_delta": 565248,
+      "peak_rss": 31563776,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/lexer-cursor-state": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "775f30a13046ab9a002d23dd44960db2c99601a5e319ea804f75f58d22bb791c",
       "bytes": 482,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 46036949,
+        "min": 45259533,
+        "iqr": 675701.5,
+        "p95": 46553537.3,
+        "ci95": [
+          45259533,
+          46610936
+        ],
+        "cv": 0.0148,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 97804.64,
+      "inst": {
+        "med": 2314,
+        "min": 2295,
+        "iqr": 20,
+        "p95": 2332.9,
+        "ci95": [
+          2295,
+          2335
+        ],
+        "cv": 0.0086,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 255464,
+        "min": 245165,
+        "iqr": 7830,
+        "p95": 260288.9,
+        "ci95": [
+          245165,
+          260825
+        ],
+        "cv": 0.0314,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 233573,
+        "min": 222673,
+        "iqr": 20499,
+        "p95": 250070.6,
+        "ci95": [
+          225468,
+          246638
+        ],
+        "cv": 0.0469,
+        "launches": 3,
+        "n": 13,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 197433862,
+        "min": 195589913,
+        "iqr": 4486658.5,
+        "p95": 203850293.2,
+        "ci95": [
+          195589913,
+          204563230
+        ],
+        "cv": 0.0238,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28196864,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30683136,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/xorshift-prng-state": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "6eb601c45dcb0aae388036a88d6805fc5d777743f8c00de2197d13cfdab1dfe2",
       "bytes": 258,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 38318351,
+        "min": 37796501,
+        "iqr": 1591059,
+        "p95": 40712592.2,
+        "ci95": [
+          37796501,
+          40978619
+        ],
+        "cv": 0.0437,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 152085.24,
+      "inst": {
+        "med": 170,
+        "min": 161,
+        "iqr": 24.5,
+        "p95": 206,
+        "ci95": [
+          161,
+          210
+        ],
+        "cv": 0.1446,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 224887,
+        "min": 223735,
+        "iqr": 48997.5,
+        "p95": 312045.7,
+        "ci95": [
+          223735,
+          321730
+        ],
+        "cv": 0.219,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 222437.5,
+        "min": 217813,
+        "iqr": 7980.25,
+        "p95": 241650.4,
+        "ci95": [
+          217814,
+          236659
+        ],
+        "cv": 0.0403,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 190459777,
+        "min": 180191814,
+        "iqr": 6573999.5,
+        "p95": 193051809.4,
+        "ci95": [
+          180191814,
+          193339813
+        ],
+        "cv": 0.0368,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27672576,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30158848,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/externref-slot-ring": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "74bd2f2371fe5d62db564e625a4dbdc93f98200f1667f3e1356ee54fe1373fd7",
       "bytes": 166,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 41517793,
+        "min": 40561638,
+        "iqr": 786943.5,
+        "p95": 42073751.8,
+        "ci95": [
+          40561638,
+          42135525
+        ],
+        "cv": 0.0192,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 256109.76,
+      "inst": {
+        "med": 531,
+        "min": 371,
+        "iqr": 470.5,
+        "p95": 1233.9,
+        "ci95": [
+          371,
+          1312
+        ],
+        "cv": 0.6822,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 334385,
+        "min": 322592,
+        "iqr": 6327,
+        "p95": 335159.9,
+        "ci95": [
+          322592,
+          335246
+        ],
+        "cv": 0.0214,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 335858,
+        "min": 322592,
+        "iqr": 2596,
+        "p95": 339943.2,
+        "ci95": [
+          334319.5,
+          339254
+        ],
+        "cv": 0.0163,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 196183790,
+        "min": 193435554,
+        "iqr": 2534694,
+        "p95": 198272826.8,
+        "ci95": [
+          193435554,
+          198504942
+        ],
+        "cv": 0.0129,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27328512,
+      "exec_rss_delta": 565248,
+      "peak_rss": 29814784,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/funcref-select-pipeline": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "ed8a0f4e482ac35e8cce69a08c86be36d36d3bbfd04b8a4469f54f27e5470612",
       "bytes": 239,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 46723812,
+        "min": 46369189,
+        "iqr": 6181740,
+        "p95": 57531783.3,
+        "ci95": [
+          46369189,
+          58732669
+        ],
+        "cv": 0.1391,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 200189.05,
+      "inst": {
+        "med": 340,
+        "min": 331,
+        "iqr": 4.5,
+        "p95": 340,
+        "ci95": [
+          331,
+          340
+        ],
+        "cv": 0.0154,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 549272,
+        "min": 545816,
+        "iqr": 1928.5,
+        "p95": 549632.9,
+        "ci95": [
+          545816,
+          549673
+        ],
+        "cv": 0.0039,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 549272,
+        "min": 532391,
+        "iqr": 7503.5,
+        "p95": 556612.1,
+        "ci95": [
+          534544,
+          551156
+        ],
+        "cv": 0.0144,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 208746679,
+        "min": 199791425,
+        "iqr": 9223467.5,
+        "p95": 217289191.9,
+        "ci95": [
+          199791425,
+          218238360
+        ],
+        "cv": 0.0442,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27906048,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30392320,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/multi-table-call-indirect": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "f5993c26af2395e4d3f3462707005e8aa94927ffe0deda663ea63359a30ab4a5",
       "bytes": 395,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 61927081,
+        "min": 60269665,
+        "iqr": 1600106.5,
+        "p95": 63315598.3,
+        "ci95": [
+          60269665,
+          63469878
+        ],
+        "cv": 0.0259,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 160540.08,
+      "inst": {
+        "med": 451,
+        "min": 431,
+        "iqr": 20,
+        "p95": 469,
+        "ci95": [
+          431,
+          471
+        ],
+        "cv": 0.0443,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1327429,
+        "min": 1304916,
+        "iqr": 21861.5,
+        "p95": 1346518,
+        "ci95": [
+          1304916,
+          1348639
+        ],
+        "cv": 0.0165,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1328576,
+        "min": 1255322,
+        "iqr": 66043,
+        "p95": 1371210.35,
+        "ci95": [
+          1275971,
+          1352908
+        ],
+        "cv": 0.0297,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 203851280,
+        "min": 198362034,
+        "iqr": 3279538,
+        "p95": 204814127,
+        "ci95": [
+          198362034,
+          204921110
+        ],
+        "cv": 0.0174,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 29396992,
+      "exec_rss_delta": 565248,
+      "peak_rss": 31883264,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/table-get-set-churn": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "5dce9fdb12568d0c0ff5bcd1c6df85f3a6449d2c0461418b81386565f913c299",
       "bytes": 229,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 41141368,
+        "min": 40033415,
+        "iqr": 1523962,
+        "p95": 43487004,
+        "ci95": [
+          40993699,
+          41869429
+        ],
+        "cv": 0.0274,
+        "launches": 35,
+        "n": 35,
+        "outliers_removed": 3
+      },
+      "compile_us_per_kb": 183968.39,
+      "inst": {
+        "med": 370,
+        "min": 331,
+        "iqr": 19.75,
+        "p95": 437.5,
+        "ci95": [
+          361,
+          375.5
+        ],
+        "cv": 0.0861,
+        "launches": 30,
+        "n": 30,
+        "outliers_removed": 8
+      },
+      "first": {
+        "med": 55115,
+        "min": 45757,
+        "iqr": 4859,
+        "p95": 63611.2,
+        "ci95": [
+          53010,
+          56247
+        ],
+        "cv": 0.104,
+        "launches": 33,
+        "n": 33,
+        "outliers_removed": 5
+      },
+      "steady": {
+        "med": 52931,
+        "min": 44925,
+        "iqr": 9072,
+        "p95": 102735,
+        "ci95": [
+          50245,
+          55275
+        ],
+        "cv": 0.4566,
+        "unstable": true,
+        "launches": 38,
+        "n": 151,
+        "outliers_removed": 6,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 175200883.5,
+        "min": 169926103,
+        "iqr": 12335232.75,
+        "p95": 193751400.5,
+        "ci95": [
+          173332012.5,
+          180971222.5
+        ],
+        "cv": 0.0459,
+        "launches": 36,
+        "n": 36,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28172288,
+      "exec_rss_delta": 569344,
+      "peak_rss": 30658560,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/table-grow-dynamic-dispatch": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "a9d514195c7da57416e79689b674a2dbd1db95fab43f76f8049ef8a3a64d7562",
       "bytes": 227,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 44787086,
+        "min": 44233766,
+        "iqr": 344629,
+        "p95": 44909430.2,
+        "ci95": [
+          44233766,
+          44923024
+        ],
+        "cv": 0.0082,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 202035.14,
+      "inst": {
+        "med": 381,
+        "min": 371,
+        "iqr": 340.5,
+        "p95": 984.9,
+        "ci95": [
+          371,
+          1052
+        ],
+        "cv": 0.6491,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 724705,
+        "min": 715728,
+        "iqr": 4669,
+        "p95": 725029.9,
+        "ci95": [
+          715728,
+          725066
+        ],
+        "cv": 0.0073,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 722631,
+        "min": 715728,
+        "iqr": 5220.5,
+        "p95": 726548.7,
+        "ci95": [
+          717521,
+          726018
+        ],
+        "cv": 0.0052,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 189696881,
+        "min": 188436409,
+        "iqr": 1428642,
+        "p95": 191134011.8,
+        "ci95": [
+          188436409,
+          191293693
+        ],
+        "cv": 0.0075,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28000256,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30486528,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/relaxed-simd/f32x4-fma-gemm": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "9ce532ff4b016c9fc2f4b9fcf91704b0c5a20549553d99d496c03849774b3cfc",
       "bytes": 418,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/f32x4-relaxed-minmax-clamp": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "a24d486ed122a5ae97d91d9b1be83b3441266d2f60f83e0c831520e9904d7545",
       "bytes": 329,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/f64x2-fma-poly": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "c339199ce7e25bc87a4c3e7e41b5387d1ad9948ba2c16d8a562e9c4f60e5a523",
       "bytes": 402,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/i32x4-dot-i8x16-quantized": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "7a1e60ddec48d3fd90213b320406c386b8fc2c5d7494b4305f6a699f7ba68c2c",
       "bytes": 326,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/i8x16-relaxed-swizzle-lut": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "97a55980c8e49837c314a13c88e1e7d8e729f53db3fdcf3f65d516fd7f678a4b",
       "bytes": 342,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/v128-relaxed-laneselect-sort": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "7b8c141cdb5b0ad139c754719eb9a51426756b70664d345637b73c006d613d2c",
       "bytes": 293,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/saturating-float-to-int/audio-softclip-pcm": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "737fb4e1398c11cb1bc2c382dddc3f493d7c079724de8cb60a0e767b703b24c6",
       "bytes": 229,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 36659434,
+        "min": 35718227,
+        "iqr": 707347.5,
+        "p95": 37085573.2,
+        "ci95": [
+          35718227,
+          37132922
+        ],
+        "cv": 0.0197,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 163926.9,
+      "inst": {
+        "med": 1764,
+        "min": 1743,
+        "iqr": 4313.5,
+        "p95": 9509.4,
+        "ci95": [
+          1743,
+          10370
+        ],
+        "cv": 1.0755,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 474170,
+        "min": 468209,
+        "iqr": 3927,
+        "p95": 475873.7,
+        "ci95": [
+          468209,
+          476063
+        ],
+        "cv": 0.0087,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 362022,
+        "min": 359782,
+        "iqr": 8812,
+        "p95": 384722.7,
+        "ci95": [
+          360043,
+          383577
+        ],
+        "cv": 0.0259,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 177143450,
+        "min": 172537441,
+        "iqr": 3326216.5,
+        "p95": 178985231.6,
+        "ci95": [
+          172537441,
+          179189874
+        ],
+        "cv": 0.0193,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27873280,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30359552,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/saturating-float-to-int/f32-trunc-sat-clamp": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "11d9216b31d2c822d1253ead97a8b6395920b90e1866cb408b2bb0dbfbafe7a2",
       "bytes": 168,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 40853582,
+        "min": 40444406,
+        "iqr": 287976,
+        "p95": 41003680.4,
+        "ci95": [
+          40444406,
+          41020358
+        ],
+        "cv": 0.0073,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 249012.31,
+      "inst": {
+        "med": 170,
+        "min": 160,
+        "iqr": 5,
+        "p95": 170,
+        "ci95": [
+          160,
+          170
+        ],
+        "cv": 0.0346,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 475562,
+        "min": 469822,
+        "iqr": 6246.5,
+        "p95": 481639.7,
+        "ci95": [
+          469822,
+          482315
+        ],
+        "cv": 0.0131,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 478358,
+        "min": 462358,
+        "iqr": 10390,
+        "p95": 495510.4,
+        "ci95": [
+          471925,
+          483418
+        ],
+        "cv": 0.0216,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 196941667,
+        "min": 186281390,
+        "iqr": 10519545.5,
+        "p95": 206282599.6,
+        "ci95": [
+          186281390,
+          207320481
+        ],
+        "cv": 0.0534,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28426240,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30912512,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/saturating-float-to-int/f64-trunc-sat-clamp": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "d98f0b0577350e4c80ca8a4b6e40bb6d85ab9ef49f203cf99faddfa7826a8919",
       "bytes": 335,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 45453250,
+        "min": 45353220,
+        "iqr": 675567,
+        "p95": 46579243.6,
+        "ci95": [
+          45353220,
+          46704354
+        ],
+        "cv": 0.0164,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 138937.7,
+      "inst": {
+        "med": 1873,
+        "min": 1803,
+        "iqr": 95.5,
+        "p95": 1981.9,
+        "ci95": [
+          1803,
+          1994
+        ],
+        "cv": 0.0511,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 234074,
+        "min": 232161,
+        "iqr": 7058,
+        "p95": 245056.7,
+        "ci95": [
+          232161,
+          246277
+        ],
+        "cv": 0.0322,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 230377,
+        "min": 227292,
+        "iqr": 20059,
+        "p95": 252982.2,
+        "ci95": [
+          227326.39,
+          247509
+        ],
+        "cv": 0.046,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 202568726,
+        "min": 200600141,
+        "iqr": 14778913.5,
+        "p95": 227399043.8,
+        "ci95": [
+          200600141,
+          230157968
+        ],
+        "cv": 0.0783,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 28491776,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30978048,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/saturating-float-to-int/hdr-tonemap-quantize": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "c783f49e612c3491fbd370304cf0fddf45d03c3e12149cb8f32a19dd2aea57df",
       "bytes": 324,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 45143713,
+        "min": 44724387,
+        "iqr": 440571,
+        "p95": 45559347.4,
+        "ci95": [
+          44724387,
+          45605529
+        ],
+        "cv": 0.0098,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 142676.43,
+      "inst": {
+        "med": 1763,
+        "min": 1683,
+        "iqr": 55.5,
+        "p95": 1790.9,
+        "ci95": [
+          1683,
+          1794
+        ],
+        "cv": 0.0328,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 599297,
+        "min": 598987,
+        "iqr": 2073.5,
+        "p95": 602750.3,
+        "ci95": [
+          598987,
+          603134
+        ],
+        "cv": 0.0038,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 451382,
+        "min": 449573,
+        "iqr": 2800.25,
+        "p95": 459145.75,
+        "ci95": [
+          450125,
+          453180
+        ],
+        "cv": 0.0099,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 199120191,
+        "min": 197775179,
+        "iqr": 926077.5,
+        "p95": 199576619.7,
+        "ci95": [
+          197775179,
+          199627334
+        ],
+        "cv": 0.0048,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 29036544,
+      "exec_rss_delta": 565248,
+      "peak_rss": 31522816,
+      "vm_bytes": 1324244992,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/delta-varint-decode": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "2850c7bcd32d23518b69f3e6d126d072ba1ced37ce7b6169855663ed270b2561",
       "bytes": 265,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 39438035,
+        "min": 39198461,
+        "iqr": 499758.5,
+        "p95": 40121983.7,
+        "ci95": [
+          39198461,
+          40197978
+        ],
+        "cv": 0.0132,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 152394.52,
+      "inst": {
+        "med": 1784,
+        "min": 1714,
+        "iqr": 44.5,
+        "p95": 1801.1,
+        "ci95": [
+          1714,
+          1803
+        ],
+        "cv": 0.0265,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 120358,
+        "min": 120238,
+        "iqr": 2549.5,
+        "p95": 124839.1,
+        "ci95": [
+          120238,
+          125337
+        ],
+        "cv": 0.0239,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 112678.5,
+        "min": 111451,
+        "iqr": 6567,
+        "p95": 122394.3,
+        "ci95": [
+          111452,
+          120238
+        ],
+        "cv": 0.0401,
+        "launches": 3,
+        "n": 14,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 192861865,
+        "min": 191564044,
+        "iqr": 9466373.5,
+        "p95": 208733298.4,
+        "ci95": [
+          191564044,
+          210496791
+        ],
+        "cv": 0.0533,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27680768,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30167040,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/i32-extend-throughput": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "d1bfbeb09f0fc654aa968f7400f840320c13c6ce23e41704189d2144bfd2fb23",
       "bytes": 154,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 38157677,
+        "min": 36809238,
+        "iqr": 741351.5,
+        "p95": 38278514.6,
+        "ci95": [
+          36809238,
+          38291941
+        ],
+        "cv": 0.0217,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 253723.77,
+      "inst": {
+        "med": 170,
+        "min": 160,
+        "iqr": 5.5,
+        "p95": 170.9,
+        "ci95": [
+          160,
+          171
+        ],
+        "cv": 0.0364,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 484459,
+        "min": 481805,
+        "iqr": 4714,
+        "p95": 490555.6,
+        "ci95": [
+          481805,
+          491233
+        ],
+        "cv": 0.01,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 488197,
+        "min": 481805,
+        "iqr": 6222,
+        "p95": 491533,
+        "ci95": [
+          482296,
+          491232
+        ],
+        "cv": 0.0075,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 194241053,
+        "min": 190359097,
+        "iqr": 2772592,
+        "p95": 195737958.2,
+        "ci95": [
+          190359097,
+          195904281
+        ],
+        "cv": 0.0147,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27332608,
+      "exec_rss_delta": 561152,
+      "peak_rss": 29818880,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/i64-extend-throughput": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "2a5840b4901e97a29a91878032600557de31fc06de674f02e06843ea4226a24e",
       "bytes": 168,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 36474373,
+        "min": 36356870,
+        "iqr": 8689528.5,
+        "p95": 52009771.6,
+        "ci95": [
+          36356870,
+          53735927
+        ],
+        "cv": 0.237,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 222319.99,
+      "inst": {
+        "med": 161,
+        "min": 150,
+        "iqr": 50.5,
+        "p95": 242,
+        "ci95": [
+          150,
+          251
+        ],
+        "cv": 0.2958,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 403596,
+        "min": 400790,
+        "iqr": 2525,
+        "p95": 405615.6,
+        "ci95": [
+          400790,
+          405840
+        ],
+        "cv": 0.0063,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 401702,
+        "min": 400761,
+        "iqr": 2686,
+        "p95": 404493.6,
+        "ci95": [
+          400770,
+          403556
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 186169176,
+        "min": 185950652,
+        "iqr": 9819574,
+        "p95": 203647737.6,
+        "ci95": [
+          185950652,
+          205589800
+        ],
+        "cv": 0.0586,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27312128,
+      "exec_rss_delta": 561152,
+      "peak_rss": 29798400,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/pcm-audio-mix": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "45a82f4adf972d783081951989d91e892cec858415e633a509cb7f654f30af76",
       "bytes": 254,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 39811415,
+        "min": 39658044,
+        "iqr": 159913,
+        "p95": 39961224.5,
+        "ci95": [
+          39658044,
+          39977870
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 160499.56,
+      "inst": {
+        "med": 1944,
+        "min": 1873,
+        "iqr": 40.5,
+        "p95": 1953,
+        "ci95": [
+          1873,
+          1954
+        ],
+        "cv": 0.023,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 140938,
+        "min": 135918,
+        "iqr": 6262,
+        "p95": 147691.6,
+        "ci95": [
+          135918,
+          148442
+        ],
+        "cv": 0.0445,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 136278.5,
+        "min": 131529,
+        "iqr": 1530.5,
+        "p95": 141021.65,
+        "ci95": [
+          133703,
+          138691.89
+        ],
+        "cv": 0.0217,
+        "launches": 3,
+        "n": 14,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 195233647,
+        "min": 193110628,
+        "iqr": 3669644,
+        "p95": 199928289.1,
+        "ci95": [
+          193110628,
+          200449916
+        ],
+        "cv": 0.0192,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27541504,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30027776,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/simd/f32x4-dot-product": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-2677544859/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "70841e8dceb9d60c93570ee489ef909e3420d7b90ddbb0c8a813b927b310a431",
       "bytes": 285,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/f32x4-matmul-4x4": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-264434432/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "fedeb86c6c26f6c887deee84b427e28c6fc53d7fb10da3e3a1089d561dd156b3",
       "bytes": 426,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/f32x4-minmax-clamp-blur": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-1369066817/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "a7c65bede9310eecc31baab7b153e6fe758984cc4fd85f4fccef99111debf3ee",
       "bytes": 376,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/f64x2-nbody-step": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-3697863836/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "697b6e6fadb08def3736c6276dd6dea9d49878ba5f6760eb8f30d1e11c3ac0fa",
       "bytes": 369,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/i16x8-fir-filter": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-1468136876/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "f21e2d4bc73fe3a3124fc77fd167f5265eac9712c557db7ec183c20547311bd8",
       "bytes": 338,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/i16x8-rgba-grayscale": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-944167013/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "2f4eb53f46bc44511ea66cb9d1ea73d7786ffaa1188150aae8ec9454743d41c5",
       "bytes": 363,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/i32x4-chacha-quarter": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-4055074691/mod.c:847:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  847 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "5ce7518064013415b9e2675634fe955e804ed26e22d834625cb92b0cb6c2aa5e",
       "bytes": 380,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/i64x2-bitmix-hash": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-2414126618/mod.c:847:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  847 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "6ba9979e06fb00c2d696aa3ddcfab7326b10d4c1c26d23258d6b5fdfa9c71dc5",
       "bytes": 271,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/i8x16-ascii-utf8-scan": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-922238690/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "12a573a7a9c73554e45385cb2deeec9f3eff17dc181ee621a552c8ba012e1009",
       "bytes": 329,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/i8x16-swizzle-lut": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-171618812/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "b7f593b52d160fd1d7156474ea462adf8331a9d1aba1adccded38352889d9dea",
       "bytes": 340,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/v128-load-splat-stride": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-135349980/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "6bbbbe433ca83e9039ee16983ff0fd607be6336790b5e16bf785a7044547fd73",
       "bytes": 295,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/simd/v128-shuffle-transpose": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-8167550/mod.c:848:10: fatal error: simde/wasm/simd128.h: No such file or directory\n  848 | #include <simde/wasm/simd128.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.",
       "sha256": "8052e7188414b5bbb270cc41a75002ed477b18c9ed2fece8cacc0d28fd908bea",
       "bytes": 484,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/cont-bind-pipeline": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: unexpected type form (got 0x5d)",
       "sha256": "eddccd837c5372b57bc2ff7f988622fcc7448293c617bffa393b94247d2bd921",
       "bytes": 265,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/cooperative-scheduler-ring": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000011: error: unexpected type form (got 0x5d)",
       "sha256": "b8bfb653e42aaba2773eafae4a810f9fc15632559708918230f5c27c0df8a6f0",
       "bytes": 354,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/generator-fibonacci-stream": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000010: error: unexpected type form (got 0x5d)",
       "sha256": "91a1de43eed6855685bf3ecc5d4ddc595eec1c054f8c1849c009f6cabe1927c6",
       "bytes": 254,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/suspend-resume-pingpong": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000011: error: unexpected type form (got 0x5d)",
       "sha256": "52db3ba0f728ef409312b6705c5e265141b1b19510bc7eb3af88ed9c22e472a1",
       "bytes": 231,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/tail-call/bytecode-vm-threaded": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "1cdb5b1a037a9ddeb250da42ccb3cebd620590aba3993fdbd01b50a42f84b31c",
       "bytes": 661,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 148125847,
+        "min": 145924369,
+        "iqr": 1428711.5,
+        "p95": 148716197.5,
+        "ci95": [
+          145924369,
+          148781792
+        ],
+        "cv": 0.0101,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 229471.81,
+      "inst": {
+        "med": 2244,
+        "min": 2094,
+        "iqr": 506,
+        "p95": 3019.8,
+        "ci95": [
+          2094,
+          3106
+        ],
+        "cv": 0.2201,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1195258,
+        "min": 1194597,
+        "iqr": 13901.5,
+        "p95": 1219685.8,
+        "ci95": [
+          1194597,
+          1222400
+        ],
+        "cv": 0.0132,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 744212.5,
+        "min": 736818,
+        "iqr": 7895.25,
+        "p95": 760767.65,
+        "ci95": [
+          738121,
+          750203.5
+        ],
+        "cv": 0.0125,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 308142810,
+        "min": 304362907,
+        "iqr": 2173829,
+        "p95": 308653789.5,
+        "ci95": [
+          304362907,
+          308710565
+        ],
+        "cv": 0.0077,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 33308672,
+      "exec_rss_delta": 565248,
+      "peak_rss": 35794944,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/cps-accumulator-fold": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "4cbd625856b894eae76ae0e90865b245ce74ecfe305f11002048c0f5ec55641f",
       "bytes": 184,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 44749575,
+        "min": 44233986,
+        "iqr": 336899.5,
+        "p95": 44891964,
+        "ci95": [
+          44233986,
+          44907785
+        ],
+        "cv": 0.0079,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 249041.11,
+      "inst": {
+        "med": 160,
+        "min": 160,
+        "iqr": 5,
+        "p95": 169,
+        "ci95": [
+          160,
+          170
+        ],
+        "cv": 0.0353,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1371201,
+        "min": 1333340,
+        "iqr": 39119,
+        "p95": 1407540.3,
+        "ci95": [
+          1333340,
+          1411578
+        ],
+        "cv": 0.0285,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1342492.5,
+        "min": 1321408,
+        "iqr": 41188,
+        "p95": 1395384.35,
+        "ci95": [
+          1335334,
+          1390669.5
+        ],
+        "cv": 0.0187,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 193219325,
+        "min": 190165721,
+        "iqr": 8457452,
+        "p95": 205694495,
+        "ci95": [
+          190165721,
+          207080625
+        ],
+        "cv": 0.0458,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27967488,
+      "exec_rss_delta": 565248,
+      "peak_rss": 30453760,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/mutual-recursion-fsm": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "cc: exit status 1: /tmp/wasmfyi-wasm2c-364071341/mod.c: In function \u2018wasm_tailcall_w2c_mod_s0\u2019:\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1039:13: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, \u2018asm\u2019 or \u2018__attribute__\u2019 before \u2018var_i0\u2019\n 1039 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1039:13: error: \u2018var_i0\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1039 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n      |             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1039:13: note: each undeclared identifier is reported only once for each function it appears in\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1039:21: error: \u2018var_i1\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1039 |   u32   u32 var_i0, var_i1, var_i2;\n      |                     ^~~~~~\n      |                     var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1039:29: error: \u2018var_i2\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1039 |   u32   u32 var_i0, var_i1, var_i2;\n      |                             ^~~~~~\n      |                             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1040:1: error: \u2018var_b\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1040 | var_b = 0;\n      | ^~~~~\n      | var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c: In function \u2018wasm_tailcall_w2c_mod_s1\u2019:\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1215:13: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, \u2018asm\u2019 or \u2018__attribute__\u2019 before \u2018var_i0\u2019\n 1215 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1215:13: error: \u2018var_i0\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1215 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n      |             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1215:21: error: \u2018var_i1\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1215 |   u32   u32 var_i0, var_i1, var_i2;\n      |                     ^~~~~~\n      |                     var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1215:29: error: \u2018var_i2\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1215 |   u32   u32 var_i0, var_i1, var_i2;\n      |                             ^~~~~~\n      |                             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1216:1: error: \u2018var_b\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1216 | var_b = 0;\n      | ^~~~~\n      | var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c: In function \u2018wasm_tailcall_w2c_mod_s2\u2019:\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1355:13: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, \u2018asm\u2019 or \u2018__attribute__\u2019 before \u2018var_i0\u2019\n 1355 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1355:13: error: \u2018var_i0\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1355 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n      |             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1355:21: error: \u2018var_i1\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1355 |   u32   u32 var_i0, var_i1, var_i2;\n      |                     ^~~~~~\n      |                     var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1355:29: error: \u2018var_i2\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1355 |   u32   u32 var_i0, var_i1, var_i2;\n      |                             ^~~~~~\n      |                             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1356:1: error: \u2018var_b\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1356 | var_b = 0;\n      | ^~~~~\n      | var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c: In function \u2018wasm_tailcall_w2c_mod_s3\u2019:\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1472:13: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, \u2018asm\u2019 or \u2018__attribute__\u2019 before \u2018var_i0\u2019\n 1472 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1472:13: error: \u2018var_i0\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1472 |   u32   u32 var_i0, var_i1, var_i2;\n      |             ^~~~~~\n      |             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1472:21: error: \u2018var_i1\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1472 |   u32   u32 var_i0, var_i1, var_i2;\n      |                     ^~~~~~\n      |                     var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1472:29: error: \u2018var_i2\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1472 |   u32   u32 var_i0, var_i1, var_i2;\n      |                             ^~~~~~\n      |                             var_h\n/tmp/wasmfyi-wasm2c-364071341/mod.c:1473:1: error: \u2018var_b\u2019 undeclared (first use in this function); did you mean \u2018var_h\u2019?\n 1473 | var_b = 0;\n      | ^~~~~\n      | var_h",
       "sha256": "8555a55236300a0a03118702594135797062cd99929227526d02243bbfc054ef",
       "bytes": 438,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/tail-call/return-call-countdown": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "234f8cea0ba8f0075a121c0eb9c484eff23c427b85b110e428ec945173b8781e",
       "bytes": 116,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 41835024,
+        "min": 41463209,
+        "iqr": 4205620.5,
+        "p95": 49070507.4,
+        "ci95": [
+          41463209,
+          49874450
+        ],
+        "cv": 0.1071,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 369302.28,
+      "inst": {
+        "med": 171,
+        "min": 170,
+        "iqr": 35,
+        "p95": 233.1,
+        "ci95": [
+          170,
+          240
+        ],
+        "cv": 0.2072,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 538672,
+        "min": 527501,
+        "iqr": 7023,
+        "p95": 541259.5,
+        "ci95": [
+          527501,
+          541547
+        ],
+        "cv": 0.0138,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 541547,
+        "min": 523985,
+        "iqr": 13225,
+        "p95": 549209.3,
+        "ci95": [
+          526880,
+          543111
+        ],
+        "cv": 0.0163,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 201552446,
+        "min": 198864758,
+        "iqr": 4623403,
+        "p95": 207455652.2,
+        "ci95": [
+          198864758,
+          208111564
+        ],
+        "cv": 0.0234,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27430912,
+      "exec_rss_delta": 569344,
+      "peak_rss": 29917184,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/tail-call-multi-value": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "ok",
       "sha256": "1a1848fa3455d18edeaa7df43283c41e20e7e326369f6f1d4cf870332598cd4f",
       "bytes": 158,
-      "baseline_rss": 2818048,
-      "checksum_ok": false
+      "compile": {
+        "med": 44163633,
+        "min": 42901689,
+        "iqr": 888786,
+        "p95": 44627698.2,
+        "ci95": [
+          42901689,
+          44679261
+        ],
+        "cv": 0.0208,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 286225.06,
+      "inst": {
+        "med": 160,
+        "min": 160,
+        "iqr": 0.5,
+        "p95": 160.9,
+        "ci95": [
+          160,
+          161
+        ],
+        "cv": 0.0036,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 863859,
+        "min": 859180,
+        "iqr": 4975,
+        "p95": 868602.9,
+        "ci95": [
+          859180,
+          869130
+        ],
+        "cv": 0.0058,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 863939,
+        "min": 859180,
+        "iqr": 9412.5,
+        "p95": 876493.25,
+        "ci95": [
+          862266,
+          872565
+        ],
+        "cv": 0.0075,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 192815087,
+        "min": 190172075,
+        "iqr": 2474049,
+        "p95": 194889664.4,
+        "ci95": [
+          190172075,
+          195120173
+        ],
+        "cv": 0.0128,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2486272,
+      "compile_rss_delta": 27860992,
+      "exec_rss_delta": 561152,
+      "peak_rss": 30347264,
+      "vm_bytes": 1257062400,
+      "checksum_ok": true
     },
     "feature-perf/threads/atomic-bitmap-bitset": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: memory may not be shared: threads not allowed",
       "sha256": "adb567d419716077549dd1740a80bbd4c3adda56d4fa28a73f0873e70847f1bc",
       "bytes": 215,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-cmpxchg-cas-loop": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: memory may not be shared: threads not allowed",
       "sha256": "e12a452c6a22adaf6b68e11af6290a381363779a3882da543b86d832d038a96a",
       "bytes": 237,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-load-store-seqcst": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: memory may not be shared: threads not allowed",
       "sha256": "6741949a41ae3c8f7911c06279fce6f13fb5c36bd0d20c2cf6447a834beb2556",
       "bytes": 192,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-rmw-add-throughput": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000017: error: memory may not be shared: threads not allowed",
       "sha256": "8f4c213170b3c6b6ab23093b0b3ebf7e8465f0b9fb92fc42e934416b7e9c65cb",
       "bytes": 144,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-spinlock-queue": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000001c: error: memory may not be shared: threads not allowed",
       "sha256": "6b3f9ce6a26c0ba6eaf029777a68d74ab2696199e844020ef02c6717240b65db",
       "bytes": 285,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/br-on-null-option-chain": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 000003b: error: function references are not enabled for ref.null",
       "sha256": "2f45247146c546695a4b9641a8a70fdad98700f248b401eda643c8eaef461dfc",
       "bytes": 239,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/call-ref-direct-loop": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000044: error: expected valid local type",
       "sha256": "48e945ccc7fcb8e85ce1fc02b2f027c0611b5496585fca82d271fb8177f51e1b",
       "bytes": 168,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/call-ref-polymorphic-map": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000015: error: expected valid param type (got -0x1c)",
       "sha256": "eb1af3d4b7f8a43ea9c378aaa99eb145b5f37c0764bb78e1ca895b7f010ca7c4",
       "bytes": 359,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/non-null-table-pipeline": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000020: error: table elem type must be a reference type",
       "sha256": "7985770c142876969a0b29e765144edea615df1dec3035262f742a4a25ac9034",
       "bytes": 250,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/return-call-ref-fsm": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: exit status 1: 0000053: error: expected valid select result type (got -0x1c)",
       "sha256": "2bd455c35a5acc38159c7e360784143850c9861503537906d6e98fa7d6fd90a6",
       "bytes": 221,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/wide-arithmetic/i64-add128-chain": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "bf46a3306bdac6f6e7b080f31bf00b7a8f59a574582617ef85988c8bcf972ef3",
       "bytes": 193,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/wide-arithmetic/i64-mul-wide-throughput": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "1e2e5bdcdc8104480f94a1bb7e50137bc6e6e9ff3e77b3e080e21a482fe83e6a",
       "bytes": 179,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/wide-arithmetic/poly1305-mac-128": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "5bd9d2c0203f8c10477b51bb18c361806339fc957073f03488b6a933fcbf0050",
       "bytes": 311,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     },
     "feature-perf/wide-arithmetic/u256-limb-multiply": {
-      "status": "unsupported",
-      "error": "wasm-rt-impl.c not found (install wabt or set WASM2C_RT_DIR)",
+      "status": "failed",
+      "error": "wasm2c: signal: aborted (core dumped): ",
       "sha256": "2418a3ad3cbb92c5e4863f7b1cd4577f7e5e82e0407d46384b53d0d1544434d5",
       "bytes": 374,
-      "baseline_rss": 2818048,
+      "baseline_rss": 2486272,
       "checksum_ok": false
     }
-  }
+  },
+  "machine_id": "linux-amd64-5950x"
 }

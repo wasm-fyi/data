@@ -1,1 +1,4134 @@
-{"schema":2,"generated_at":"2026-12-22T07:34:10Z","wall_time_s":56.769,"machine":{"id":"darwin-arm64","label":"Apple M4 Max · darwin/arm64","os":"darwin","arch":"arm64","kernel":"Darwin 27.2.0","cpu":"Apple M4 Max","cores":16,"pinned_cpu":"macos-unpinned (no strict CPU affinity API)","governor":"macos-qos","turbo":"managed","smt":"none","perf_available":false},"engine":{"id":"wasm2go-go","adapter":"wasm2go","name":"wasm2go","backend":"go","kind":"aot","version":"v0.4.24","language":"Go","repository":"https://github.com/ncruces/wasm2go","invocation":"aot"},"corpus_sha256":"1bac4671c433b7be71ddfddaf3d802efe07c39d952c092e44a0d275d39ee8764","policy":{"launches":3,"max_launches":6,"target_err":0.05,"outlier_filter":"tukey-iqr-1.5","iterations":5,"warmup_mode":"detected-barrett","bootstrap":"hierarchical-1000-ci95"},"results":{"feature-perf/bulk-memory/memory-copy-nonoverlap":{"status":"ok","sha256":"98524785faab979f4c65871c504a8fb1e936a0086adf0f944bb88f6fe2ede04d","bytes":196,"compile":{"med":5433458,"min":5142416,"iqr":259001,"p95":5679008.4,"ci95":[5142416,5712875],"cv":0.0409,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":28387.05,"inst":{"med":15375,"min":14166,"iqr":542,"p95":15958.6,"ci95":[14166,16042],"cv":0.0462,"launches":5,"n":5,"outliers_removed":1},"first":{"med":234770.5,"min":195459,"iqr":2500,"p95":240854,"ci95":[214688,239500],"cv":0.0741,"launches":6,"n":6},"steady":{"med":218167,"min":177625,"iqr":8043,"p95":227841.8,"ci95":[199979,220917],"cv":0.0732,"launches":6,"n":25,"outliers_removed":3,"warmup":"flat"},"e2e":{"med":228990998,"min":228295500,"iqr":3968749,"p95":233080924.8,"ci95":[228295500,233174750],"cv":0.0102,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1376256,"exec_rss_delta":68108288,"peak_rss":73940992,"vm_bytes":501772746752,"checksum_ok":true},"feature-perf/bulk-memory/memory-copy-overlap-shift":{"status":"ok","sha256":"61ab4ee784fdfc72c51fa807e6df09dd96306c52d4b43d4b6f93d5a352c5ca5b","bytes":189,"compile":{"med":4866625,"min":4344292,"iqr":648186.75,"p95":5524114,"ci95":[4499938,5488937],"cv":0.0949,"launches":6,"n":6},"compile_us_per_kb":26367.32,"inst":{"med":13666.5,"min":9500,"iqr":3947.75,"p95":16645.75,"ci95":[9937.5,16291.5],"cv":0.2184,"unstable":true,"launches":6,"n":6},"first":{"med":240562.5,"min":190833,"iqr":61416.5,"p95":294406.25,"ci95":[196541.5,287812.5],"cv":0.1771,"unstable":true,"launches":6,"n":6},"steady":{"med":226500,"min":190833,"iqr":74374,"p95":299549.6,"ci95":[198125,285937],"cv":0.1626,"unstable":true,"launches":6,"n":25,"outliers_removed":5,"warmup":"flat"},"e2e":{"med":224480897.5,"min":220661751,"iqr":442875.5,"p95":225279812.75,"ci95":[222335459,225009105],"cv":0.0075,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":68829184,"peak_rss":74661888,"vm_bytes":501772566528,"checksum_ok":true},"feature-perf/bulk-memory/memory-fill-large-buf":{"status":"ok","sha256":"ab99d2acee9628ae31c2b71950ba4c479f50296998870e38c5641c05bd3df37c","bytes":126,"compile":{"med":5212791,"min":4859333,"iqr":144459,"p95":5410800.6,"ci95":[4859333,5448459],"cv":0.0417,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":42364.27,"inst":{"med":15625,"min":12584,"iqr":2416,"p95":19341.6,"ci95":[12584,20125],"cv":0.1839,"unstable":true,"launches":5,"n":5,"outliers_removed":1},"first":{"med":413771,"min":342000,"iqr":107604.5,"p95":551343.5,"ci95":[355854,534729],"cv":0.1966,"unstable":true,"launches":6,"n":6},"steady":{"med":390958,"min":323041,"iqr":95864,"p95":590535.85,"ci95":[342000,473500],"cv":0.1954,"unstable":true,"launches":6,"n":28,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":226611875,"min":221072083,"iqr":1116040,"p95":235100524.6,"ci95":[221072083,237110250],"cv":0.0257,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":66961408,"peak_rss":72794112,"vm_bytes":501772632064,"checksum_ok":true},"feature-perf/bulk-memory/memory-fill-small-chunks":{"status":"ok","sha256":"da222e0c2d3ade488e9caf9261977c9681bd357011e90f0cb9e67154fe047f9e","bytes":153,"compile":{"med":4958750,"min":4656125,"iqr":193667,"p95":5203219,"ci95":[4797875,5198771],"cv":0.0405,"launches":6,"n":6},"compile_us_per_kb":33187.97,"inst":{"med":14375,"min":13250,"iqr":2125,"p95":15758.8,"ci95":[13250,15834],"cv":0.0821,"launches":5,"n":5,"outliers_removed":1},"first":{"med":1505458,"min":1187916,"iqr":453885.5,"p95":1791374.75,"ci95":[1197499.5,1788541.5],"cv":0.1776,"unstable":true,"launches":6,"n":6},"steady":{"med":1509979,"min":1184167,"iqr":455437.75,"p95":1816200.1,"ci95":[1203000,1675958],"cv":0.1585,"unstable":true,"launches":6,"n":28,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":231565646,"min":223754584,"iqr":4830759.75,"p95":235373124,"ci95":[225300542.5,234662666],"cv":0.0194,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":67878912,"peak_rss":73711616,"vm_bytes":501773484032,"checksum_ok":true},"feature-perf/bulk-memory/memory-init-tile-blit":{"status":"ok","sha256":"8a5f6ae82593cf4dd502da4e2216734e3a8bf4da5f2598368f3beccef02df3ba","bytes":233,"compile":{"med":5374645.5,"min":4929542,"iqr":611208.5,"p95":5782500.5,"ci95":[4979083.5,5763917],"cv":0.0689,"launches":6,"n":6},"compile_us_per_kb":23620.76,"inst":{"med":15666.5,"min":13625,"iqr":2855,"p95":19729,"ci95":[13833,19000],"cv":0.157,"unstable":true,"launches":6,"n":6},"first":{"med":137000,"min":122209,"iqr":11666,"p95":145843.5,"ci95":[126896.5,145229],"cv":0.0679,"launches":6,"n":6},"steady":{"med":141166,"min":119292,"iqr":12500,"p95":145441.4,"ci95":[128875,142000],"cv":0.0657,"launches":6,"n":29,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":229578292,"min":224873667,"iqr":5361917.5,"p95":232608280.75,"ci95":[225323979,232265125],"cv":0.0144,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":68550656,"peak_rss":74383360,"vm_bytes":501772189696,"checksum_ok":true},"feature-perf/bulk-memory/table-copy-init-dispatch":{"status":"ok","sha256":"9a7db5051e577f200108f9c8ebe3b9f79bc291b06f7364a5659e90b17b946d55","bytes":230,"compile":{"med":5524729.5,"min":4906000,"iqr":372885.5,"p95":5698010.75,"ci95":[5004062.5,5653958.5],"cv":0.0593,"launches":6,"n":6},"compile_us_per_kb":24597.06,"inst":{"med":14250,"min":12250,"iqr":1687.5,"p95":15552,"ci95":[12791.5,15479],"cv":0.0901,"launches":6,"n":6},"first":{"med":45875,"min":39584,"iqr":6905.75,"p95":50875.25,"ci95":[40771.5,50833.5],"cv":0.0999,"launches":6,"n":6},"steady":{"med":45166,"min":39417,"iqr":8166,"p95":50583.2,"ci95":[41354,49916],"cv":0.087,"launches":6,"n":29,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":230919168,"min":219655958,"iqr":5243293.25,"p95":233457364.75,"ci95":[222922999,233306229.5],"cv":0.0231,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":67420160,"peak_rss":73252864,"vm_bytes":501772943360,"checksum_ok":true},"feature-perf/custom-page-sizes/page-size-1-compact-arena":{"status":"failed","error":"wasm2go: section 5 size mismatch: want 7, read 6","sha256":"1796462da65dbcbe10b274be401c36b597e726d5dc9b8865ee972fbe70fc4a67","bytes":196,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/custom-page-sizes/page-size-1-micro-alloc":{"status":"failed","error":"wasm2go: section 5 size mismatch: want 8, read 7","sha256":"8f0ec9d8868b47edefaf50f6f82abf3fd86d057494349fc5fcdd943b4d4f6a91","bytes":219,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/custom-page-sizes/page-size-1-vs-64k-copy":{"status":"failed","error":"wasm2go: multiple memories not supported","sha256":"0b899bd4c954638af96c0e7e07f7ba6c3d01c2ccc7478f342ce4dc7461714277","bytes":205,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/exceptions/parser-backtrack-exn":{"status":"failed","error":"wasm2go: skipped section: 13","sha256":"c3c5b0d5a358423cffcdf8b0a15880109a9cb6a6de530aa514ea6d3ac7b58ac0","bytes":221,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/exceptions/throw-catch-deep-unwind":{"status":"failed","error":"wasm2go: skipped section: 13","sha256":"cb394670462bfde7b90357b27b246dff5d4da6808e5c5bdb5712cec008929c1f","bytes":189,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/exceptions/throw-catch-shallow":{"status":"failed","error":"wasm2go: skipped section: 13","sha256":"f130a0fc098f6ba4e0e313cbd2aa364b052ac488976d40ccfe2f98d6249ef68d","bytes":154,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/exceptions/throw-ref-rethrow-chain":{"status":"failed","error":"wasm2go: skipped section: 13","sha256":"3bd7b20f60de18847e11f64b35994d3417a46448b55780ea237acb143e4b8a3e","bytes":247,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/exceptions/try-table-zero-cost-happy":{"status":"failed","error":"wasm2go: skipped section: 13","sha256":"e3004c503e5a50b7019aaef7506dfebf8fd91ec649c3003007c8404fa33037f1","bytes":183,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/extended-const/computed-elem-dispatch":{"status":"failed","error":"run: panic: interface conversion: interface {} is nil, not func(int32) int32\n\ngoroutine 1 [running]:\nmain.(*Module).Xrun(0x39633e3a8040)\n\t/var/folders/qh/_8tbhdf16tv0jdqp1pb5jf2w0000gp/T/wasmfyi-wasm2go-744979652/mod.go:41 +0xa8\nmain.main()\n\t/var/folders/qh/_8tbhdf16tv0jdqp1pb5jf2w0000gp/T/wasmfyi-wasm2go-744979652/harness.go:24 +0xd4","sha256":"b59f0be7c7243da4a76566a2591d385ab298cb6f17c92609add3abb8a802eca5","bytes":240,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/extended-const/const-expr-global-chain":{"status":"ok","sha256":"902989d0115ef4c2b79e0db29bb5c2761ec241215b62278bea98ce1d583c7db9","bytes":262,"compile":{"med":5179625,"min":4331792,"iqr":437000,"p95":5203175.3,"ci95":[4331792,5205792],"cv":0.1014,"launches":3,"n":3},"compile_us_per_kb":20244.03,"inst":{"med":14375,"min":13333,"iqr":1291.5,"p95":15761.9,"ci95":[13333,15916],"cv":0.0894,"launches":3,"n":3},"first":{"med":191875,"min":175250,"iqr":8312.5,"p95":191875,"ci95":[175250,191875],"cv":0.0515,"launches":3,"n":3},"steady":{"med":186500,"min":174792,"iqr":16656.75,"p95":191948.15,"ci95":[174917,191813.03],"cv":0.0456,"launches":3,"n":14,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":225068498,"min":221019667,"iqr":7231833.5,"p95":234441850.4,"ci95":[221019667,235483334],"cv":0.0328,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1310720,"exec_rss_delta":67452928,"peak_rss":73285632,"vm_bytes":501772402688,"checksum_ok":true},"feature-perf/extended-const/relocated-data-segments":{"status":"failed","error":"checksum mismatch: expected [3092684229], got [714430917]","sha256":"703218273c0811c362f7a1250f04963ed84c0d123a6b891ce599a5f4280b22d7","bytes":295,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/array-bulk-copy-fill":{"status":"failed","error":"wasm2go: unsupported form: 0x5E","sha256":"ae3044ac63bba9ba1d4a41322da16129c6a868f9631951423b5c3890ae3b523f","bytes":204,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/array-i32-shellsort":{"status":"failed","error":"wasm2go: unsupported form: 0x5E","sha256":"47c0fd143bcf40d163642bebfaebac5eb82940ebbbc9f448dfc308b9c178d073","bytes":369,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/binary-tree-build-sum":{"status":"failed","error":"wasm2go: unsupported form: 0x5F","sha256":"ece5f05de4e9d46e2c069610e9debb1cfa85d419137bd7683ff877d3de8ee025","bytes":267,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/closure-env-dispatch":{"status":"failed","error":"wasm2go: unsupported form: 0x4E","sha256":"1e99602a14a074403ca496c6e15a18185f58245a8d3a976ca49476f006514705","bytes":280,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/gc-graph-bfs":{"status":"failed","error":"wasm2go: unsupported form: 0x4E","sha256":"1c96c7ef112504c344248c347737944ff5520c14b0bb3a7cff2b5815457e81bf","bytes":542,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/i31-tagged-values":{"status":"failed","error":"wasm2go: unsupported form: 0x5F","sha256":"c6ded4867ca8637d1fb660c144ff6d85ee96cacc5c2a79c634b812210941d7fe","bytes":292,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/linked-list-reverse-map":{"status":"failed","error":"wasm2go: unsupported form: 0x5F","sha256":"5d526f05cbc76651c9d43f987e2833fb7c5bf5bc8b17b2724f681d8394c72acc","bytes":325,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/struct-alloc-churn":{"status":"failed","error":"wasm2go: unsupported form: 0x5F","sha256":"21faf909b33b3533c944fbdcaf710e623944aef0f95e17e6fcb22a39161c5ab6","bytes":150,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/struct-field-get-set":{"status":"failed","error":"wasm2go: unsupported form: 0x5F","sha256":"84b374ddaa4083bff0cfd644202ca682d1963e5862825498d93bf45c3b343a37","bytes":206,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/gc/subtyping-ast-eval":{"status":"failed","error":"wasm2go: unsupported form: 0x4E","sha256":"4938faf81221689b1d678f0d29430e8f5c2368f000ff35b255f93318804892ff","bytes":434,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/memory64/mem64-bulk-copy-fill":{"status":"ok","sha256":"7dc9ba0a974deb281cfbf8f6d65e3e06c5e8d6b8c11c334b1b3a8dfbed218587","bytes":146,"compile":{"med":5809728.5,"min":5190458,"iqr":538969.25,"p95":6456822.5,"ci95":[5460520.5,6447354],"cv":0.0812,"launches":6,"n":6},"compile_us_per_kb":40747.68,"inst":{"med":16062.5,"min":13417,"iqr":1926.5,"p95":18677,"ci95":[14021,18104],"cv":0.1254,"launches":6,"n":6},"first":{"med":264979.5,"min":228792,"iqr":29854.75,"p95":289447.5,"ci95":[239104,286229],"cv":0.0918,"launches":6,"n":6},"steady":{"med":278916,"min":252834,"iqr":35167,"p95":320374.6,"ci95":[263621,307625],"cv":0.077,"launches":6,"n":25,"outliers_removed":1,"warmup":"slows_down","warmup_idx":1},"e2e":{"med":230156459,"min":227550708,"iqr":3882458.5,"p95":234196102.25,"ci95":[227600812.5,233675040.5],"cv":0.0122,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1441792,"exec_rss_delta":67846144,"peak_rss":73678848,"vm_bytes":501772369920,"checksum_ok":true},"feature-perf/memory64/mem64-hash-table":{"status":"ok","sha256":"6375c8720a5b50f2f4c727b9befb04e268837b39b186cdd12a5f08567c7dfb2c","bytes":357,"compile":{"med":5371583,"min":5360459,"iqr":202374.5,"p95":5725845.5,"ci95":[5360459,5765208],"cv":0.0419,"launches":3,"n":3},"compile_us_per_kb":15407.57,"inst":{"med":15417,"min":13875,"iqr":1229.5,"p95":16242.3,"ci95":[13875,16334],"cv":0.0817,"launches":3,"n":3},"first":{"med":199541,"min":182667,"iqr":8812.5,"p95":200216.9,"ci95":[182667,200292],"cv":0.0513,"launches":3,"n":3},"steady":{"med":194833,"min":178500,"iqr":16667,"p95":195608,"ci95":[178666,195458],"cv":0.0427,"launches":3,"n":13,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":226409335,"min":224694710,"iqr":1003249,"p95":226672020.7,"ci95":[224694710,226701208],"cv":0.0048,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1409024,"exec_rss_delta":67649536,"peak_rss":73482240,"vm_bytes":501772845056,"checksum_ok":true},"feature-perf/memory64/mem64-random-gather":{"status":"ok","sha256":"c093d0c23979b8c17758bfe56d32f4c7ea05573076fa869df25083ea3af30f7b","bytes":221,"compile":{"med":4655228.5,"min":4177541,"iqr":297000.25,"p95":4919479.5,"ci95":[4360270.5,4910917],"cv":0.0594,"launches":6,"n":6},"compile_us_per_kb":21569.93,"inst":{"med":13208.5,"min":10375,"iqr":5156,"p95":19313,"ci95":[10625,18542],"cv":0.2698,"unstable":true,"launches":6,"n":6},"first":{"med":272354,"min":229875,"iqr":62198,"p95":340708.25,"ci95":[230666.5,327041.5],"cv":0.1756,"unstable":true,"launches":6,"n":6},"steady":{"med":277208.5,"min":214833,"iqr":43844,"p95":331731.25,"ci95":[217375,307521],"cv":0.1466,"launches":6,"n":24,"outliers_removed":4,"warmup":"flat"},"e2e":{"med":220681083,"min":219254125,"iqr":1791834,"p95":222981350.8,"ci95":[219254125,223319376],"cv":0.0072,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1277952,"exec_rss_delta":67272704,"peak_rss":73105408,"vm_bytes":501772271616,"checksum_ok":true},"feature-perf/memory64/mem64-sequential-sum":{"status":"ok","sha256":"444b3fa3bb1b6864bcde1862a252107ad843385c16698bc319d5ea5c434e6077","bytes":200,"compile":{"med":4816563,"min":3977791,"iqr":546521,"p95":5213645.75,"ci95":[4203104,5184833.5],"cv":0.0989,"launches":6,"n":6},"compile_us_per_kb":24660.8,"inst":{"med":12854,"min":10459,"iqr":77604.25,"p95":116927,"ci95":[10771,116104],"cv":1.1567,"unstable":true,"launches":6,"n":6},"first":{"med":328791.5,"min":286458,"iqr":51916.25,"p95":395500.5,"ci95":[298833.5,388042],"cv":0.1269,"launches":6,"n":6},"steady":{"med":347500,"min":263209,"iqr":60790.5,"p95":410404.2,"ci95":[301750,381167],"cv":0.1227,"launches":6,"n":23,"outliers_removed":3,"warmup":"flat","warmup_idx":1},"e2e":{"med":221115292,"min":212057291,"iqr":6007542.25,"p95":225136125,"ci95":[213881832.5,224579125],"cv":0.0231,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":67715072,"peak_rss":73547776,"vm_bytes":501772517376,"checksum_ok":true},"feature-perf/memory64/mem64-shellsort":{"status":"ok","sha256":"5f6778c9c155516ba1ecab09ffc926346cdbdf0aecf707a5874fddfa63f2e2f8","bytes":358,"compile":{"med":5282250,"min":5110750,"iqr":131396,"p95":5364412.8,"ci95":[5110750,5373542],"cv":0.0254,"launches":3,"n":3},"compile_us_per_kb":15109.01,"inst":{"med":15208,"min":14750,"iqr":3750,"p95":21545.8,"ci95":[14750,22250],"cv":0.2416,"unstable":true,"launches":3,"n":3},"first":{"med":1131584,"min":1104083,"iqr":31771,"p95":1164020.9,"ci95":[1104083,1167625],"cv":0.0281,"launches":3,"n":3},"steady":{"med":976083,"min":928792,"iqr":39084,"p95":1024516.8,"ci95":[937792,1014792],"cv":0.0348,"launches":3,"n":9,"warmup":"warms_up","warmup_idx":2},"e2e":{"med":225150751,"min":223453208,"iqr":1073853.5,"p95":225555898.6,"ci95":[223453208,225600915],"cv":0.005,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":67256320,"peak_rss":73089024,"vm_bytes":501772402688,"checksum_ok":true},"feature-perf/memory64/table64-indirect-dispatch":{"status":"ok","sha256":"d94f345fe922901b95a9769ad48a415d6f4c8185278ffe3c1975d38094c1a8d2","bytes":204,"compile":{"med":5303750,"min":4652750,"iqr":369052.25,"p95":5668562.75,"ci95":[4825062.5,5594708.5],"cv":0.0722,"launches":6,"n":6},"compile_us_per_kb":26622.75,"inst":{"med":14625,"min":12833,"iqr":2417,"p95":16033.2,"ci95":[12833,16208],"cv":0.1034,"launches":5,"n":5,"outliers_removed":1},"first":{"med":145542,"min":102500,"iqr":42250.5,"p95":177468.5,"ci95":[109208,175729],"cv":0.2103,"unstable":true,"launches":6,"n":6},"steady":{"med":145542,"min":114542,"iqr":26770.25,"p95":176947.7,"ci95":[118417,172167],"cv":0.1414,"launches":6,"n":28,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":222722729,"min":218803958,"iqr":3353977.5,"p95":225766739.75,"ci95":[219159666.5,225069853.5],"cv":0.0127,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":67256320,"peak_rss":73089024,"vm_bytes":501772107776,"checksum_ok":true},"feature-perf/multi-memory/cross-mem-bulk-copy":{"status":"failed","error":"wasm2go: multiple memories not supported","sha256":"c282af17a682f478217c7aed26288281761c5b4dcbff6af9cbcc93f5dcae688e","bytes":203,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/multi-memory/dual-mem-stream-filter":{"status":"failed","error":"wasm2go: multiple memories not supported","sha256":"2e04e3dca4a1892846f36ca08accc8c0f98615bbbea8b843df9a371a7fd76a3a","bytes":268,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/multi-memory/mem-sandbox-checksum":{"status":"failed","error":"wasm2go: multiple memories not supported","sha256":"f263e3fc8650fead773149b7899150ffe5c719604ad0f17a5f565c47fe9cbf3c","bytes":269,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/multi-memory/quad-mem-interleaved-access":{"status":"failed","error":"wasm2go: multiple memories not supported","sha256":"6ea646c1238d913950a9b20133ed2780cd75f564970343f1d7d6a2643a30b3e7","bytes":320,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/multi-memory/triple-mem-soa-join":{"status":"failed","error":"wasm2go: multiple memories not supported","sha256":"d6492425d4a897abc4c98188ce47cd0591fbc6f57524d9dd9375640f7bd68863","bytes":288,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/multi-value/block-if-multi-select":{"status":"ok","sha256":"c9c40371bb90ab8ebc35d5df741678d316c74ad15278a89512c55d95305f4e4b","bytes":182,"compile":{"med":5082791.5,"min":4516833,"iqr":506739.75,"p95":5651781.75,"ci95":[4659270.5,5569354.5],"cv":0.0853,"launches":6,"n":6},"compile_us_per_kb":28597.68,"inst":{"med":11604,"min":9417,"iqr":1083.25,"p95":13812.75,"ci95":[10208.5,13333.5],"cv":0.1372,"launches":6,"n":6},"first":{"med":329979.5,"min":244167,"iqr":105218.75,"p95":449510.75,"ci95":[257604.5,431604.5],"cv":0.2448,"unstable":true,"launches":6,"n":6},"steady":{"med":306667,"min":244125,"iqr":125125,"p95":427195.7,"ci95":[267958,395792],"cv":0.2003,"unstable":true,"launches":6,"n":27,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":226147500,"min":225294251,"iqr":1376625,"p95":227280517.4,"ci95":[225294251,227421001],"cv":0.004,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1359872,"exec_rss_delta":67338240,"peak_rss":73170944,"vm_bytes":501772926976,"checksum_ok":true},"feature-perf/multi-value/complex-fft-butterfly":{"status":"ok","sha256":"3473a7a48cfde7e6e916841b0f12d20b7154f83ff83f3499b82682eb8dc28642","bytes":415,"compile":{"med":4830625,"min":4830125,"iqr":88687.5,"p95":4989812.5,"ci95":[4830125,5007500],"cv":0.0209,"launches":3,"n":3},"compile_us_per_kb":11919.42,"inst":{"med":11875,"min":11333,"iqr":812.5,"p95":12849.7,"ci95":[11333,12958],"cv":0.0686,"launches":3,"n":3},"first":{"med":2168542,"min":2048833,"iqr":136458.5,"p95":2306429.2,"ci95":[2048833,2321750],"cv":0.0628,"launches":3,"n":3},"steady":{"med":2114542,"min":1921667,"iqr":86812.5,"p95":2166250.5,"ci95":[1984916,2163959],"cv":0.0373,"launches":3,"n":11,"outliers_removed":2,"warmup":"flat","warmup_idx":1},"e2e":{"med":225232042,"min":219761040,"iqr":2836876,"p95":225414517,"ci95":[219761040,225434792],"cv":0.0144,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1261568,"exec_rss_delta":66568192,"peak_rss":72400896,"vm_bytes":501772173312,"checksum_ok":true},"feature-perf/multi-value/divmod-pair-calls":{"status":"ok","sha256":"7e2fa450f2e57facdee82586499a31596e18acd775b2e7dc09142fed30105365","bytes":219,"compile":{"med":5122250,"min":4797292,"iqr":559593.25,"p95":5730354.25,"ci95":[4809833.5,5668291.5],"cv":0.0764,"launches":6,"n":6},"compile_us_per_kb":23950.61,"inst":{"med":11333.5,"min":9834,"iqr":1760.25,"p95":13312.25,"ci95":[10438,13291.5],"cv":0.1169,"launches":6,"n":6},"first":{"med":620604,"min":553000,"iqr":122645.25,"p95":706958.25,"ci95":[555833.5,706541.5],"cv":0.1106,"launches":6,"n":6},"steady":{"med":620458.5,"min":531625,"iqr":145238.75,"p95":706802.25,"ci95":[558208,704709],"cv":0.1095,"launches":6,"n":26,"outliers_removed":4,"warmup":"flat"},"e2e":{"med":223533166,"min":220181624,"iqr":2966292,"p95":225324701,"ci95":[220181624,225403501],"cv":0.0097,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1310720,"exec_rss_delta":67551232,"peak_rss":73383936,"vm_bytes":501773123584,"checksum_ok":true},"feature-perf/multi-value/extended-gcd-triple":{"status":"ok","sha256":"1cf69b3da29e50a99f2fa66d24438696a819be1a4224e18bf5068c175da2521a","bytes":245,"compile":{"med":4731083,"min":4586625,"iqr":214969.5,"p95":5011291.5,"ci95":[4628145.5,4991125],"cv":0.0358,"launches":6,"n":6},"compile_us_per_kb":19774,"inst":{"med":10729.5,"min":9208,"iqr":1281.75,"p95":11437.25,"ci95":[9499.5,11416.5],"cv":0.085,"launches":6,"n":6},"first":{"med":1235645.5,"min":1079542,"iqr":142479.5,"p95":1420344,"ci95":[1100416.5,1382646],"cv":0.1094,"launches":6,"n":6},"steady":{"med":1198458,"min":1058667,"iqr":170292,"p95":1340141.4,"ci95":[1074152.27,1271209],"cv":0.0814,"launches":6,"n":25,"outliers_removed":4,"warmup":"flat"},"e2e":{"med":226859479.5,"min":222362459,"iqr":4249168,"p95":230452926.75,"ci95":[222595791,229730062.5],"cv":0.0148,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1310720,"exec_rss_delta":67158016,"peak_rss":72990720,"vm_bytes":501772697600,"checksum_ok":true},"feature-perf/multi-value/loop-carried-fib-matrix":{"status":"ok","sha256":"d30e6ae0e56fc2011d093d3e0373bd1c7256e34fa79b1df360614d36549bd397","bytes":149,"compile":{"med":4633792,"min":4482500,"iqr":552875.25,"p95":5300083,"ci95":[4510271,5277375],"cv":0.0774,"launches":6,"n":6},"compile_us_per_kb":31845.66,"inst":{"med":10229,"min":9625,"iqr":1198.5,"p95":11833,"ci95":[9812.5,11584],"cv":0.0874,"launches":6,"n":6},"first":{"med":236687,"min":220791,"iqr":39208.25,"p95":279146,"ci95":[225749.5,279083],"cv":0.1039,"launches":6,"n":6},"steady":{"med":230791.5,"min":220750,"iqr":53791.5,"p95":279083,"ci95":[220833,279000],"cv":0.099,"launches":6,"n":26,"outliers_removed":4,"warmup":"flat"},"e2e":{"med":224897710,"min":224202001,"iqr":837624,"p95":225691026,"ci95":[224202001,225752293],"cv":0.0028,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1376256,"exec_rss_delta":67371008,"peak_rss":73203712,"vm_bytes":501772107776,"checksum_ok":true},"feature-perf/mutable-globals/counter-hot-loop":{"status":"ok","sha256":"9f33550b6af750d775eab7e015b9f5ce70d577b0472046f677ee024b0d159b22","bytes":267,"compile":{"med":5355792,"min":4854125,"iqr":404209,"p95":5595066.8,"ci95":[4854125,5650875],"cv":0.062,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":20540.57,"inst":{"med":12229.5,"min":10500,"iqr":1416,"p95":12718.75,"ci95":[10667,12687.5],"cv":0.0808,"launches":6,"n":6},"first":{"med":861291.5,"min":719667,"iqr":147468,"p95":945802.25,"ci95":[732979.5,944812.5],"cv":0.1132,"launches":6,"n":6},"steady":{"med":803083,"min":635625,"iqr":146979,"p95":942571.5,"ci95":[712354.5,938959],"cv":0.1186,"launches":6,"n":28,"warmup":"flat"},"e2e":{"med":225813290,"min":224768667,"iqr":4044124,"p95":230650749,"ci95":[224768667,230868707],"cv":0.012,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1376256,"exec_rss_delta":67518464,"peak_rss":73351168,"vm_bytes":501840068608,"checksum_ok":true},"feature-perf/mutable-globals/fp-pid-controller":{"status":"ok","sha256":"8239bd0f387a9e5eb88b031a588f0970033d7e09ea25d1901ce0277eeb175873","bytes":458,"compile":{"med":4931584,"min":4281583,"iqr":592666,"p95":5664225.2,"ci95":[4281583,5740042],"cv":0.1115,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":11026.07,"inst":{"med":9271,"min":8791,"iqr":3646,"p95":14177,"ci95":[8791.5,13896],"cv":0.2407,"unstable":true,"launches":6,"n":6},"first":{"med":2435708,"min":2049584,"iqr":574500,"p95":2893500,"ci95":[2079104.5,2886625],"cv":0.1469,"launches":6,"n":6},"steady":{"med":2433083,"min":2011209,"iqr":591625,"p95":2869708.2,"ci95":[2101312.5,2702854],"cv":0.1237,"launches":6,"n":29,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":281502020.5,"min":224852957,"iqr":80899656,"p95":345868468.5,"ci95":[236232750,343974771],"cv":0.1778,"unstable":true,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1540096,"exec_rss_delta":66682880,"peak_rss":72515584,"vm_bytes":501773402112,"checksum_ok":true},"feature-perf/mutable-globals/lexer-cursor-state":{"status":"ok","sha256":"775f30a13046ab9a002d23dd44960db2c99601a5e319ea804f75f58d22bb791c","bytes":482,"compile":{"med":5617521,"min":5124042,"iqr":495260.75,"p95":5835218.5,"ci95":[5155750,5827354],"cv":0.056,"launches":6,"n":6},"compile_us_per_kb":11934.32,"inst":{"med":17271,"min":11958,"iqr":4583.5,"p95":20187.75,"ci95":[13270.5,20083.5],"cv":0.1937,"unstable":true,"launches":6,"n":6},"first":{"med":568750,"min":473125,"iqr":77656.25,"p95":599468.25,"ci95":[489875,598145.5],"cv":0.0961,"launches":6,"n":6},"steady":{"med":524750,"min":456042,"iqr":85479,"p95":576566.6,"ci95":[458917,574666],"cv":0.085,"launches":6,"n":23,"outliers_removed":5,"warmup":"flat"},"e2e":{"med":231386000,"min":226602915,"iqr":8164417,"p95":242996812.75,"ci95":[226848936.5,240742250.5],"cv":0.0307,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1458176,"exec_rss_delta":66863104,"peak_rss":72695808,"vm_bytes":501772992512,"checksum_ok":true},"feature-perf/mutable-globals/xorshift-prng-state":{"status":"ok","sha256":"6eb601c45dcb0aae388036a88d6805fc5d777743f8c00de2197d13cfdab1dfe2","bytes":258,"compile":{"med":5281750,"min":4774792,"iqr":387145.5,"p95":5522349.7,"ci95":[4774792,5549083],"cv":0.0756,"launches":3,"n":3},"compile_us_per_kb":20963.22,"inst":{"med":12666,"min":12000,"iqr":416.5,"p95":12816.3,"ci95":[12000,12833],"cv":0.0353,"launches":3,"n":3},"first":{"med":960875,"min":958833,"iqr":46208.5,"p95":1042212.5,"ci95":[958833,1051250],"cv":0.0533,"launches":3,"n":3},"steady":{"med":968083,"min":958833,"iqr":89458,"p95":1052025,"ci95":[958834,1051875],"cv":0.0424,"launches":3,"n":13,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":228182708,"min":225302792,"iqr":4200500,"p95":233151683.6,"ci95":[225302792,233703792],"cv":0.0186,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":66912256,"peak_rss":72744960,"vm_bytes":501772320768,"checksum_ok":true},"feature-perf/reference-types/externref-slot-ring":{"status":"ok","sha256":"74bd2f2371fe5d62db564e625a4dbdc93f98200f1667f3e1356ee54fe1373fd7","bytes":166,"compile":{"med":5145604.5,"min":4402000,"iqr":448614.75,"p95":5393573,"ci95":[4568458.5,5359771],"cv":0.0767,"launches":6,"n":6},"compile_us_per_kb":31741.56,"inst":{"med":13833,"min":10666,"iqr":4792,"p95":17266.8,"ci95":[10666,17625],"cv":0.218,"unstable":true,"launches":5,"n":5,"outliers_removed":1},"first":{"med":95958.5,"min":68166,"iqr":32864,"p95":115093.5,"ci95":[72562.5,114729],"cv":0.2135,"unstable":true,"launches":6,"n":6},"steady":{"med":104666,"min":67875,"iqr":37292,"p95":116658.8,"ci95":[76667,114625],"cv":0.1929,"unstable":true,"launches":6,"n":25,"outliers_removed":2,"warmup":"flat","warmup_idx":1},"e2e":{"med":225602666,"min":220313583,"iqr":6383998,"p95":228251249.2,"ci95":[220313583,228466666],"cv":0.0165,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":66715648,"peak_rss":72548352,"vm_bytes":501772075008,"checksum_ok":true},"feature-perf/reference-types/funcref-select-pipeline":{"status":"ok","sha256":"ed8a0f4e482ac35e8cce69a08c86be36d36d3bbfd04b8a4469f54f27e5470612","bytes":239,"compile":{"med":5544584,"min":5357125,"iqr":268209,"p95":5773341.4,"ci95":[5357125,5798333],"cv":0.0331,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":23755.87,"inst":{"med":14813,"min":10459,"iqr":2760.25,"p95":15447.25,"ci95":[11021,15353.5],"cv":0.1564,"unstable":true,"launches":6,"n":6},"first":{"med":263187.5,"min":182625,"iqr":63531.5,"p95":275448.5,"ci95":[190687.5,275438],"cv":0.1727,"unstable":true,"launches":6,"n":6},"steady":{"med":251334,"min":182542,"iqr":76718.75,"p95":275771,"ci95":[182708,275583],"cv":0.1638,"unstable":true,"launches":6,"n":26,"outliers_removed":4,"warmup":"flat"},"e2e":{"med":228859582.5,"min":218650625,"iqr":8939959.5,"p95":241206220.5,"ci95":[221047187.5,238605064],"cv":0.0386,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":66879488,"peak_rss":72712192,"vm_bytes":501839380480,"checksum_ok":true},"feature-perf/reference-types/multi-table-call-indirect":{"status":"ok","sha256":"f5993c26af2395e4d3f3462707005e8aa94927ffe0deda663ea63359a30ab4a5","bytes":395,"compile":{"med":5302979,"min":4596375,"iqr":716542.25,"p95":5691510.5,"ci95":[4717166.5,5661646],"cv":0.0902,"launches":6,"n":6},"compile_us_per_kb":13747.47,"inst":{"med":14313,"min":10750,"iqr":3239.75,"p95":16219.25,"ci95":[11041.5,15979.5],"cv":0.1654,"unstable":true,"launches":6,"n":6},"first":{"med":310021,"min":226750,"iqr":73385.5,"p95":331854,"ci95":[227833.5,329625],"cv":0.1674,"unstable":true,"launches":6,"n":6},"steady":{"med":307625,"min":219875,"iqr":100791,"p95":336983.4,"ci95":[224584,328625],"cv":0.1673,"unstable":true,"launches":6,"n":29,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":231032354.5,"min":221442584,"iqr":10261060.75,"p95":241310947.25,"ci95":[221932146.5,239012936.5],"cv":0.0362,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1474560,"exec_rss_delta":67026944,"peak_rss":72859648,"vm_bytes":501771943936,"checksum_ok":true},"feature-perf/reference-types/table-get-set-churn":{"status":"ok","sha256":"5dce9fdb12568d0c0ff5bcd1c6df85f3a6449d2c0461418b81386565f913c299","bytes":229,"compile":{"med":5278750.5,"min":4815958,"iqr":219927.25,"p95":5712604,"ci95":[4969854,5610250],"cv":0.0623,"launches":6,"n":6},"compile_us_per_kb":23604.54,"inst":{"med":14167,"min":11334,"iqr":959,"p95":14975.4,"ci95":[11334,15167],"cv":0.1064,"launches":5,"n":5,"outliers_removed":1},"first":{"med":70000,"min":64875,"iqr":1084,"p95":75600,"ci95":[64875,76750],"cv":0.06,"launches":5,"n":5,"outliers_removed":1},"steady":{"med":67312.5,"min":41125,"iqr":25771,"p95":76568.65,"ci95":[41375,76458],"cv":0.2229,"unstable":true,"launches":6,"n":28,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":226804167,"min":225903209,"iqr":885461,"p95":227775291.8,"ci95":[225903209,227871000],"cv":0.0034,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1458176,"exec_rss_delta":66371584,"peak_rss":72204288,"vm_bytes":501772369920,"checksum_ok":true},"feature-perf/reference-types/table-grow-dynamic-dispatch":{"status":"ok","sha256":"a9d514195c7da57416e79689b674a2dbd1db95fab43f76f8049ef8a3a64d7562","bytes":227,"compile":{"med":5068916.5,"min":4319625,"iqr":672323,"p95":5631593.75,"ci95":[4646791.5,5619187.5],"cv":0.0997,"launches":6,"n":6},"compile_us_per_kb":22865.95,"inst":{"med":12291.5,"min":9792,"iqr":3854.25,"p95":14968.5,"ci95":[10083.5,14854],"cv":0.186,"unstable":true,"launches":6,"n":6},"first":{"med":912083.5,"min":756291,"iqr":337375,"p95":1140614.5,"ci95":[763895.5,1138354],"cv":0.2005,"unstable":true,"launches":6,"n":6},"steady":{"med":786812.5,"min":726416,"iqr":280437,"p95":1143469,"ci95":[760980.21,1044542.31],"cv":0.1794,"unstable":true,"launches":6,"n":26,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":228013271,"min":223020084,"iqr":8346457.25,"p95":238783739.75,"ci95":[223074792,237004145.5],"cv":0.0294,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":65781760,"peak_rss":71614464,"vm_bytes":501772091392,"checksum_ok":true},"feature-perf/relaxed-simd/f32x4-fma-gemm":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x796ffe91c4e0, 0x796ffe9903c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x796ffe91c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x796ffe91c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x105108fd0, 0x796ffe916078}, {0x105108ff0, 0x796ffe916080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"9ce532ff4b016c9fc2f4b9fcf91704b0c5a20549553d99d496c03849774b3cfc","bytes":418,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/relaxed-simd/f32x4-relaxed-minmax-clamp":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x67941761c4e0, 0x6794176903c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x67941761c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x67941761c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x1031e0fd0, 0x679417616078}, {0x1031e0ff0, 0x679417616080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"a24d486ed122a5ae97d91d9b1be83b3441266d2f60f83e0c831520e9904d7545","bytes":329,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/relaxed-simd/f64x2-fma-poly":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x3273c719c4e0, 0x3273c72103c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x3273c719c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x3273c719c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x102edcfd0, 0x3273c7196078}, {0x102edcff0, 0x3273c7196080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"c339199ce7e25bc87a4c3e7e41b5387d1ad9948ba2c16d8a562e9c4f60e5a523","bytes":402,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/relaxed-simd/i32x4-dot-i8x16-quantized":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x3a17ccfa84e0, 0x3a17cd01c3c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x3a17ccfa84e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x3a17ccfa84e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104aa0fd0, 0x3a17ccf82080}, {0x104aa0ff0, 0x3a17ccf82088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"7a1e60ddec48d3fd90213b320406c386b8fc2c5d7494b4305f6a699f7ba68c2c","bytes":326,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/relaxed-simd/i8x16-relaxed-swizzle-lut":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x5460b3c944e0, 0x5460b3cf43c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x5460b3c944e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x5460b3c944e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x100c58fd0, 0x5460b3b660a0}, {0x100c58ff0, 0x5460b3b660a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"97a55980c8e49837c314a13c88e1e7d8e729f53db3fdcf3f65d516fd7f678a4b","bytes":342,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/relaxed-simd/v128-relaxed-laneselect-sort":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x20?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x6ddfb701c4e0, 0x6ddfb70903c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x6ddfb701c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x6ddfb701c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x1029a0fd0, 0x6ddfb7016078}, {0x1029a0ff0, 0x6ddfb7016080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"7b8c141cdb5b0ad139c754719eb9a51426756b70664d345637b73c006d613d2c","bytes":293,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/saturating-float-to-int/audio-softclip-pcm":{"status":"ok","sha256":"737fb4e1398c11cb1bc2c382dddc3f493d7c079724de8cb60a0e767b703b24c6","bytes":229,"compile":{"med":5093667,"min":4994125,"iqr":113417.25,"p95":5228642.05,"ci95":[4994125,5246542],"cv":0.0211,"launches":4,"n":4},"compile_us_per_kb":22776.92,"inst":{"med":13479,"min":12875,"iqr":531.5,"p95":14050,"ci95":[12875,14125],"cv":0.0389,"launches":4,"n":4},"first":{"med":718333.5,"min":714375,"iqr":10469.5,"p95":746850.1,"ci95":[714375,751750],"cv":0.0241,"launches":4,"n":4},"steady":{"med":653708,"min":602416,"iqr":30770,"p95":686108.3,"ci95":[610916,674583],"cv":0.0438,"launches":4,"n":15,"warmup":"warms_up","warmup_idx":1},"e2e":{"med":225988521.5,"min":220944917,"iqr":2931490.25,"p95":229356976,"ci95":[220944917,229869001],"cv":0.0163,"launches":4,"n":4},"baseline_rss":5832704,"compile_rss_delta":1409024,"exec_rss_delta":66535424,"peak_rss":72368128,"vm_bytes":501772599296,"checksum_ok":true},"feature-perf/saturating-float-to-int/f32-trunc-sat-clamp":{"status":"ok","sha256":"11d9216b31d2c822d1253ead97a8b6395920b90e1866cb408b2bb0dbfbafe7a2","bytes":168,"compile":{"med":5311708,"min":4960583,"iqr":317385.75,"p95":5590656.75,"ci95":[5015874.5,5541729.5],"cv":0.0474,"launches":6,"n":6},"compile_us_per_kb":32376.12,"inst":{"med":12500,"min":11292,"iqr":2031.75,"p95":14000,"ci95":[11354,13875],"cv":0.0982,"launches":6,"n":6},"first":{"med":686500,"min":494708,"iqr":119511,"p95":741176.75,"ci95":[532749.5,732145.5],"cv":0.1512,"unstable":true,"launches":6,"n":6},"steady":{"med":673750.5,"min":489084,"iqr":160937.5,"p95":793623.35,"ci95":[518916,742917],"cv":0.1541,"unstable":true,"launches":6,"n":28,"warmup":"flat"},"e2e":{"med":231050124,"min":229882874,"iqr":1342586,"p95":232802458.8,"ci95":[229882874,233098042],"cv":0.0055,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1310720,"exec_rss_delta":67272704,"peak_rss":73105408,"vm_bytes":501772697600,"checksum_ok":true},"feature-perf/saturating-float-to-int/f64-trunc-sat-clamp":{"status":"ok","sha256":"d98f0b0577350e4c80ca8a4b6e40bb6d85ab9ef49f203cf99faddfa7826a8919","bytes":335,"compile":{"med":5755917,"min":4734416,"iqr":1503614,"p95":6648771,"ci95":[4845875,6623750],"cv":0.1532,"unstable":true,"launches":6,"n":6},"compile_us_per_kb":17594.21,"inst":{"med":18916.5,"min":12083,"iqr":11968.75,"p95":27073,"ci95":[12416.5,26646],"cv":0.3607,"unstable":true,"launches":6,"n":6},"first":{"med":412041.5,"min":276709,"iqr":180530.5,"p95":557604.5,"ci95":[289542,536375],"cv":0.2983,"unstable":true,"launches":6,"n":6},"steady":{"med":349729,"min":270792,"iqr":146541,"p95":509833,"ci95":[280791,492041],"cv":0.2448,"unstable":true,"launches":6,"n":26,"outliers_removed":1,"warmup":"flat","warmup_idx":1},"e2e":{"med":361964583,"min":314328126,"iqr":20062541,"p95":396925467.2,"ci95":[314328126,404407042],"cv":0.0911,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1490944,"exec_rss_delta":67796992,"peak_rss":73629696,"vm_bytes":501772337152,"checksum_ok":true},"feature-perf/saturating-float-to-int/hdr-tonemap-quantize":{"status":"ok","sha256":"c783f49e612c3491fbd370304cf0fddf45d03c3e12149cb8f32a19dd2aea57df","bytes":324,"compile":{"med":6045396,"min":5004292,"iqr":1012520.25,"p95":6738697.5,"ci95":[5261833.5,6702687],"cv":0.1173,"launches":6,"n":6},"compile_us_per_kb":19106.44,"inst":{"med":15562.5,"min":10417,"iqr":5646.5,"p95":22895.75,"ci95":[12937.5,22833.5],"cv":0.2852,"unstable":true,"launches":6,"n":6},"first":{"med":1062459,"min":589916,"iqr":418750,"p95":1763458.25,"ci95":[696375,1621833.5],"cv":0.4075,"unstable":true,"launches":6,"n":6},"steady":{"med":947083.5,"min":413209,"iqr":501511,"p95":1416762.8,"ci95":[626500,1190625],"cv":0.3318,"unstable":true,"launches":6,"n":22,"warmup":"warms_up","warmup_idx":1},"e2e":{"med":243521626,"min":222137041,"iqr":11954290,"p95":292885900,"ci95":[222137041,303212542],"cv":0.1213,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1474560,"exec_rss_delta":67387392,"peak_rss":73220096,"vm_bytes":501772861440,"checksum_ok":true},"feature-perf/sign-extension/delta-varint-decode":{"status":"ok","sha256":"2850c7bcd32d23518b69f3e6d126d072ba1ced37ce7b6169855663ed270b2561","bytes":265,"compile":{"med":5361833.5,"min":5048000,"iqr":357271,"p95":5785156.5,"ci95":[5179041.5,5784521],"cv":0.0533,"launches":6,"n":6},"compile_us_per_kb":20718.93,"inst":{"med":14750,"min":12542,"iqr":834,"p95":16775.6,"ci95":[12542,17209],"cv":0.114,"launches":5,"n":5,"outliers_removed":1},"first":{"med":192020.5,"min":158667,"iqr":31479,"p95":201968.5,"ci95":[161146,201479],"cv":0.1057,"launches":6,"n":6},"steady":{"med":182250,"min":156250,"iqr":33500,"p95":200166.4,"ci95":[158459,197125],"cv":0.0928,"launches":6,"n":29,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":227509793,"min":222949207,"iqr":3591377,"p95":228652692.4,"ci95":[222949207,228731334],"cv":0.0111,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1490944,"exec_rss_delta":67600384,"peak_rss":73433088,"vm_bytes":501772484608,"checksum_ok":true},"feature-perf/sign-extension/i32-extend-throughput":{"status":"ok","sha256":"d1bfbeb09f0fc654aa968f7400f840320c13c6ce23e41704189d2144bfd2fb23","bytes":154,"compile":{"med":5238208,"min":4304000,"iqr":467396,"p95":5238733.6,"ci95":[4304000,5238792],"cv":0.1095,"launches":3,"n":3},"compile_us_per_kb":34830.68,"inst":{"med":115542,"min":10958,"iqr":52833.5,"p95":116516.7,"ci95":[10958,116625],"cv":0.749,"unstable":true,"launches":3,"n":3},"first":{"med":485584,"min":447709,"iqr":19812,"p95":487158.1,"ci95":[447709,487333],"cv":0.0473,"launches":3,"n":3},"steady":{"med":485584,"min":434750,"iqr":37853.5,"p95":550575,"ci95":[446541,490083],"cv":0.0736,"launches":3,"n":15,"warmup":"flat"},"e2e":{"med":221584584,"min":220507666,"iqr":1536542.5,"p95":223381134.3,"ci95":[220507666,223580751],"cv":0.007,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1277952,"exec_rss_delta":66846720,"peak_rss":72679424,"vm_bytes":501771698176,"checksum_ok":true},"feature-perf/sign-extension/i64-extend-throughput":{"status":"ok","sha256":"2a5840b4901e97a29a91878032600557de31fc06de674f02e06843ea4226a24e","bytes":168,"compile":{"med":4529792,"min":4333666,"iqr":406291,"p95":4938767.2,"ci95":[4333666,4950084],"cv":0.058,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":27610.16,"inst":{"med":11416.5,"min":9000,"iqr":3124.75,"p95":13437.5,"ci95":[9062.5,13250],"cv":0.172,"unstable":true,"launches":6,"n":6},"first":{"med":476166.5,"min":385208,"iqr":143895.75,"p95":644781,"ci95":[392354,623604],"cv":0.2184,"unstable":true,"launches":6,"n":6},"steady":{"med":491084,"min":385166,"iqr":180082,"p95":667308.6,"ci95":[390916,651125],"cv":0.2019,"unstable":true,"launches":6,"n":29,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":226099749,"min":219090207,"iqr":5501125,"p95":230514458.4,"ci95":[219090207,231573625],"cv":0.0221,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1294336,"exec_rss_delta":66994176,"peak_rss":72826880,"vm_bytes":501772468224,"checksum_ok":true},"feature-perf/sign-extension/pcm-audio-mix":{"status":"ok","sha256":"45a82f4adf972d783081951989d91e892cec858415e633a509cb7f654f30af76","bytes":254,"compile":{"med":5538437.5,"min":5125292,"iqr":212134.75,"p95":5701635,"ci95":[5231458.5,5674437],"cv":0.0395,"launches":6,"n":6},"compile_us_per_kb":22328.19,"inst":{"med":15208,"min":14709,"iqr":2125,"p95":17450.2,"ci95":[14709,17542],"cv":0.0825,"launches":5,"n":5,"outliers_removed":1},"first":{"med":250729,"min":207750,"iqr":22447.5,"p95":266052.5,"ci95":[223146,264521],"cv":0.0907,"launches":6,"n":6},"steady":{"med":222041,"min":176084,"iqr":46750,"p95":260042,"ci95":[189437.5,255916],"cv":0.1285,"launches":6,"n":21,"warmup":"warms_up","warmup_idx":2},"e2e":{"med":228319520,"min":220957002,"iqr":6281605.75,"p95":232790625.25,"ci95":[222237480,232018000.5],"cv":0.021,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1376256,"exec_rss_delta":66994176,"peak_rss":72826880,"vm_bytes":501772894208,"checksum_ok":true},"feature-perf/simd/f32x4-dot-product":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xb0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x5dea4131c4e0, 0x5dea413903c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x5dea4131c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x5dea4131c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x100c20fd0, 0x5dea41316078}, {0x100c20ff0, 0x5dea41316080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"70841e8dceb9d60c93570ee489ef909e3420d7b90ddbb0c8a813b927b310a431","bytes":285,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/f32x4-matmul-4x4":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x32f4db11c4e0, 0x32f4db1903c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x32f4db11c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x32f4db11c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x100500fd0, 0x32f4db116078}, {0x100500ff0, 0x32f4db116080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"fedeb86c6c26f6c887deee84b427e28c6fc53d7fb10da3e3a1089d561dd156b3","bytes":426,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/f32x4-minmax-clamp-blur":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x44e6b9ea44e0, 0x44e6b9f183c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x44e6b9ea44e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x44e6b9ea44e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104310fd0, 0x44e6b9e9e078}, {0x104310ff0, 0x44e6b9e9e080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"a7c65bede9310eecc31baab7b153e6fe758984cc4fd85f4fccef99111debf3ee","bytes":376,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/f64x2-nbody-step":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x6f54a46b44e0, 0x6f54a47943c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x6f54a46b44e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x6f54a46b44e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x105214fd0, 0x6f54a46060a0}, {0x105214ff0, 0x6f54a46060a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"697b6e6fadb08def3736c6276dd6dea9d49878ba5f6760eb8f30d1e11c3ac0fa","bytes":369,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/i16x8-fir-filter":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x1af7e844c4e0, 0x1af7e852c3c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x1af7e844c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x1af7e844c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x1005d8fd0, 0x1af7e839e0a0}, {0x1005d8ff0, 0x1af7e839e0a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"f21e2d4bc73fe3a3124fc77fd167f5265eac9712c557db7ec183c20547311bd8","bytes":338,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/i16x8-rgba-grayscale":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x1d25aebfe4e0, 0x1d25aecde3c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x1d25aebfe4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x1d25aebfe4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104910fd0, 0x1d25aeb500a0}, {0x104910ff0, 0x1d25aeb500a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"2f4eb53f46bc44511ea66cb9d1ea73d7786ffaa1188150aae8ec9454743d41c5","bytes":363,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/i32x4-chacha-quarter":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x6ab08af284e0, 0x6ab08af9c3c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x6ab08af284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x6ab08af284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104a9cfd0, 0x6ab08af02080}, {0x104a9cff0, 0x6ab08af02088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"5ce7518064013415b9e2675634fe955e804ed26e22d834625cb92b0cb6c2aa5e","bytes":380,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/i64x2-bitmix-hash":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x6e279a29c4e0, 0x6e279a3103c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x6e279a29c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x6e279a29c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104528fd0, 0x6e279a296078}, {0x104528ff0, 0x6e279a296080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"6ba9979e06fb00c2d696aa3ddcfab7326b10d4c1c26d23258d6b5fdfa9c71dc5","bytes":271,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/i8x16-ascii-utf8-scan":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x20290859c4e0, 0x2029086103c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x20290859c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x20290859c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x100d84fd0, 0x202908596078}, {0x100d84ff0, 0x202908596080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"12a573a7a9c73554e45385cb2deeec9f3eff17dc181ee621a552c8ba012e1009","bytes":329,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/i8x16-swizzle-lut":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x7b4423e244e0, 0x7b4423e983c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x7b4423e244e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x7b4423e244e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104abcfd0, 0x7b4423e1e078}, {0x104abcff0, 0x7b4423e1e080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"b7f593b52d160fd1d7156474ea462adf8331a9d1aba1adccded38352889d9dea","bytes":340,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/v128-load-splat-stride":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xe0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x4790b3e304e0, 0x4790b3f103c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x4790b3e304e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x4790b3e304e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104c4cfd0, 0x4790b3d820a0}, {0x104c4cff0, 0x4790b3d820a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"6bbbbe433ca83e9039ee16983ff0fd607be6336790b5e16bf785a7044547fd73","bytes":295,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/simd/v128-shuffle-transpose":{"status":"failed","error":"panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x20?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x29a2fae1c4e0, 0x29a2fae903c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x29a2fae1c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x29a2fae1c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x1030ecfd0, 0x29a2fae16078}, {0x1030ecff0, 0x29a2fae16080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"8052e7188414b5bbb270cc41a75002ed477b18c9ed2fece8cacc0d28fd908bea","bytes":484,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/stack-switching/cont-bind-pipeline":{"status":"failed","error":"wasm2go: unsupported form: 0x5D","sha256":"eddccd837c5372b57bc2ff7f988622fcc7448293c617bffa393b94247d2bd921","bytes":265,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/stack-switching/cooperative-scheduler-ring":{"status":"failed","error":"wasm2go: unsupported form: 0x5D","sha256":"b8bfb653e42aaba2773eafae4a810f9fc15632559708918230f5c27c0df8a6f0","bytes":354,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/stack-switching/generator-fibonacci-stream":{"status":"failed","error":"wasm2go: unsupported form: 0x5D","sha256":"91a1de43eed6855685bf3ecc5d4ddc595eec1c054f8c1849c009f6cabe1927c6","bytes":254,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/stack-switching/suspend-resume-pingpong":{"status":"failed","error":"wasm2go: unsupported form: 0x5D","sha256":"52db3ba0f728ef409312b6705c5e265141b1b19510bc7eb3af88ed9c22e472a1","bytes":231,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/tail-call/bytecode-vm-threaded":{"status":"ok","sha256":"1cdb5b1a037a9ddeb250da42ccb3cebd620590aba3993fdbd01b50a42f84b31c","bytes":661,"compile":{"med":5144708,"min":4892208,"iqr":442104.5,"p95":5713246.1,"ci95":[4892208,5776417],"cv":0.0864,"launches":3,"n":3},"compile_us_per_kb":7970.02,"inst":{"med":19959,"min":13250,"iqr":4000,"p95":21120.9,"ci95":[13250,21250],"cv":0.2366,"unstable":true,"launches":3,"n":3},"first":{"med":28965375,"min":23904042,"iqr":2947020.5,"p95":29714812.2,"ci95":[23904042,29798083],"cv":0.1158,"launches":3,"n":3},"steady":{"med":1401063,"min":1290417,"iqr":96457.75,"p95":1424448.25,"ci95":[1292542,1407959],"cv":0.0401,"launches":3,"n":12,"warmup":"warms_up","warmup_idx":1},"e2e":{"med":252770248,"min":252072833,"iqr":18581520.5,"p95":285589311.4,"ci95":[252072833,289235874],"cv":0.0803,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1294336,"exec_rss_delta":65732608,"peak_rss":71565312,"vm_bytes":501772025856,"checksum_ok":true},"feature-perf/tail-call/cps-accumulator-fold":{"status":"ok","sha256":"4cbd625856b894eae76ae0e90865b245ce74ecfe305f11002048c0f5ec55641f","bytes":184,"compile":{"med":4378708,"min":4354750,"iqr":19542,"p95":4392321.4,"ci95":[4354750,4393834],"cv":0.0045,"launches":3,"n":3},"compile_us_per_kb":24368.46,"inst":{"med":12334,"min":10958,"iqr":48375,"p95":98170.6,"ci95":[10958,107708],"cv":1.2702,"unstable":true,"launches":3,"n":3},"first":{"med":21194542,"min":19490917,"iqr":1671812.5,"p95":22670542,"ci95":[19490917,22834542],"cv":0.079,"launches":3,"n":3},"steady":{"med":2540062.5,"min":2352250,"iqr":160000.25,"p95":2642767,"ci95":[2426125,2619333.5],"cv":0.0381,"launches":3,"n":12,"warmup":"warms_up","warmup_idx":1},"e2e":{"med":236297125,"min":235278540,"iqr":6293417,"p95":246708549.1,"ci95":[235278540,247865374],"cv":0.0292,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1474560,"exec_rss_delta":67387392,"peak_rss":73220096,"vm_bytes":501772042240,"checksum_ok":true},"feature-perf/tail-call/mutual-recursion-fsm":{"status":"ok","sha256":"8555a55236300a0a03118702594135797062cd99929227526d02243bbfc054ef","bytes":438,"compile":{"med":5089708,"min":4574708,"iqr":602145.75,"p95":5432353.75,"ci95":[4590771,5380417],"cv":0.0742,"launches":6,"n":6},"compile_us_per_kb":11899.23,"inst":{"med":14979.5,"min":12042,"iqr":4572.75,"p95":21666.5,"ci95":[12417,20625],"cv":0.25,"unstable":true,"launches":6,"n":6},"first":{"med":3973812.5,"min":3444375,"iqr":488780.75,"p95":4391437.25,"ci95":[3628917,4385416.5],"cv":0.0923,"launches":6,"n":6},"steady":{"med":512958,"min":428792,"iqr":49791.5,"p95":546903.6,"ci95":[460542,535958],"cv":0.0764,"launches":6,"n":19,"warmup":"warms_up","warmup_idx":2},"e2e":{"med":226529438,"min":223122333,"iqr":6994490.25,"p95":233352292,"ci95":[223246437.5,232981709],"cv":0.0197,"launches":6,"n":6},"baseline_rss":5832704,"compile_rss_delta":1327104,"exec_rss_delta":67633152,"peak_rss":73465856,"vm_bytes":501772419072,"checksum_ok":true},"feature-perf/tail-call/return-call-countdown":{"status":"ok","sha256":"234f8cea0ba8f0075a121c0eb9c484eff23c427b85b110e428ec945173b8781e","bytes":116,"compile":{"med":4730729,"min":4166750,"iqr":454291.75,"p95":4963635.5,"ci95":[4203583.5,4917021],"cv":0.0731,"launches":6,"n":6},"compile_us_per_kb":41760.92,"inst":{"med":11770.5,"min":8750,"iqr":2772,"p95":13333.75,"ci95":[8958,13125.5],"cv":0.171,"unstable":true,"launches":6,"n":6},"first":{"med":8268854,"min":6418583,"iqr":2004177,"p95":9907687.25,"ci95":[6583354,9604916.5],"cv":0.1799,"unstable":true,"launches":6,"n":6},"steady":{"med":811000,"min":695750,"iqr":169520.75,"p95":930038.95,"ci95":[708292,928458],"cv":0.1078,"launches":6,"n":22,"warmup":"warms_up","warmup_idx":1},"e2e":{"med":228687750,"min":224126083,"iqr":718916,"p95":232421509.2,"ci95":[224126083,233341626],"cv":0.0143,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1294336,"exec_rss_delta":67289088,"peak_rss":73121792,"vm_bytes":501772926976,"checksum_ok":true},"feature-perf/tail-call/tail-call-multi-value":{"status":"ok","sha256":"1a1848fa3455d18edeaa7df43283c41e20e7e326369f6f1d4cf870332598cd4f","bytes":158,"compile":{"med":4712125,"min":4320375,"iqr":290937.5,"p95":4883237.5,"ci95":[4320375,4902250],"cv":0.0639,"launches":3,"n":3},"compile_us_per_kb":30539.34,"inst":{"med":12542,"min":11625,"iqr":854.5,"p95":13254.8,"ci95":[11625,13334],"cv":0.0684,"launches":3,"n":3},"first":{"med":24447542,"min":22466584,"iqr":2994583,"p95":28054929.2,"ci95":[22466584,28455750],"cv":0.1215,"launches":3,"n":3},"steady":{"med":1996937.5,"min":1909375,"iqr":63281.5,"p95":2026491.3,"ci95":[1914041,2003708],"cv":0.0226,"launches":3,"n":12,"warmup":"warms_up","warmup_idx":1},"e2e":{"med":244487459,"min":242996502,"iqr":16697436.5,"p95":273200983.4,"ci95":[242996502,276391375],"cv":0.0741,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1212416,"exec_rss_delta":66338816,"peak_rss":72171520,"vm_bytes":501772451840,"checksum_ok":true},"feature-perf/threads/atomic-bitmap-bitset":{"status":"failed","error":"wasm2go: needs unsafe: unsupported atomic opcode","sha256":"adb567d419716077549dd1740a80bbd4c3adda56d4fa28a73f0873e70847f1bc","bytes":215,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/threads/atomic-cmpxchg-cas-loop":{"status":"failed","error":"wasm2go: needs unsafe: unsupported atomic opcode","sha256":"e12a452c6a22adaf6b68e11af6290a381363779a3882da543b86d832d038a96a","bytes":237,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/threads/atomic-load-store-seqcst":{"status":"failed","error":"wasm2go: needs unsafe: unsupported atomic opcode","sha256":"6741949a41ae3c8f7911c06279fce6f13fb5c36bd0d20c2cf6447a834beb2556","bytes":192,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/threads/atomic-rmw-add-throughput":{"status":"failed","error":"wasm2go: needs unsafe: unsupported atomic opcode","sha256":"8f4c213170b3c6b6ab23093b0b3ebf7e8465f0b9fb92fc42e934416b7e9c65cb","bytes":144,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/threads/atomic-spinlock-queue":{"status":"failed","error":"wasm2go: needs unsafe: unsupported atomic opcode","sha256":"6b3f9ce6a26c0ba6eaf029777a68d74ab2696199e844020ef02c6717240b65db","bytes":285,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/typed-function-references/br-on-null-option-chain":{"status":"failed","error":"wasm2go: unsupported table type: 0x63","sha256":"2f45247146c546695a4b9641a8a70fdad98700f248b401eda643c8eaef461dfc","bytes":239,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/typed-function-references/call-ref-direct-loop":{"status":"failed","error":"panic: unsupported type: 0x64\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xa0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x57b0a701c4e0, 0x57b0a710e0c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x57b0a701c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/code.go:25 +0xc4\nmain.(*translator).readSection(0x57b0a701c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:375 +0x234\nmain.translate({0x104d90fd0, 0x57b0a7016078}, {0x104d90ff0, 0x57b0a7016080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/translate.go:133 +0x520\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.4.24/main.go:81 +0x3f4","sha256":"48e945ccc7fcb8e85ce1fc02b2f027c0611b5496585fca82d271fb8177f51e1b","bytes":168,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/typed-function-references/call-ref-polymorphic-map":{"status":"failed","error":"wasm2go: unsupported type: 0x64","sha256":"eb1af3d4b7f8a43ea9c378aaa99eb145b5f37c0764bb78e1ca895b7f010ca7c4","bytes":359,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/typed-function-references/non-null-table-pipeline":{"status":"failed","error":"wasm2go: unsupported table type: 0x40","sha256":"7985770c142876969a0b29e765144edea615df1dec3035262f742a4a25ac9034","bytes":250,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/typed-function-references/return-call-ref-fsm":{"status":"failed","error":"wasm2go: unsupported opcode: 0x15","sha256":"2bd455c35a5acc38159c7e360784143850c9861503537906d6e98fa7d6fd90a6","bytes":221,"baseline_rss":5832704,"checksum_ok":false},"feature-perf/wide-arithmetic/i64-add128-chain":{"status":"ok","sha256":"bf46a3306bdac6f6e7b080f31bf00b7a8f59a574582617ef85988c8bcf972ef3","bytes":193,"compile":{"med":4903916,"min":3981459,"iqr":593395.5,"p95":5141816.6,"ci95":[3981459,5168250],"cv":0.133,"launches":3,"n":3},"compile_us_per_kb":26018.7,"inst":{"med":11375,"min":10708,"iqr":55479.5,"p95":110637.8,"ci95":[10708,121667],"cv":1.333,"unstable":true,"launches":3,"n":3},"first":{"med":215459,"min":199833,"iqr":9417,"p95":218346.2,"ci95":[199833,218667],"cv":0.0477,"launches":3,"n":3},"steady":{"med":215375,"min":199375,"iqr":15625.5,"p95":216464.35,"ci95":[199750,215542],"cv":0.0381,"launches":3,"n":14,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":221242334,"min":220124166,"iqr":1067063,"p95":222156696.2,"ci95":[220124166,222258292],"cv":0.0048,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1327104,"exec_rss_delta":68026368,"peak_rss":73859072,"vm_bytes":501772845056,"checksum_ok":true},"feature-perf/wide-arithmetic/i64-mul-wide-throughput":{"status":"ok","sha256":"1e2e5bdcdc8104480f94a1bb7e50137bc6e6e9ff3e77b3e080e21a482fe83e6a","bytes":179,"compile":{"med":5054042,"min":4970375,"iqr":62771,"p95":5091729.5,"ci95":[4970375,5095917],"cv":0.0127,"launches":3,"n":3},"compile_us_per_kb":28912.51,"inst":{"med":11583,"min":11334,"iqr":375,"p95":12033.9,"ci95":[11334,12084],"cv":0.0327,"launches":3,"n":3},"first":{"med":880709,"min":848708,"iqr":17312.5,"p95":883070.6,"ci95":[848708,883333],"cv":0.0221,"launches":3,"n":3},"steady":{"med":828667,"min":818333,"iqr":59917,"p95":887516.4,"ci95":[818791,884022.04],"cv":0.0375,"launches":3,"n":13,"outliers_removed":2,"warmup":"flat"},"e2e":{"med":220007167,"min":219546709,"iqr":3328145.5,"p95":225583416.7,"ci95":[219546709,226203000],"cv":0.0168,"launches":3,"n":3},"baseline_rss":5832704,"compile_rss_delta":1343488,"exec_rss_delta":67584000,"peak_rss":73416704,"vm_bytes":501772648448,"checksum_ok":true},"feature-perf/wide-arithmetic/poly1305-mac-128":{"status":"ok","sha256":"5bd9d2c0203f8c10477b51bb18c361806339fc957073f03488b6a933fcbf0050","bytes":311,"compile":{"med":5136812.5,"min":4530667,"iqr":572635.25,"p95":6063875,"ci95":[4745208.5,5922250],"cv":0.1114,"launches":6,"n":6},"compile_us_per_kb":16913.49,"inst":{"med":12979.5,"min":10334,"iqr":5427,"p95":16739.25,"ci95":[10479.5,16645.5],"cv":0.2304,"unstable":true,"launches":6,"n":6},"first":{"med":169229.5,"min":132500,"iqr":63978.75,"p95":216968.75,"ci95":[134396,211562.5],"cv":0.2354,"unstable":true,"launches":6,"n":6},"steady":{"med":198000,"min":131084,"iqr":70354,"p95":220562.6,"ci95":[131250,218917],"cv":0.2258,"unstable":true,"launches":6,"n":27,"outliers_removed":3,"warmup":"flat"},"e2e":{"med":228213542,"min":221404584,"iqr":9915959,"p95":238226391.6,"ci95":[221404584,239078000],"cv":0.0314,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":68059136,"peak_rss":73891840,"vm_bytes":501772337152,"checksum_ok":true},"feature-perf/wide-arithmetic/u256-limb-multiply":{"status":"ok","sha256":"2418a3ad3cbb92c5e4863f7b1cd4577f7e5e82e0407d46384b53d0d1544434d5","bytes":374,"compile":{"med":5413500,"min":5151541,"iqr":286500,"p95":5572725.4,"ci95":[5151541,5572834],"cv":0.034,"launches":5,"n":5,"outliers_removed":1},"compile_us_per_kb":14821.99,"inst":{"med":11479,"min":9792,"iqr":1270,"p95":13697.75,"ci95":[10479.5,13395.5],"cv":0.1229,"launches":6,"n":6},"first":{"med":342542,"min":313667,"iqr":26750,"p95":365392,"ci95":[313667,366792],"cv":0.0619,"launches":5,"n":5,"outliers_removed":1},"steady":{"med":324458,"min":237250,"iqr":44146,"p95":366117,"ci95":[243250,353958],"cv":0.1335,"launches":6,"n":27,"outliers_removed":1,"warmup":"flat"},"e2e":{"med":224915791,"min":221946167,"iqr":3717333,"p95":227202684,"ci95":[221946167,227239709],"cv":0.0103,"launches":5,"n":5,"outliers_removed":1},"baseline_rss":5832704,"compile_rss_delta":1392640,"exec_rss_delta":67502080,"peak_rss":73334784,"vm_bytes":501772042240,"checksum_ok":true}}}
+{
+  "schema": 2,
+  "generated_at": "2026-12-28T08:06:52Z",
+  "wall_time_s": 195.66,
+  "machine": {
+    "id": "darwin-arm64",
+    "label": "Apple M4 Max \u00b7 darwin/arm64",
+    "os": "darwin",
+    "arch": "arm64",
+    "kernel": "Darwin 27.2.0",
+    "cpu": "Apple M4 Max",
+    "cores": 16,
+    "pinned_cpu": "macos-unpinned (no strict CPU affinity API)",
+    "governor": "macos-qos",
+    "turbo": "managed",
+    "smt": "none",
+    "perf_available": false
+  },
+  "engine": {
+    "id": "wasm2go-go",
+    "adapter": "wasm2go",
+    "name": "wasm2go",
+    "backend": "go",
+    "kind": "aot",
+    "version": "v0.5.0",
+    "language": "Go",
+    "repository": "https://github.com/ncruces/wasm2go",
+    "invocation": "aot"
+  },
+  "corpus_sha256": "1bac4671c433b7be71ddfddaf3d802efe07c39d952c092e44a0d275d39ee8764",
+  "policy": {
+    "launches": 3,
+    "max_launches": 50,
+    "target_err": 0.05,
+    "outlier_filter": "tukey-iqr-1.5",
+    "iterations": 5,
+    "warmup_mode": "detected-barrett",
+    "bootstrap": "hierarchical-1000-ci95"
+  },
+  "results": {
+    "feature-perf/bulk-memory/memory-copy-nonoverlap": {
+      "status": "ok",
+      "sha256": "98524785faab979f4c65871c504a8fb1e936a0086adf0f944bb88f6fe2ede04d",
+      "bytes": 196,
+      "compile": {
+        "med": 5955833.5,
+        "min": 4626125,
+        "iqr": 1261833,
+        "p95": 6371208.25,
+        "ci95": [
+          4698000,
+          6352041.5
+        ],
+        "cv": 0.1385,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 31116.19,
+      "inst": {
+        "med": 18250,
+        "min": 17792,
+        "iqr": 875,
+        "p95": 19000,
+        "ci95": [
+          17792,
+          19000
+        ],
+        "cv": 0.0295,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 276250,
+        "min": 265291,
+        "iqr": 23729.25,
+        "p95": 299499.5,
+        "ci95": [
+          265874.5,
+          297958
+        ],
+        "cv": 0.0539,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 261854,
+        "min": 226709,
+        "iqr": 18281,
+        "p95": 280139.25,
+        "ci95": [
+          249875,
+          273312.5
+        ],
+        "cv": 0.0555,
+        "launches": 6,
+        "n": 28,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 243693334,
+        "min": 239597458,
+        "iqr": 8340855,
+        "p95": 254825395.5,
+        "ci95": [
+          240513584,
+          253601917
+        ],
+        "cv": 0.0263,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1015808,
+      "exec_rss_delta": 67502080,
+      "peak_rss": 73203712,
+      "vm_bytes": 501772779520,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-copy-overlap-shift": {
+      "status": "ok",
+      "sha256": "61ab4ee784fdfc72c51fa807e6df09dd96306c52d4b43d4b6f93d5a352c5ca5b",
+      "bytes": 189,
+      "compile": {
+        "med": 5381709,
+        "min": 4018125,
+        "iqr": 783520.5,
+        "p95": 6390244.35,
+        "ci95": [
+          5083509.58,
+          5777791
+        ],
+        "cv": 0.1252,
+        "launches": 20,
+        "n": 20
+      },
+      "compile_us_per_kb": 29158.04,
+      "inst": {
+        "med": 16583,
+        "min": 11541,
+        "iqr": 5250.5,
+        "p95": 26404.1,
+        "ci95": [
+          15583,
+          19875
+        ],
+        "cv": 0.2512,
+        "unstable": true,
+        "launches": 19,
+        "n": 19,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 334229.5,
+        "min": 199417,
+        "iqr": 12749.25,
+        "p95": 354703.85,
+        "ci95": [
+          332625,
+          337145.5
+        ],
+        "cv": 0.2482,
+        "unstable": true,
+        "launches": 20,
+        "n": 20
+      },
+      "steady": {
+        "med": 332708.5,
+        "min": 198458,
+        "iqr": 35604.25,
+        "p95": 354495.55,
+        "ci95": [
+          301584,
+          334292
+        ],
+        "cv": 0.2461,
+        "unstable": true,
+        "launches": 20,
+        "n": 84,
+        "outliers_removed": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 236237041,
+        "min": 230905459,
+        "iqr": 9631103,
+        "p95": 250072574.6,
+        "ci95": [
+          234972542,
+          244317583
+        ],
+        "cv": 0.0265,
+        "launches": 19,
+        "n": 19,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 999424,
+      "exec_rss_delta": 68993024,
+      "peak_rss": 74694656,
+      "vm_bytes": 501772550144,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-fill-large-buf": {
+      "status": "ok",
+      "sha256": "ab99d2acee9628ae31c2b71950ba4c479f50296998870e38c5641c05bd3df37c",
+      "bytes": 126,
+      "compile": {
+        "med": 4982167,
+        "min": 3872500,
+        "iqr": 722063,
+        "p95": 5944541.4,
+        "ci95": [
+          4865334,
+          5261792
+        ],
+        "cv": 0.1212,
+        "launches": 39,
+        "n": 39,
+        "outliers_removed": 3
+      },
+      "compile_us_per_kb": 40489.99,
+      "inst": {
+        "med": 16833,
+        "min": 10042,
+        "iqr": 6249,
+        "p95": 22775,
+        "ci95": [
+          15417,
+          17833
+        ],
+        "cv": 0.2559,
+        "unstable": true,
+        "launches": 37,
+        "n": 37,
+        "outliers_removed": 5
+      },
+      "first": {
+        "med": 470375,
+        "min": 277417,
+        "iqr": 99126,
+        "p95": 529958,
+        "ci95": [
+          428875,
+          484917
+        ],
+        "cv": 0.1964,
+        "unstable": true,
+        "launches": 41,
+        "n": 41,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 479520.5,
+        "min": 280334,
+        "iqr": 89687,
+        "p95": 572666.75,
+        "ci95": [
+          448125,
+          495963.23
+        ],
+        "cv": 0.2078,
+        "unstable": true,
+        "launches": 42,
+        "n": 186,
+        "outliers_removed": 6,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 236879000,
+        "min": 228399375,
+        "iqr": 6957384.5,
+        "p95": 249293404.3,
+        "ci95": [
+          234214125,
+          238535540.5
+        ],
+        "cv": 0.0255,
+        "launches": 38,
+        "n": 38,
+        "outliers_removed": 4
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1064960,
+      "exec_rss_delta": 68173824,
+      "peak_rss": 73875456,
+      "vm_bytes": 501772484608,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-fill-small-chunks": {
+      "status": "ok",
+      "sha256": "da222e0c2d3ade488e9caf9261977c9681bd357011e90f0cb9e67154fe047f9e",
+      "bytes": 153,
+      "compile": {
+        "med": 5012958,
+        "min": 4281333,
+        "iqr": 573958,
+        "p95": 5640050,
+        "ci95": [
+          4640833,
+          5214791
+        ],
+        "cv": 0.091,
+        "launches": 13,
+        "n": 13,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 33550.78,
+      "inst": {
+        "med": 21499.5,
+        "min": 16125,
+        "iqr": 10031.25,
+        "p95": 40242,
+        "ci95": [
+          16917,
+          27250
+        ],
+        "cv": 0.3651,
+        "unstable": true,
+        "launches": 14,
+        "n": 14
+      },
+      "first": {
+        "med": 2031125,
+        "min": 1815959,
+        "iqr": 76604.5,
+        "p95": 2186020.5,
+        "ci95": [
+          2007250,
+          2096167
+        ],
+        "cv": 0.0585,
+        "launches": 11,
+        "n": 11,
+        "outliers_removed": 3
+      },
+      "steady": {
+        "med": 1874375,
+        "min": 1255500,
+        "iqr": 190791.25,
+        "p95": 2513283.45,
+        "ci95": [
+          1827791.5,
+          2007375
+        ],
+        "cv": 0.1738,
+        "unstable": true,
+        "launches": 14,
+        "n": 54,
+        "outliers_removed": 1,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 236532374,
+        "min": 233710333,
+        "iqr": 5696979,
+        "p95": 244452521,
+        "ci95": [
+          234139875,
+          241321833
+        ],
+        "cv": 0.0178,
+        "launches": 11,
+        "n": 11,
+        "outliers_removed": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1015808,
+      "exec_rss_delta": 67747840,
+      "peak_rss": 73449472,
+      "vm_bytes": 501772763136,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/memory-init-tile-blit": {
+      "status": "ok",
+      "sha256": "8a5f6ae82593cf4dd502da4e2216734e3a8bf4da5f2598368f3beccef02df3ba",
+      "bytes": 233,
+      "compile": {
+        "med": 5267604,
+        "min": 4828708,
+        "iqr": 302136.5,
+        "p95": 5660990,
+        "ci95": [
+          4943812,
+          5571938
+        ],
+        "cv": 0.0604,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 23150.33,
+      "inst": {
+        "med": 21375,
+        "min": 15834,
+        "iqr": 7583.5,
+        "p95": 30112.6,
+        "ci95": [
+          16792,
+          27167
+        ],
+        "cv": 0.271,
+        "unstable": true,
+        "launches": 7,
+        "n": 7
+      },
+      "first": {
+        "med": 160021,
+        "min": 157125,
+        "iqr": 1562.25,
+        "p95": 172125,
+        "ci95": [
+          158354.5,
+          168625
+        ],
+        "cv": 0.0411,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 157520.5,
+        "min": 142125,
+        "iqr": 4718.75,
+        "p95": 204943.75,
+        "ci95": [
+          156811.98,
+          167115.1
+        ],
+        "cv": 0.1057,
+        "launches": 7,
+        "n": 30,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 238519938,
+        "min": 233826792,
+        "iqr": 9275990,
+        "p95": 247046094,
+        "ci95": [
+          234613791.5,
+          247034271
+        ],
+        "cv": 0.0239,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 983040,
+      "exec_rss_delta": 68567040,
+      "peak_rss": 74268672,
+      "vm_bytes": 501772337152,
+      "checksum_ok": true
+    },
+    "feature-perf/bulk-memory/table-copy-init-dispatch": {
+      "status": "ok",
+      "sha256": "9a7db5051e577f200108f9c8ebe3b9f79bc291b06f7364a5659e90b17b946d55",
+      "bytes": 230,
+      "compile": {
+        "med": 5242229,
+        "min": 4058625,
+        "iqr": 796229,
+        "p95": 5800260.7,
+        "ci95": [
+          4863229,
+          5460792
+        ],
+        "cv": 0.1075,
+        "launches": 24,
+        "n": 24,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 23339.32,
+      "inst": {
+        "med": 14562,
+        "min": 8666,
+        "iqr": 3697.75,
+        "p95": 18250.05,
+        "ci95": [
+          13458,
+          15583
+        ],
+        "cv": 0.199,
+        "unstable": true,
+        "launches": 24,
+        "n": 24,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 55916,
+        "min": 32958,
+        "iqr": 5792,
+        "p95": 65233.8,
+        "ci95": [
+          51000,
+          56292
+        ],
+        "cv": 0.2081,
+        "unstable": true,
+        "launches": 25,
+        "n": 25
+      },
+      "steady": {
+        "med": 54333,
+        "min": 31833,
+        "iqr": 7051.5,
+        "p95": 68410.3,
+        "ci95": [
+          49917,
+          55292
+        ],
+        "cv": 0.2036,
+        "unstable": true,
+        "launches": 25,
+        "n": 108,
+        "outliers_removed": 7,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 235371625,
+        "min": 219480916,
+        "iqr": 10713145,
+        "p95": 254190107.7,
+        "ci95": [
+          231153125,
+          239090543
+        ],
+        "cv": 0.0376,
+        "launches": 23,
+        "n": 23,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1064960,
+      "exec_rss_delta": 67420160,
+      "peak_rss": 73121792,
+      "vm_bytes": 501772402688,
+      "checksum_ok": true
+    },
+    "feature-perf/custom-page-sizes/page-size-1-compact-arena": {
+      "status": "failed",
+      "error": "wasm2go: section 5 size mismatch: want 7, read 6",
+      "sha256": "1796462da65dbcbe10b274be401c36b597e726d5dc9b8865ee972fbe70fc4a67",
+      "bytes": 196,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/custom-page-sizes/page-size-1-micro-alloc": {
+      "status": "failed",
+      "error": "wasm2go: section 5 size mismatch: want 8, read 7",
+      "sha256": "8f0ec9d8868b47edefaf50f6f82abf3fd86d057494349fc5fcdd943b4d4f6a91",
+      "bytes": 219,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/custom-page-sizes/page-size-1-vs-64k-copy": {
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
+      "sha256": "0b899bd4c954638af96c0e7e07f7ba6c3d01c2ccc7478f342ce4dc7461714277",
+      "bytes": 205,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/exceptions/parser-backtrack-exn": {
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
+      "sha256": "c3c5b0d5a358423cffcdf8b0a15880109a9cb6a6de530aa514ea6d3ac7b58ac0",
+      "bytes": 221,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/exceptions/throw-catch-deep-unwind": {
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
+      "sha256": "cb394670462bfde7b90357b27b246dff5d4da6808e5c5bdb5712cec008929c1f",
+      "bytes": 189,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/exceptions/throw-catch-shallow": {
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
+      "sha256": "f130a0fc098f6ba4e0e313cbd2aa364b052ac488976d40ccfe2f98d6249ef68d",
+      "bytes": 154,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/exceptions/throw-ref-rethrow-chain": {
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
+      "sha256": "3bd7b20f60de18847e11f64b35994d3417a46448b55780ea237acb143e4b8a3e",
+      "bytes": 247,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/exceptions/try-table-zero-cost-happy": {
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
+      "sha256": "e3004c503e5a50b7019aaef7506dfebf8fd91ec649c3003007c8404fa33037f1",
+      "bytes": 183,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/extended-const/computed-elem-dispatch": {
+      "status": "failed",
+      "error": "run: panic: interface conversion: interface {} is nil, not func(int32) int32\n\ngoroutine 1 [running]:\nmain.(*Module).Xrun(0x479a165d4040)\n\t/var/folders/qh/_8tbhdf16tv0jdqp1pb5jf2w0000gp/T/wasmfyi-wasm2go-13155700/mod.go:41 +0xa8\nmain.main()\n\t/var/folders/qh/_8tbhdf16tv0jdqp1pb5jf2w0000gp/T/wasmfyi-wasm2go-13155700/harness.go:24 +0xd4",
+      "sha256": "b59f0be7c7243da4a76566a2591d385ab298cb6f17c92609add3abb8a802eca5",
+      "bytes": 240,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/extended-const/const-expr-global-chain": {
+      "status": "ok",
+      "sha256": "902989d0115ef4c2b79e0db29bb5c2761ec241215b62278bea98ce1d583c7db9",
+      "bytes": 262,
+      "compile": {
+        "med": 5271042,
+        "min": 3910792,
+        "iqr": 873125.5,
+        "p95": 6009709,
+        "ci95": [
+          4315542,
+          5670209
+        ],
+        "cv": 0.1517,
+        "unstable": true,
+        "launches": 7,
+        "n": 7
+      },
+      "compile_us_per_kb": 20601.32,
+      "inst": {
+        "med": 14333,
+        "min": 11916,
+        "iqr": 938,
+        "p95": 17200,
+        "ci95": [
+          13291,
+          14750
+        ],
+        "cv": 0.133,
+        "launches": 7,
+        "n": 7
+      },
+      "first": {
+        "med": 213625,
+        "min": 163458,
+        "iqr": 1959,
+        "p95": 245770.8,
+        "ci95": [
+          213375,
+          215584
+        ],
+        "cv": 0.1291,
+        "launches": 7,
+        "n": 7
+      },
+      "steady": {
+        "med": 213292,
+        "min": 162000,
+        "iqr": 2438,
+        "p95": 224791.5,
+        "ci95": [
+          213083,
+          215625.5
+        ],
+        "cv": 0.0979,
+        "launches": 7,
+        "n": 31,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 236880186.5,
+        "min": 234709209,
+        "iqr": 4327594,
+        "p95": 241920259.5,
+        "ci95": [
+          235417479.5,
+          241853562
+        ],
+        "cv": 0.0128,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1097728,
+      "exec_rss_delta": 66453504,
+      "peak_rss": 72155136,
+      "vm_bytes": 501772173312,
+      "checksum_ok": true
+    },
+    "feature-perf/extended-const/relocated-data-segments": {
+      "status": "failed",
+      "error": "checksum mismatch: expected [3092684229], got [714430917]",
+      "sha256": "703218273c0811c362f7a1250f04963ed84c0d123a6b891ce599a5f4280b22d7",
+      "bytes": 295,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/array-bulk-copy-fill": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5E",
+      "sha256": "ae3044ac63bba9ba1d4a41322da16129c6a868f9631951423b5c3890ae3b523f",
+      "bytes": 204,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/array-i32-shellsort": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5E",
+      "sha256": "47c0fd143bcf40d163642bebfaebac5eb82940ebbbc9f448dfc308b9c178d073",
+      "bytes": 369,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/binary-tree-build-sum": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
+      "sha256": "ece5f05de4e9d46e2c069610e9debb1cfa85d419137bd7683ff877d3de8ee025",
+      "bytes": 267,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/closure-env-dispatch": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x4E",
+      "sha256": "1e99602a14a074403ca496c6e15a18185f58245a8d3a976ca49476f006514705",
+      "bytes": 280,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/gc-graph-bfs": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x4E",
+      "sha256": "1c96c7ef112504c344248c347737944ff5520c14b0bb3a7cff2b5815457e81bf",
+      "bytes": 542,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/i31-tagged-values": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
+      "sha256": "c6ded4867ca8637d1fb660c144ff6d85ee96cacc5c2a79c634b812210941d7fe",
+      "bytes": 292,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/linked-list-reverse-map": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
+      "sha256": "5d526f05cbc76651c9d43f987e2833fb7c5bf5bc8b17b2724f681d8394c72acc",
+      "bytes": 325,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/struct-alloc-churn": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
+      "sha256": "21faf909b33b3533c944fbdcaf710e623944aef0f95e17e6fcb22a39161c5ab6",
+      "bytes": 150,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/struct-field-get-set": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
+      "sha256": "84b374ddaa4083bff0cfd644202ca682d1963e5862825498d93bf45c3b343a37",
+      "bytes": 206,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/gc/subtyping-ast-eval": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x4E",
+      "sha256": "4938faf81221689b1d678f0d29430e8f5c2368f000ff35b255f93318804892ff",
+      "bytes": 434,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/memory64/mem64-bulk-copy-fill": {
+      "status": "ok",
+      "sha256": "7dc9ba0a974deb281cfbf8f6d65e3e06c5e8d6b8c11c334b1b3a8dfbed218587",
+      "bytes": 146,
+      "compile": {
+        "med": 5556271,
+        "min": 4063958,
+        "iqr": 940489,
+        "p95": 6225469.4,
+        "ci95": [
+          4991459,
+          5668229
+        ],
+        "cv": 0.1207,
+        "launches": 22,
+        "n": 22,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 38970.01,
+      "inst": {
+        "med": 17792,
+        "min": 10625,
+        "iqr": 2229.5,
+        "p95": 38158.6,
+        "ci95": [
+          16872.9,
+          18458
+        ],
+        "cv": 0.6403,
+        "unstable": true,
+        "launches": 23,
+        "n": 23
+      },
+      "first": {
+        "med": 310375,
+        "min": 269042,
+        "iqr": 13000,
+        "p95": 337316.9,
+        "ci95": [
+          306917,
+          318292
+        ],
+        "cv": 0.0603,
+        "launches": 19,
+        "n": 19,
+        "outliers_removed": 4
+      },
+      "steady": {
+        "med": 333333,
+        "min": 184541,
+        "iqr": 40958,
+        "p95": 369687.25,
+        "ci95": [
+          309290.49,
+          341166.5
+        ],
+        "cv": 0.1569,
+        "unstable": true,
+        "launches": 23,
+        "n": 96,
+        "outliers_removed": 5,
+        "warmup": "slows_down",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 236650374,
+        "min": 228433042,
+        "iqr": 6663377,
+        "p95": 245111000,
+        "ci95": [
+          234839125,
+          239620542
+        ],
+        "cv": 0.0227,
+        "launches": 21,
+        "n": 21,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1064960,
+      "exec_rss_delta": 68091904,
+      "peak_rss": 73793536,
+      "vm_bytes": 501771862016,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-hash-table": {
+      "status": "ok",
+      "sha256": "6375c8720a5b50f2f4c727b9befb04e268837b39b186cdd12a5f08567c7dfb2c",
+      "bytes": 357,
+      "compile": {
+        "med": 5394458,
+        "min": 3880000,
+        "iqr": 882896.5,
+        "p95": 6277242,
+        "ci95": [
+          5056375,
+          5744875
+        ],
+        "cv": 0.1317,
+        "launches": 35,
+        "n": 35,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 15473.18,
+      "inst": {
+        "med": 17500,
+        "min": 10708,
+        "iqr": 2812.25,
+        "p95": 20971.05,
+        "ci95": [
+          16813,
+          18169.08
+        ],
+        "cv": 0.1771,
+        "unstable": true,
+        "launches": 30,
+        "n": 30,
+        "outliers_removed": 6
+      },
+      "first": {
+        "med": 223917,
+        "min": 121500,
+        "iqr": 65833.25,
+        "p95": 258573,
+        "ci95": [
+          211624.5,
+          225541.5
+        ],
+        "cv": 0.2214,
+        "unstable": true,
+        "launches": 36,
+        "n": 36
+      },
+      "steady": {
+        "med": 218125,
+        "min": 116083,
+        "iqr": 62229,
+        "p95": 246220.5,
+        "ci95": [
+          199540.46,
+          220417
+        ],
+        "cv": 0.2108,
+        "unstable": true,
+        "launches": 36,
+        "n": 159,
+        "outliers_removed": 14,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 237988272,
+        "min": 221864333,
+        "iqr": 12720384,
+        "p95": 257866933.55,
+        "ci95": [
+          233050083,
+          241430459
+        ],
+        "cv": 0.0401,
+        "launches": 34,
+        "n": 34,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1114112,
+      "exec_rss_delta": 68567040,
+      "peak_rss": 74268672,
+      "vm_bytes": 501773369344,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-random-gather": {
+      "status": "ok",
+      "sha256": "c093d0c23979b8c17758bfe56d32f4c7ea05573076fa869df25083ea3af30f7b",
+      "bytes": 221,
+      "compile": {
+        "med": 5524937.5,
+        "min": 4905750,
+        "iqr": 412531.75,
+        "p95": 5909306.35,
+        "ci95": [
+          5175761.13,
+          5650958
+        ],
+        "cv": 0.0656,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 25599.71,
+      "inst": {
+        "med": 17834,
+        "min": 17209,
+        "iqr": 437,
+        "p95": 18537.3,
+        "ci95": [
+          17250,
+          18041
+        ],
+        "cv": 0.0291,
+        "launches": 7,
+        "n": 7,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 387875,
+        "min": 382958,
+        "iqr": 3916.5,
+        "p95": 391862.5,
+        "ci95": [
+          385834,
+          390375
+        ],
+        "cv": 0.0082,
+        "launches": 7,
+        "n": 7,
+        "outliers_removed": 2
+      },
+      "steady": {
+        "med": 368624.5,
+        "min": 300750,
+        "iqr": 25406.5,
+        "p95": 390481.25,
+        "ci95": [
+          347916,
+          371917.51
+        ],
+        "cv": 0.0717,
+        "launches": 9,
+        "n": 40,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 238127792.5,
+        "min": 232265501,
+        "iqr": 6080408,
+        "p95": 243308939.7,
+        "ci95": [
+          233943393.64,
+          242742167
+        ],
+        "cv": 0.0175,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1048576,
+      "exec_rss_delta": 67125248,
+      "peak_rss": 72826880,
+      "vm_bytes": 501772943360,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-sequential-sum": {
+      "status": "ok",
+      "sha256": "444b3fa3bb1b6864bcde1862a252107ad843385c16698bc319d5ea5c434e6077",
+      "bytes": 200,
+      "compile": {
+        "med": 5458375,
+        "min": 4116083,
+        "iqr": 665374,
+        "p95": 6292841.6,
+        "ci95": [
+          5029542,
+          5694916
+        ],
+        "cv": 0.1101,
+        "launches": 17,
+        "n": 17,
+        "outliers_removed": 3
+      },
+      "compile_us_per_kb": 27946.88,
+      "inst": {
+        "med": 18208,
+        "min": 11041,
+        "iqr": 2228.5,
+        "p95": 22091.9,
+        "ci95": [
+          17167,
+          19250
+        ],
+        "cv": 0.1964,
+        "unstable": true,
+        "launches": 15,
+        "n": 15,
+        "outliers_removed": 5
+      },
+      "first": {
+        "med": 528125,
+        "min": 414292,
+        "iqr": 19376,
+        "p95": 587675.4,
+        "ci95": [
+          521458,
+          540834
+        ],
+        "cv": 0.0807,
+        "launches": 17,
+        "n": 17,
+        "outliers_removed": 3
+      },
+      "steady": {
+        "med": 504125,
+        "min": 280334,
+        "iqr": 60457,
+        "p95": 529525,
+        "ci95": [
+          459875,
+          506689.06
+        ],
+        "cv": 0.1669,
+        "unstable": true,
+        "launches": 20,
+        "n": 85,
+        "outliers_removed": 7,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 237944563,
+        "min": 229259542,
+        "iqr": 8261019.25,
+        "p95": 252762799.7,
+        "ci95": [
+          235910604,
+          243027125
+        ],
+        "cv": 0.0279,
+        "launches": 20,
+        "n": 20
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 966656,
+      "exec_rss_delta": 68927488,
+      "peak_rss": 74629120,
+      "vm_bytes": 501772058624,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/mem64-shellsort": {
+      "status": "ok",
+      "sha256": "5f6778c9c155516ba1ecab09ffc926346cdbdf0aecf707a5874fddfa63f2e2f8",
+      "bytes": 358,
+      "compile": {
+        "med": 5378166.5,
+        "min": 4503459,
+        "iqr": 460426.75,
+        "p95": 5591679.4,
+        "ci95": [
+          4503459,
+          5607667
+        ],
+        "cv": 0.0955,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 15383.36,
+      "inst": {
+        "med": 21854,
+        "min": 17750,
+        "iqr": 32697.75,
+        "p95": 109223.15,
+        "ci95": [
+          17750,
+          123917
+        ],
+        "cv": 1.119,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 1212979,
+        "min": 1191208,
+        "iqr": 31677.25,
+        "p95": 1234009.85,
+        "ci95": [
+          1191208,
+          1235291
+        ],
+        "cv": 0.0175,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 1076667,
+        "min": 975583,
+        "iqr": 62980,
+        "p95": 1146200,
+        "ci95": [
+          1002812.5,
+          1103496.16
+        ],
+        "cv": 0.0521,
+        "launches": 4,
+        "n": 14,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 237805521,
+        "min": 236447000,
+        "iqr": 915581.25,
+        "p95": 238306914.95,
+        "ci95": [
+          236447000,
+          238343459
+        ],
+        "cv": 0.0036,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 917504,
+      "exec_rss_delta": 68321280,
+      "peak_rss": 74022912,
+      "vm_bytes": 501772910592,
+      "checksum_ok": true
+    },
+    "feature-perf/memory64/table64-indirect-dispatch": {
+      "status": "ok",
+      "sha256": "d94f345fe922901b95a9769ad48a415d6f4c8185278ffe3c1975d38094c1a8d2",
+      "bytes": 204,
+      "compile": {
+        "med": 5257250,
+        "min": 3837334,
+        "iqr": 356751,
+        "p95": 6103166.8,
+        "ci95": [
+          5014666,
+          5371417
+        ],
+        "cv": 0.145,
+        "launches": 13,
+        "n": 13
+      },
+      "compile_us_per_kb": 26389.33,
+      "inst": {
+        "med": 14458,
+        "min": 12792,
+        "iqr": 1374.5,
+        "p95": 15750,
+        "ci95": [
+          13667,
+          15166
+        ],
+        "cv": 0.0722,
+        "launches": 11,
+        "n": 11,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 191583,
+        "min": 112209,
+        "iqr": 11458,
+        "p95": 217492.2,
+        "ci95": [
+          186208,
+          197666
+        ],
+        "cv": 0.1813,
+        "unstable": true,
+        "launches": 13,
+        "n": 13
+      },
+      "steady": {
+        "med": 191417,
+        "min": 103833,
+        "iqr": 21249.75,
+        "p95": 219498.25,
+        "ci95": [
+          176605.73,
+          195172.2
+        ],
+        "cv": 0.181,
+        "unstable": true,
+        "launches": 13,
+        "n": 60,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 236870770,
+        "min": 227617542,
+        "iqr": 5164010.75,
+        "p95": 245692266.15,
+        "ci95": [
+          236112333.5,
+          241826479
+        ],
+        "cv": 0.0222,
+        "launches": 12,
+        "n": 12,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 66748416,
+      "peak_rss": 72450048,
+      "vm_bytes": 501772763136,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-memory/cross-mem-bulk-copy": {
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
+      "sha256": "c282af17a682f478217c7aed26288281761c5b4dcbff6af9cbcc93f5dcae688e",
+      "bytes": 203,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/multi-memory/dual-mem-stream-filter": {
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
+      "sha256": "2e04e3dca4a1892846f36ca08accc8c0f98615bbbea8b843df9a371a7fd76a3a",
+      "bytes": 268,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/multi-memory/mem-sandbox-checksum": {
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
+      "sha256": "f263e3fc8650fead773149b7899150ffe5c719604ad0f17a5f565c47fe9cbf3c",
+      "bytes": 269,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/multi-memory/quad-mem-interleaved-access": {
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
+      "sha256": "6ea646c1238d913950a9b20133ed2780cd75f564970343f1d7d6a2643a30b3e7",
+      "bytes": 320,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/multi-memory/triple-mem-soa-join": {
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
+      "sha256": "d6492425d4a897abc4c98188ce47cd0591fbc6f57524d9dd9375640f7bd68863",
+      "bytes": 288,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/multi-value/block-if-multi-select": {
+      "status": "ok",
+      "sha256": "c9c40371bb90ab8ebc35d5df741678d316c74ad15278a89512c55d95305f4e4b",
+      "bytes": 182,
+      "compile": {
+        "med": 5181584,
+        "min": 4088667,
+        "iqr": 656458,
+        "p95": 6118058.6,
+        "ci95": [
+          4973584,
+          5499125
+        ],
+        "cv": 0.1177,
+        "launches": 25,
+        "n": 25
+      },
+      "compile_us_per_kb": 29153.53,
+      "inst": {
+        "med": 14292,
+        "min": 12041,
+        "iqr": 1291,
+        "p95": 15500,
+        "ci95": [
+          13625,
+          14792
+        ],
+        "cv": 0.0693,
+        "launches": 21,
+        "n": 21,
+        "outliers_removed": 4
+      },
+      "first": {
+        "med": 521000,
+        "min": 342708,
+        "iqr": 50666,
+        "p95": 535000,
+        "ci95": [
+          520916,
+          521292
+        ],
+        "cv": 0.096,
+        "launches": 21,
+        "n": 21,
+        "outliers_removed": 4
+      },
+      "steady": {
+        "med": 473167,
+        "min": 177291,
+        "iqr": 113083,
+        "p95": 535200,
+        "ci95": [
+          453857.65,
+          500250
+        ],
+        "cv": 0.2305,
+        "unstable": true,
+        "launches": 25,
+        "n": 99,
+        "outliers_removed": 6,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 237683958,
+        "min": 229223457,
+        "iqr": 4114166.5,
+        "p95": 241228003.5,
+        "ci95": [
+          236242874,
+          239220876
+        ],
+        "cv": 0.014,
+        "launches": 23,
+        "n": 23,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 999424,
+      "exec_rss_delta": 67649536,
+      "peak_rss": 73351168,
+      "vm_bytes": 501772304384,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/complex-fft-butterfly": {
+      "status": "ok",
+      "sha256": "3473a7a48cfde7e6e916841b0f12d20b7154f83ff83f3499b82682eb8dc28642",
+      "bytes": 415,
+      "compile": {
+        "med": 5049937,
+        "min": 4238708,
+        "iqr": 973697.5,
+        "p95": 5960278.65,
+        "ci95": [
+          4836459,
+          5560792
+        ],
+        "cv": 0.1224,
+        "launches": 24,
+        "n": 24
+      },
+      "compile_us_per_kb": 12460.57,
+      "inst": {
+        "med": 14562.5,
+        "min": 12208,
+        "iqr": 1719.25,
+        "p95": 17950.3,
+        "ci95": [
+          14020,
+          15354
+        ],
+        "cv": 0.1037,
+        "launches": 20,
+        "n": 20,
+        "outliers_removed": 4
+      },
+      "first": {
+        "med": 2622083,
+        "min": 2165208,
+        "iqr": 431793,
+        "p95": 3165792,
+        "ci95": [
+          2464666,
+          2744917
+        ],
+        "cv": 0.0994,
+        "launches": 21,
+        "n": 21,
+        "outliers_removed": 3
+      },
+      "steady": {
+        "med": 2352583,
+        "min": 1382083,
+        "iqr": 446500,
+        "p95": 3085491.8,
+        "ci95": [
+          2309792,
+          2481575.19
+        ],
+        "cv": 0.186,
+        "unstable": true,
+        "launches": 24,
+        "n": 97,
+        "outliers_removed": 2,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 243176771,
+        "min": 229003708,
+        "iqr": 9229645.75,
+        "p95": 262669399.2,
+        "ci95": [
+          239689000.5,
+          247108417
+        ],
+        "cv": 0.0405,
+        "launches": 20,
+        "n": 20,
+        "outliers_removed": 4
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1114112,
+      "exec_rss_delta": 67633152,
+      "peak_rss": 73334784,
+      "vm_bytes": 501840216064,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/divmod-pair-calls": {
+      "status": "ok",
+      "sha256": "7e2fa450f2e57facdee82586499a31596e18acd775b2e7dc09142fed30105365",
+      "bytes": 219,
+      "compile": {
+        "med": 4892459,
+        "min": 3823208,
+        "iqr": 904709,
+        "p95": 5971583,
+        "ci95": [
+          4648250,
+          5111542
+        ],
+        "cv": 0.1205,
+        "launches": 41,
+        "n": 41
+      },
+      "compile_us_per_kb": 22876.16,
+      "inst": {
+        "med": 13333,
+        "min": 8083,
+        "iqr": 3499.5,
+        "p95": 16157.8,
+        "ci95": [
+          12584,
+          13792
+        ],
+        "cv": 0.1994,
+        "unstable": true,
+        "launches": 39,
+        "n": 39,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 783708,
+        "min": 466958,
+        "iqr": 181750,
+        "p95": 806375,
+        "ci95": [
+          704792,
+          788250
+        ],
+        "cv": 0.1847,
+        "unstable": true,
+        "launches": 41,
+        "n": 41
+      },
+      "steady": {
+        "med": 709542,
+        "min": 422542,
+        "iqr": 197353.5,
+        "p95": 811725.2,
+        "ci95": [
+          670708,
+          725091.26
+        ],
+        "cv": 0.1877,
+        "unstable": true,
+        "launches": 41,
+        "n": 175,
+        "outliers_removed": 11,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 233363457,
+        "min": 226841542,
+        "iqr": 9368959.25,
+        "p95": 244551446.3,
+        "ci95": [
+          231280697.78,
+          237461229
+        ],
+        "cv": 0.0255,
+        "launches": 40,
+        "n": 40,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1032192,
+      "exec_rss_delta": 68059136,
+      "peak_rss": 73760768,
+      "vm_bytes": 501773074432,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/extended-gcd-triple": {
+      "status": "ok",
+      "sha256": "1cf69b3da29e50a99f2fa66d24438696a819be1a4224e18bf5068c175da2521a",
+      "bytes": 245,
+      "compile": {
+        "med": 4982542,
+        "min": 4160833,
+        "iqr": 712499,
+        "p95": 5543708.2,
+        "ci95": [
+          4562917,
+          5275416
+        ],
+        "cv": 0.1007,
+        "launches": 17,
+        "n": 17
+      },
+      "compile_us_per_kb": 20824.99,
+      "inst": {
+        "med": 13250,
+        "min": 11209,
+        "iqr": 1417,
+        "p95": 15158.6,
+        "ci95": [
+          12542,
+          13959
+        ],
+        "cv": 0.0856,
+        "launches": 13,
+        "n": 13,
+        "outliers_removed": 4
+      },
+      "first": {
+        "med": 1789250,
+        "min": 1612208,
+        "iqr": 125917,
+        "p95": 1969308.8,
+        "ci95": [
+          1692333,
+          1818250
+        ],
+        "cv": 0.069,
+        "launches": 13,
+        "n": 13,
+        "outliers_removed": 4
+      },
+      "steady": {
+        "med": 1596124.5,
+        "min": 1020083,
+        "iqr": 188959,
+        "p95": 1870164.7,
+        "ci95": [
+          1493333,
+          1648975.2
+        ],
+        "cv": 0.1663,
+        "unstable": true,
+        "launches": 17,
+        "n": 74,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 235377207,
+        "min": 227163376,
+        "iqr": 8013271,
+        "p95": 246778104.7,
+        "ci95": [
+          231388416,
+          238124542
+        ],
+        "cv": 0.0273,
+        "launches": 15,
+        "n": 15,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1032192,
+      "exec_rss_delta": 67780608,
+      "peak_rss": 73482240,
+      "vm_bytes": 501772566528,
+      "checksum_ok": true
+    },
+    "feature-perf/multi-value/loop-carried-fib-matrix": {
+      "status": "ok",
+      "sha256": "d30e6ae0e56fc2011d093d3e0373bd1c7256e34fa79b1df360614d36549bd397",
+      "bytes": 149,
+      "compile": {
+        "med": 6152541,
+        "min": 4750625,
+        "iqr": 709687.5,
+        "p95": 6168254.1,
+        "ci95": [
+          4750625,
+          6170000
+        ],
+        "cv": 0.1431,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 42283.23,
+      "inst": {
+        "med": 14167,
+        "min": 13917,
+        "iqr": 458,
+        "p95": 14766.4,
+        "ci95": [
+          13917,
+          14833
+        ],
+        "cv": 0.0331,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 340250,
+        "min": 318625,
+        "iqr": 10833.5,
+        "p95": 340287.8,
+        "ci95": [
+          318625,
+          340292
+        ],
+        "cv": 0.0375,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 340167,
+        "min": 308917,
+        "iqr": 21584,
+        "p95": 340408.8,
+        "ci95": [
+          317334,
+          340250
+        ],
+        "cv": 0.0385,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 243805956,
+        "min": 242458874,
+        "iqr": 1767625,
+        "p95": 245775307.2,
+        "ci95": [
+          242458874,
+          245994124
+        ],
+        "cv": 0.0073,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 917504,
+      "exec_rss_delta": 66060288,
+      "peak_rss": 71761920,
+      "vm_bytes": 501772238848,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/counter-hot-loop": {
+      "status": "ok",
+      "sha256": "9f33550b6af750d775eab7e015b9f5ce70d577b0472046f677ee024b0d159b22",
+      "bytes": 267,
+      "compile": {
+        "med": 4818958,
+        "min": 3572250,
+        "iqr": 853166.5,
+        "p95": 5532243.8,
+        "ci95": [
+          4397145.5,
+          5019667
+        ],
+        "cv": 0.1341,
+        "launches": 18,
+        "n": 18
+      },
+      "compile_us_per_kb": 18481.7,
+      "inst": {
+        "med": 13271,
+        "min": 10833,
+        "iqr": 323,
+        "p95": 14139.9,
+        "ci95": [
+          13125,
+          13500
+        ],
+        "cv": 0.0697,
+        "launches": 14,
+        "n": 14,
+        "outliers_removed": 4
+      },
+      "first": {
+        "med": 1048187.5,
+        "min": 623709,
+        "iqr": 107573.5,
+        "p95": 1117287.55,
+        "ci95": [
+          961416.5,
+          1058750
+        ],
+        "cv": 0.1978,
+        "unstable": true,
+        "launches": 18,
+        "n": 18
+      },
+      "steady": {
+        "med": 946167,
+        "min": 583750,
+        "iqr": 299823.25,
+        "p95": 1074929.55,
+        "ci95": [
+          919064.25,
+          986916
+        ],
+        "cv": 0.189,
+        "unstable": true,
+        "launches": 18,
+        "n": 78,
+        "outliers_removed": 2,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 231565127,
+        "min": 214799082,
+        "iqr": 9365710,
+        "p95": 239219432.8,
+        "ci95": [
+          227563623,
+          236929333
+        ],
+        "cv": 0.029,
+        "launches": 17,
+        "n": 17,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1015808,
+      "exec_rss_delta": 67747840,
+      "peak_rss": 73449472,
+      "vm_bytes": 501772582912,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/fp-pid-controller": {
+      "status": "ok",
+      "sha256": "8239bd0f387a9e5eb88b031a588f0970033d7e09ea25d1901ce0277eeb175873",
+      "bytes": 458,
+      "compile": {
+        "med": 4544375,
+        "min": 4415916,
+        "iqr": 359479.5,
+        "p95": 5075825,
+        "ci95": [
+          4415916,
+          5134875
+        ],
+        "cv": 0.0816,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 10160.35,
+      "inst": {
+        "med": 13542,
+        "min": 11792,
+        "iqr": 2020.5,
+        "p95": 15603.9,
+        "ci95": [
+          11792,
+          15833
+        ],
+        "cv": 0.1477,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 3423791,
+        "min": 3138625,
+        "iqr": 188958.5,
+        "p95": 3507266.9,
+        "ci95": [
+          3138625,
+          3516542
+        ],
+        "cv": 0.0586,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 2961562,
+        "min": 2670875,
+        "iqr": 260063,
+        "p95": 3158387.8,
+        "ci95": [
+          2845250,
+          3138625
+        ],
+        "cv": 0.0586,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 233842834,
+        "min": 228412668,
+        "iqr": 3569187,
+        "p95": 235380221.2,
+        "ci95": [
+          228412668,
+          235551042
+        ],
+        "cv": 0.016,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 884736,
+      "exec_rss_delta": 65437696,
+      "peak_rss": 71139328,
+      "vm_bytes": 501772599296,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/lexer-cursor-state": {
+      "status": "ok",
+      "sha256": "775f30a13046ab9a002d23dd44960db2c99601a5e319ea804f75f58d22bb791c",
+      "bytes": 482,
+      "compile": {
+        "med": 5046250,
+        "min": 4153292,
+        "iqr": 545083,
+        "p95": 6006138.1,
+        "ci95": [
+          4863792,
+          5317333
+        ],
+        "cv": 0.0882,
+        "launches": 23,
+        "n": 23,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 10720.66,
+      "inst": {
+        "med": 16813,
+        "min": 10667,
+        "iqr": 7989.5,
+        "p95": 25766.65,
+        "ci95": [
+          15433.84,
+          22896
+        ],
+        "cv": 0.293,
+        "unstable": true,
+        "launches": 22,
+        "n": 22,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 536875,
+        "min": 472458,
+        "iqr": 42896,
+        "p95": 580075.3,
+        "ci95": [
+          512167,
+          545917
+        ],
+        "cv": 0.0649,
+        "launches": 19,
+        "n": 19,
+        "outliers_removed": 5
+      },
+      "steady": {
+        "med": 434083,
+        "min": 275333,
+        "iqr": 50552,
+        "p95": 628362.35,
+        "ci95": [
+          428833,
+          448079.15
+        ],
+        "cv": 0.1851,
+        "unstable": true,
+        "launches": 24,
+        "n": 92,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 229770812,
+        "min": 225518668,
+        "iqr": 3397261.25,
+        "p95": 233903333.4,
+        "ci95": [
+          228295562,
+          231311437.5
+        ],
+        "cv": 0.0114,
+        "launches": 20,
+        "n": 20,
+        "outliers_removed": 4
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 67305472,
+      "peak_rss": 73007104,
+      "vm_bytes": 501772320768,
+      "checksum_ok": true
+    },
+    "feature-perf/mutable-globals/xorshift-prng-state": {
+      "status": "ok",
+      "sha256": "6eb601c45dcb0aae388036a88d6805fc5d777743f8c00de2197d13cfdab1dfe2",
+      "bytes": 258,
+      "compile": {
+        "med": 4790875,
+        "min": 4137959,
+        "iqr": 692406.25,
+        "p95": 5873243.75,
+        "ci95": [
+          4441831.43,
+          5484937.5
+        ],
+        "cv": 0.1253,
+        "launches": 10,
+        "n": 10
+      },
+      "compile_us_per_kb": 19014.95,
+      "inst": {
+        "med": 13750,
+        "min": 12541,
+        "iqr": 583,
+        "p95": 14608.2,
+        "ci95": [
+          13292,
+          14583
+        ],
+        "cv": 0.047,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 1170437.5,
+        "min": 1054458,
+        "iqr": 43885,
+        "p95": 1188584.75,
+        "ci95": [
+          1101520.48,
+          1178916
+        ],
+        "cv": 0.0465,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 2
+      },
+      "steady": {
+        "med": 1067145.5,
+        "min": 907834,
+        "iqr": 78187.5,
+        "p95": 1347141.65,
+        "ci95": [
+          1054167,
+          1160458
+        ],
+        "cv": 0.1114,
+        "launches": 10,
+        "n": 40,
+        "outliers_removed": 2,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 231041668,
+        "min": 224077459,
+        "iqr": 4724168,
+        "p95": 242091650.8,
+        "ci95": [
+          228264167,
+          237100876
+        ],
+        "cv": 0.0263,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1015808,
+      "exec_rss_delta": 67796992,
+      "peak_rss": 73498624,
+      "vm_bytes": 501771911168,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/externref-slot-ring": {
+      "status": "ok",
+      "sha256": "74bd2f2371fe5d62db564e625a4dbdc93f98200f1667f3e1356ee54fe1373fd7",
+      "bytes": 166,
+      "compile": {
+        "med": 5763125,
+        "min": 5186417,
+        "iqr": 532500,
+        "p95": 6202587.8,
+        "ci95": [
+          5186417,
+          6251417
+        ],
+        "cv": 0.093,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 35550.84,
+      "inst": {
+        "med": 17583,
+        "min": 16750,
+        "iqr": 854,
+        "p95": 18370.5,
+        "ci95": [
+          16750,
+          18458
+        ],
+        "cv": 0.0485,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 114209,
+        "min": 113708,
+        "iqr": 833.5,
+        "p95": 115258.4,
+        "ci95": [
+          113708,
+          115375
+        ],
+        "cv": 0.0075,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 114979,
+        "min": 113875,
+        "iqr": 1218.75,
+        "p95": 115306.25,
+        "ci95": [
+          113875,
+          115167
+        ],
+        "cv": 0.0053,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 244692250,
+        "min": 241050375,
+        "iqr": 2773896,
+        "p95": 246407575.3,
+        "ci95": [
+          241050375,
+          246598167
+        ],
+        "cv": 0.0115,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 901120,
+      "exec_rss_delta": 65421312,
+      "peak_rss": 71122944,
+      "vm_bytes": 501773451264,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/funcref-select-pipeline": {
+      "status": "ok",
+      "sha256": "ed8a0f4e482ac35e8cce69a08c86be36d36d3bbfd04b8a4469f54f27e5470612",
+      "bytes": 239,
+      "compile": {
+        "med": 5584687.5,
+        "min": 4891791,
+        "iqr": 684822.75,
+        "p95": 6176739.25,
+        "ci95": [
+          5164542,
+          5971935.06
+        ],
+        "cv": 0.0836,
+        "launches": 8,
+        "n": 8
+      },
+      "compile_us_per_kb": 23927.7,
+      "inst": {
+        "med": 16125,
+        "min": 13667,
+        "iqr": 1864.75,
+        "p95": 17443.75,
+        "ci95": [
+          14687.5,
+          16875
+        ],
+        "cv": 0.0863,
+        "launches": 8,
+        "n": 8
+      },
+      "first": {
+        "med": 306645.5,
+        "min": 305958,
+        "iqr": 2010.5,
+        "p95": 310864.75,
+        "ci95": [
+          306125,
+          310229.5
+        ],
+        "cv": 0.007,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 2
+      },
+      "steady": {
+        "med": 306791.5,
+        "min": 275375,
+        "iqr": 5396.25,
+        "p95": 318549.8,
+        "ci95": [
+          285875,
+          311417
+        ],
+        "cv": 0.0777,
+        "launches": 8,
+        "n": 34,
+        "outliers_removed": 3,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 240507667.5,
+        "min": 225637541,
+        "iqr": 8565761.5,
+        "p95": 250627581.8,
+        "ci95": [
+          232877499,
+          244846667
+        ],
+        "cv": 0.0348,
+        "launches": 8,
+        "n": 8
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 999424,
+      "exec_rss_delta": 67354624,
+      "peak_rss": 73056256,
+      "vm_bytes": 501838921728,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/multi-table-call-indirect": {
+      "status": "ok",
+      "sha256": "f5993c26af2395e4d3f3462707005e8aa94927ffe0deda663ea63359a30ab4a5",
+      "bytes": 395,
+      "compile": {
+        "med": 5309583,
+        "min": 4063542,
+        "iqr": 701374,
+        "p95": 6404057.8,
+        "ci95": [
+          5187666,
+          5530458
+        ],
+        "cv": 0.1198,
+        "launches": 49,
+        "n": 49,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 13764.59,
+      "inst": {
+        "med": 16625,
+        "min": 11958,
+        "iqr": 1917,
+        "p95": 20037.5,
+        "ci95": [
+          16042,
+          17292
+        ],
+        "cv": 0.1155,
+        "launches": 39,
+        "n": 39,
+        "outliers_removed": 11
+      },
+      "first": {
+        "med": 367958,
+        "min": 215500,
+        "iqr": 87416,
+        "p95": 408033.2,
+        "ci95": [
+          329208,
+          373250
+        ],
+        "cv": 0.1929,
+        "unstable": true,
+        "launches": 49,
+        "n": 49,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 358750,
+        "min": 216083,
+        "iqr": 75791,
+        "p95": 406892,
+        "ci95": [
+          328708,
+          368459
+        ],
+        "cv": 0.6282,
+        "unstable": true,
+        "launches": 50,
+        "n": 225,
+        "outliers_removed": 13,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 238800666,
+        "min": 226486168,
+        "iqr": 9926237,
+        "p95": 251776284.3,
+        "ci95": [
+          235826791,
+          242258292
+        ],
+        "cv": 0.0314,
+        "launches": 50,
+        "n": 50
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1163264,
+      "exec_rss_delta": 68141056,
+      "peak_rss": 73842688,
+      "vm_bytes": 501772582912,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/table-get-set-churn": {
+      "status": "ok",
+      "sha256": "5dce9fdb12568d0c0ff5bcd1c6df85f3a6449d2c0461418b81386565f913c299",
+      "bytes": 229,
+      "compile": {
+        "med": 5100687.5,
+        "min": 3635667,
+        "iqr": 1041698.25,
+        "p95": 6029160.6,
+        "ci95": [
+          4867334,
+          5336500
+        ],
+        "cv": 0.1359,
+        "launches": 50,
+        "n": 50
+      },
+      "compile_us_per_kb": 22808.31,
+      "inst": {
+        "med": 13625,
+        "min": 8458,
+        "iqr": 4333,
+        "p95": 18141.4,
+        "ci95": [
+          13373.95,
+          14458
+        ],
+        "cv": 0.2103,
+        "unstable": true,
+        "launches": 49,
+        "n": 49,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 82270.5,
+        "min": 40791,
+        "iqr": 34010.25,
+        "p95": 97978.95,
+        "ci95": [
+          66708.5,
+          85250
+        ],
+        "cv": 0.2776,
+        "unstable": true,
+        "launches": 50,
+        "n": 50
+      },
+      "steady": {
+        "med": 76709,
+        "min": 40542,
+        "iqr": 34333,
+        "p95": 87191,
+        "ci95": [
+          64790.95,
+          85042
+        ],
+        "cv": 0.2244,
+        "unstable": true,
+        "launches": 50,
+        "n": 217,
+        "outliers_removed": 22,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 235507230,
+        "min": 225814127,
+        "iqr": 10212353.75,
+        "p95": 247618429.05,
+        "ci95": [
+          233214205.44,
+          237962418
+        ],
+        "cv": 0.0294,
+        "launches": 48,
+        "n": 48,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 68485120,
+      "peak_rss": 74186752,
+      "vm_bytes": 501772632064,
+      "checksum_ok": true
+    },
+    "feature-perf/reference-types/table-grow-dynamic-dispatch": {
+      "status": "ok",
+      "sha256": "a9d514195c7da57416e79689b674a2dbd1db95fab43f76f8049ef8a3a64d7562",
+      "bytes": 227,
+      "compile": {
+        "med": 5188833,
+        "min": 4492708,
+        "iqr": 1192167,
+        "p95": 6007438,
+        "ci95": [
+          4668875,
+          5899042
+        ],
+        "cv": 0.1164,
+        "launches": 11,
+        "n": 11
+      },
+      "compile_us_per_kb": 23406.89,
+      "inst": {
+        "med": 14542,
+        "min": 11584,
+        "iqr": 2229.5,
+        "p95": 17268.75,
+        "ci95": [
+          13583,
+          16250
+        ],
+        "cv": 0.1235,
+        "launches": 10,
+        "n": 10,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 1271667,
+        "min": 1143000,
+        "iqr": 115417,
+        "p95": 1424449.6,
+        "ci95": [
+          1196583,
+          1415500
+        ],
+        "cv": 0.0753,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 2
+      },
+      "steady": {
+        "med": 1162916,
+        "min": 683833,
+        "iqr": 77083,
+        "p95": 1428991.2,
+        "ci95": [
+          1143365.63,
+          1234125
+        ],
+        "cv": 0.1495,
+        "launches": 11,
+        "n": 45,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 239857625,
+        "min": 234496667,
+        "iqr": 9530853.75,
+        "p95": 250126807.55,
+        "ci95": [
+          235024083.5,
+          245756666
+        ],
+        "cv": 0.0254,
+        "launches": 10,
+        "n": 10,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 999424,
+      "exec_rss_delta": 67518464,
+      "peak_rss": 73220096,
+      "vm_bytes": 501772795904,
+      "checksum_ok": true
+    },
+    "feature-perf/relaxed-simd/f32x4-fma-gemm": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x2758fa4284e0, 0x2758fa49a240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x2758fa4284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x2758fa4284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x104ded690, 0x2758fa402080}, {0x104ded6b0, 0x2758fa402088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "9ce532ff4b016c9fc2f4b9fcf91704b0c5a20549553d99d496c03849774b3cfc",
+      "bytes": 418,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/relaxed-simd/f32x4-relaxed-minmax-clamp": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x2d9aad3ec4e0, 0x2d9aad4ce240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x2d9aad3ec4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x2d9aad3ec4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x101161690, 0x2d9aad3400a0}, {0x1011616b0, 0x2d9aad3400a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "a24d486ed122a5ae97d91d9b1be83b3441266d2f60f83e0c831520e9904d7545",
+      "bytes": 329,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/relaxed-simd/f64x2-fma-poly": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x4a8df129c4e0, 0x4a8df130e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x4a8df129c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x4a8df129c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x102efd690, 0x4a8df1296078}, {0x102efd6b0, 0x4a8df1296080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "c339199ce7e25bc87a4c3e7e41b5387d1ad9948ba2c16d8a562e9c4f60e5a523",
+      "bytes": 402,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/relaxed-simd/i32x4-dot-i8x16-quantized": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x5593502284e0, 0x55935029a240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x5593502284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x5593502284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x103199690, 0x559350202080}, {0x1031996b0, 0x559350202088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "7a1e60ddec48d3fd90213b320406c386b8fc2c5d7494b4305f6a699f7ba68c2c",
+      "bytes": 326,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/relaxed-simd/i8x16-relaxed-swizzle-lut": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x7af6463144e0, 0x7af646396240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x7af6463144e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x7af6463144e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x104341690, 0x7af646300078}, {0x1043416b0, 0x7af646300080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "97a55980c8e49837c314a13c88e1e7d8e729f53db3fdcf3f65d516fd7f678a4b",
+      "bytes": 342,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/relaxed-simd/v128-relaxed-laneselect-sort": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x617727d9c4e0, 0x617727e0e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x617727d9c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x617727d9c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x104db1690, 0x617727d96078}, {0x104db16b0, 0x617727d96080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "7b8c141cdb5b0ad139c754719eb9a51426756b70664d345637b73c006d613d2c",
+      "bytes": 293,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/saturating-float-to-int/audio-softclip-pcm": {
+      "status": "ok",
+      "sha256": "737fb4e1398c11cb1bc2c382dddc3f493d7c079724de8cb60a0e767b703b24c6",
+      "bytes": 229,
+      "compile": {
+        "med": 5129625,
+        "min": 3750708,
+        "iqr": 777594,
+        "p95": 6287874.35,
+        "ci95": [
+          4920062.5,
+          5400500
+        ],
+        "cv": 0.1219,
+        "launches": 42,
+        "n": 42
+      },
+      "compile_us_per_kb": 22937.71,
+      "inst": {
+        "med": 17416.5,
+        "min": 9625,
+        "iqr": 6885.5,
+        "p95": 26342,
+        "ci95": [
+          16292,
+          18458
+        ],
+        "cv": 0.2613,
+        "unstable": true,
+        "launches": 40,
+        "n": 40,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 858770.5,
+        "min": 550667,
+        "iqr": 159271.25,
+        "p95": 1025141.05,
+        "ci95": [
+          839451.75,
+          917959
+        ],
+        "cv": 0.176,
+        "unstable": true,
+        "launches": 42,
+        "n": 42
+      },
+      "steady": {
+        "med": 763520.5,
+        "min": 457000,
+        "iqr": 154593.75,
+        "p95": 946845.2,
+        "ci95": [
+          719417,
+          793458
+        ],
+        "cv": 0.1857,
+        "unstable": true,
+        "launches": 42,
+        "n": 160,
+        "outliers_removed": 2,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 237905292,
+        "min": 227514416,
+        "iqr": 9873375,
+        "p95": 250821767.8,
+        "ci95": [
+          234089498,
+          239530918
+        ],
+        "cv": 0.0298,
+        "launches": 39,
+        "n": 39,
+        "outliers_removed": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1015808,
+      "exec_rss_delta": 68321280,
+      "peak_rss": 74022912,
+      "vm_bytes": 501771845632,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/f32-trunc-sat-clamp": {
+      "status": "ok",
+      "sha256": "11d9216b31d2c822d1253ead97a8b6395920b90e1866cb408b2bb0dbfbafe7a2",
+      "bytes": 168,
+      "compile": {
+        "med": 5560500,
+        "min": 4003875,
+        "iqr": 946333,
+        "p95": 6147500,
+        "ci95": [
+          5112584,
+          5910250
+        ],
+        "cv": 0.1247,
+        "launches": 21,
+        "n": 21
+      },
+      "compile_us_per_kb": 33892.57,
+      "inst": {
+        "med": 14145.5,
+        "min": 12708,
+        "iqr": 1197.5,
+        "p95": 16017.05,
+        "ci95": [
+          13709,
+          14875
+        ],
+        "cv": 0.072,
+        "launches": 18,
+        "n": 18,
+        "outliers_removed": 3
+      },
+      "first": {
+        "med": 790125.5,
+        "min": 619625,
+        "iqr": 95583.25,
+        "p95": 863279.45,
+        "ci95": [
+          751479.5,
+          817375
+        ],
+        "cv": 0.0991,
+        "launches": 18,
+        "n": 18,
+        "outliers_removed": 3
+      },
+      "steady": {
+        "med": 785166,
+        "min": 438708,
+        "iqr": 104126,
+        "p95": 921499.8,
+        "ci95": [
+          742259.56,
+          814109.73
+        ],
+        "cv": 0.1639,
+        "unstable": true,
+        "launches": 21,
+        "n": 85,
+        "outliers_removed": 5,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 241287418,
+        "min": 231388960,
+        "iqr": 9377124,
+        "p95": 254471541,
+        "ci95": [
+          238209792,
+          246571249
+        ],
+        "cv": 0.0268,
+        "launches": 21,
+        "n": 21
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 67371008,
+      "peak_rss": 73072640,
+      "vm_bytes": 501772533760,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/f64-trunc-sat-clamp": {
+      "status": "ok",
+      "sha256": "d98f0b0577350e4c80ca8a4b6e40bb6d85ab9ef49f203cf99faddfa7826a8919",
+      "bytes": 335,
+      "compile": {
+        "med": 4652375,
+        "min": 4418708,
+        "iqr": 433833,
+        "p95": 5361500.2,
+        "ci95": [
+          4480625,
+          4914458
+        ],
+        "cv": 0.0739,
+        "launches": 13,
+        "n": 13,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 14220.99,
+      "inst": {
+        "med": 10729,
+        "min": 9875,
+        "iqr": 3572.75,
+        "p95": 15417,
+        "ci95": [
+          10208.5,
+          13854
+        ],
+        "cv": 0.1901,
+        "unstable": true,
+        "launches": 12,
+        "n": 12,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 267791,
+        "min": 243916,
+        "iqr": 5333,
+        "p95": 287146,
+        "ci95": [
+          266875,
+          276583
+        ],
+        "cv": 0.0453,
+        "launches": 11,
+        "n": 11,
+        "outliers_removed": 3
+      },
+      "steady": {
+        "med": 268958,
+        "min": 232625,
+        "iqr": 22625,
+        "p95": 463875,
+        "ci95": [
+          266666,
+          287792
+        ],
+        "cv": 0.2936,
+        "unstable": true,
+        "launches": 14,
+        "n": 57,
+        "outliers_removed": 5,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 229749895.5,
+        "min": 227949791,
+        "iqr": 4880406,
+        "p95": 239451856.2,
+        "ci95": [
+          229333542,
+          234310562
+        ],
+        "cv": 0.0179,
+        "launches": 12,
+        "n": 12,
+        "outliers_removed": 2
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 68190208,
+      "peak_rss": 73891840,
+      "vm_bytes": 501772763136,
+      "checksum_ok": true
+    },
+    "feature-perf/saturating-float-to-int/hdr-tonemap-quantize": {
+      "status": "ok",
+      "sha256": "c783f49e612c3491fbd370304cf0fddf45d03c3e12149cb8f32a19dd2aea57df",
+      "bytes": 324,
+      "compile": {
+        "med": 5297499.5,
+        "min": 4153625,
+        "iqr": 751656.75,
+        "p95": 5877172.95,
+        "ci95": [
+          4740812.5,
+          5704834
+        ],
+        "cv": 0.1142,
+        "launches": 10,
+        "n": 10
+      },
+      "compile_us_per_kb": 16742.71,
+      "inst": {
+        "med": 17500,
+        "min": 10541,
+        "iqr": 2428,
+        "p95": 30777.45,
+        "ci95": [
+          14333.5,
+          19043.02
+        ],
+        "cv": 0.4128,
+        "unstable": true,
+        "launches": 10,
+        "n": 10
+      },
+      "first": {
+        "med": 770583.5,
+        "min": 712416,
+        "iqr": 48218.25,
+        "p95": 845187.3,
+        "ci95": [
+          714458,
+          811334
+        ],
+        "cv": 0.0648,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 2
+      },
+      "steady": {
+        "med": 611604,
+        "min": 427541,
+        "iqr": 56229.75,
+        "p95": 746700,
+        "ci95": [
+          589411.8,
+          645896
+        ],
+        "cv": 0.1462,
+        "launches": 10,
+        "n": 40,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 240588709,
+        "min": 231780458,
+        "iqr": 6989875,
+        "p95": 246420657,
+        "ci95": [
+          238097000,
+          245369232.68
+        ],
+        "cv": 0.0196,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 68304896,
+      "peak_rss": 74006528,
+      "vm_bytes": 501772877824,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/delta-varint-decode": {
+      "status": "ok",
+      "sha256": "2850c7bcd32d23518b69f3e6d126d072ba1ced37ce7b6169855663ed270b2561",
+      "bytes": 265,
+      "compile": {
+        "med": 4999833,
+        "min": 3957292,
+        "iqr": 647750,
+        "p95": 5902266.8,
+        "ci95": [
+          4818667,
+          5119375
+        ],
+        "cv": 0.1062,
+        "launches": 49,
+        "n": 49,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 19320.11,
+      "inst": {
+        "med": 18458,
+        "min": 9417,
+        "iqr": 7250,
+        "p95": 28418.55,
+        "ci95": [
+          16812.5,
+          21150.16
+        ],
+        "cv": 0.2897,
+        "unstable": true,
+        "launches": 48,
+        "n": 48,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 219749.5,
+        "min": 130833,
+        "iqr": 61469,
+        "p95": 270500,
+        "ci95": [
+          203875,
+          222792
+        ],
+        "cv": 0.2146,
+        "unstable": true,
+        "launches": 50,
+        "n": 50
+      },
+      "steady": {
+        "med": 219167,
+        "min": 130500,
+        "iqr": 63052.25,
+        "p95": 247052.4,
+        "ci95": [
+          197125,
+          219250
+        ],
+        "cv": 0.2036,
+        "unstable": true,
+        "launches": 50,
+        "n": 220,
+        "outliers_removed": 22,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 235848417.5,
+        "min": 226109293,
+        "iqr": 9977165.25,
+        "p95": 248464614,
+        "ci95": [
+          232908292.5,
+          237795184.49
+        ],
+        "cv": 0.0285,
+        "launches": 46,
+        "n": 46,
+        "outliers_removed": 4
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1097728,
+      "exec_rss_delta": 68419584,
+      "peak_rss": 74121216,
+      "vm_bytes": 501772845056,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/i32-extend-throughput": {
+      "status": "ok",
+      "sha256": "d1bfbeb09f0fc654aa968f7400f840320c13c6ce23e41704189d2144bfd2fb23",
+      "bytes": 154,
+      "compile": {
+        "med": 4924459,
+        "min": 4051500,
+        "iqr": 545875,
+        "p95": 5121370.9,
+        "ci95": [
+          4051500,
+          5143250
+        ],
+        "cv": 0.1227,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 32744.45,
+      "inst": {
+        "med": 13750,
+        "min": 13584,
+        "iqr": 166.5,
+        "p95": 13900.3,
+        "ci95": [
+          13584,
+          13917
+        ],
+        "cv": 0.0121,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 739959,
+        "min": 707833,
+        "iqr": 35437.5,
+        "p95": 774833.1,
+        "ci95": [
+          707833,
+          778708
+        ],
+        "cv": 0.0478,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 677916,
+        "min": 633209,
+        "iqr": 14792,
+        "p95": 722216.6,
+        "ci95": [
+          645709,
+          693208
+        ],
+        "cv": 0.039,
+        "launches": 3,
+        "n": 13,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 230622669,
+        "min": 227874706,
+        "iqr": 1707439,
+        "p95": 231222892.5,
+        "ci95": [
+          227874706,
+          231289584
+        ],
+        "cv": 0.0079,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 983040,
+      "exec_rss_delta": 65339392,
+      "peak_rss": 71041024,
+      "vm_bytes": 501772337152,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/i64-extend-throughput": {
+      "status": "ok",
+      "sha256": "2a5840b4901e97a29a91878032600557de31fc06de674f02e06843ea4226a24e",
+      "bytes": 168,
+      "compile": {
+        "med": 4772812.5,
+        "min": 4434792,
+        "iqr": 308239.5,
+        "p95": 5135741.7,
+        "ci95": [
+          4688542,
+          4853521
+        ],
+        "cv": 0.0461,
+        "launches": 22,
+        "n": 22,
+        "outliers_removed": 4
+      },
+      "compile_us_per_kb": 29091.43,
+      "inst": {
+        "med": 13770.5,
+        "min": 8792,
+        "iqr": 531.5,
+        "p95": 16198,
+        "ci95": [
+          13458,
+          13937.5
+        ],
+        "cv": 0.1855,
+        "unstable": true,
+        "launches": 26,
+        "n": 26
+      },
+      "first": {
+        "med": 648729,
+        "min": 384916,
+        "iqr": 9104.75,
+        "p95": 723895.75,
+        "ci95": [
+          646250,
+          654000
+        ],
+        "cv": 0.1679,
+        "unstable": true,
+        "launches": 26,
+        "n": 26
+      },
+      "steady": {
+        "med": 623959,
+        "min": 373000,
+        "iqr": 71042,
+        "p95": 737825.2,
+        "ci95": [
+          588292,
+          649667.05
+        ],
+        "cv": 0.1617,
+        "unstable": true,
+        "launches": 26,
+        "n": 113,
+        "outliers_removed": 5,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 230545251,
+        "min": 225305292,
+        "iqr": 5334502.5,
+        "p95": 238041176.2,
+        "ci95": [
+          228388166,
+          232524791
+        ],
+        "cv": 0.0171,
+        "launches": 23,
+        "n": 23,
+        "outliers_removed": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1081344,
+      "exec_rss_delta": 67371008,
+      "peak_rss": 73072640,
+      "vm_bytes": 501772386304,
+      "checksum_ok": true
+    },
+    "feature-perf/sign-extension/pcm-audio-mix": {
+      "status": "ok",
+      "sha256": "45a82f4adf972d783081951989d91e892cec858415e633a509cb7f654f30af76",
+      "bytes": 254,
+      "compile": {
+        "med": 4951249.5,
+        "min": 4862750,
+        "iqr": 149229,
+        "p95": 5157354.35,
+        "ci95": [
+          4862750,
+          5185667
+        ],
+        "cv": 0.0287,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 19960.94,
+      "inst": {
+        "med": 20396,
+        "min": 16459,
+        "iqr": 5301.5,
+        "p95": 23422.35,
+        "ci95": [
+          16459,
+          23541
+        ],
+        "cv": 0.1723,
+        "unstable": true,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 290875.5,
+        "min": 262958,
+        "iqr": 14271.25,
+        "p95": 309685.8,
+        "ci95": [
+          262958,
+          312792
+        ],
+        "cv": 0.0706,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 248916.5,
+        "min": 222458,
+        "iqr": 2905.75,
+        "p95": 264041.5,
+        "ci95": [
+          228142.39,
+          251250
+        ],
+        "cv": 0.0511,
+        "launches": 4,
+        "n": 16,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 229084416.5,
+        "min": 225743749,
+        "iqr": 3100156.75,
+        "p95": 231541681.25,
+        "ci95": [
+          225743749,
+          231788375
+        ],
+        "cv": 0.0115,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 950272,
+      "exec_rss_delta": 68485120,
+      "peak_rss": 74186752,
+      "vm_bytes": 501772386304,
+      "checksum_ok": true
+    },
+    "feature-perf/simd/f32x4-dot-product": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xc0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x60988819c4e0, 0x60988820e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x60988819c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x60988819c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x102c0d690, 0x609888196078}, {0x102c0d6b0, 0x609888196080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "70841e8dceb9d60c93570ee489ef909e3420d7b90ddbb0c8a813b927b310a431",
+      "bytes": 285,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/f32x4-matmul-4x4": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x18330ffd64e0, 0x1833100b8240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x18330ffd64e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x18330ffd64e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x10529d690, 0x18330ff2a0a0}, {0x10529d6b0, 0x18330ff2a0a8})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "fedeb86c6c26f6c887deee84b427e28c6fc53d7fb10da3e3a1089d561dd156b3",
+      "bytes": 426,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/f32x4-minmax-clamp-blur": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x5e039291c4e0, 0x5e039298e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x5e039291c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x5e039291c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x100d0d690, 0x5e0392916078}, {0x100d0d6b0, 0x5e0392916080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "a7c65bede9310eecc31baab7b153e6fe758984cc4fd85f4fccef99111debf3ee",
+      "bytes": 376,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/f64x2-nbody-step": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x46aab991c4e0, 0x46aab998e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x46aab991c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x46aab991c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x100ba5690, 0x46aab9916078}, {0x100ba56b0, 0x46aab9916080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "697b6e6fadb08def3736c6276dd6dea9d49878ba5f6760eb8f30d1e11c3ac0fa",
+      "bytes": 369,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/i16x8-fir-filter": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x4cb37729c4e0, 0x4cb37730e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x4cb37729c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x4cb37729c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x103119690, 0x4cb377296078}, {0x1031196b0, 0x4cb377296080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "f21e2d4bc73fe3a3124fc77fd167f5265eac9712c557db7ec183c20547311bd8",
+      "bytes": 338,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/i16x8-rgba-grayscale": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x4a648761c4e0, 0x4a648768e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x4a648761c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x4a648761c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x1008b5690, 0x4a6487616078}, {0x1008b56b0, 0x4a6487616080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "2f4eb53f46bc44511ea66cb9d1ea73d7786ffaa1188150aae8ec9454743d41c5",
+      "bytes": 363,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/i32x4-chacha-quarter": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0xa4fef8284e0, 0xa4fef89a240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0xa4fef8284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0xa4fef8284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x104d11690, 0xa4fef802080}, {0x104d116b0, 0xa4fef802088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "5ce7518064013415b9e2675634fe955e804ed26e22d834625cb92b0cb6c2aa5e",
+      "bytes": 380,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/i64x2-bitmix-hash": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x38928b2284e0, 0x38928b29a240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x38928b2284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x38928b2284e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x102d31690, 0x38928b202080}, {0x102d316b0, 0x38928b202088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "6ba9979e06fb00c2d696aa3ddcfab7326b10d4c1c26d23258d6b5fdfa9c71dc5",
+      "bytes": 271,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/i8x16-ascii-utf8-scan": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x5b9723aa84e0, 0x5b9723b1a240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x5b9723aa84e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x5b9723aa84e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x102c7d690, 0x5b9723a82080}, {0x102c7d6b0, 0x5b9723a82088})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "12a573a7a9c73554e45385cb2deeec9f3eff17dc181ee621a552c8ba012e1009",
+      "bytes": 329,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/i8x16-swizzle-lut": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x544e5e69c4e0, 0x544e5e70e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x544e5e69c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x544e5e69c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x105161690, 0x544e5e696078}, {0x1051616b0, 0x544e5e696080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "b7f593b52d160fd1d7156474ea462adf8331a9d1aba1adccded38352889d9dea",
+      "bytes": 340,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/v128-load-splat-stride": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xe0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x72342c69c4e0, 0x72342c70e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x72342c69c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x72342c69c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x100ad1690, 0x72342c696078}, {0x100ad16b0, 0x72342c696080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "6bbbbe433ca83e9039ee16983ff0fd607be6336790b5e16bf785a7044547fd73",
+      "bytes": 295,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/simd/v128-shuffle-transpose": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x40?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x22dabd79c4e0, 0x22dabd80e240)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x22dabd79c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x22dabd79c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x1027b1690, 0x22dabd796078}, {0x1027b16b0, 0x22dabd796080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "8052e7188414b5bbb270cc41a75002ed477b18c9ed2fece8cacc0d28fd908bea",
+      "bytes": 484,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/cont-bind-pipeline": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
+      "sha256": "eddccd837c5372b57bc2ff7f988622fcc7448293c617bffa393b94247d2bd921",
+      "bytes": 265,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/cooperative-scheduler-ring": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
+      "sha256": "b8bfb653e42aaba2773eafae4a810f9fc15632559708918230f5c27c0df8a6f0",
+      "bytes": 354,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/generator-fibonacci-stream": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
+      "sha256": "91a1de43eed6855685bf3ecc5d4ddc595eec1c054f8c1849c009f6cabe1927c6",
+      "bytes": 254,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/stack-switching/suspend-resume-pingpong": {
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
+      "sha256": "52db3ba0f728ef409312b6705c5e265141b1b19510bc7eb3af88ed9c22e472a1",
+      "bytes": 231,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/tail-call/bytecode-vm-threaded": {
+      "status": "ok",
+      "sha256": "1cdb5b1a037a9ddeb250da42ccb3cebd620590aba3993fdbd01b50a42f84b31c",
+      "bytes": 661,
+      "compile": {
+        "med": 4544791,
+        "min": 4016000,
+        "iqr": 458354,
+        "p95": 4893916.3,
+        "ci95": [
+          4016000,
+          4932708
+        ],
+        "cv": 0.1023,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 7040.64,
+      "inst": {
+        "med": 21917,
+        "min": 19709,
+        "iqr": 1458,
+        "p95": 22554.2,
+        "ci95": [
+          19709,
+          22625
+        ],
+        "cv": 0.071,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 32138042,
+        "min": 30460292,
+        "iqr": 1295416.5,
+        "p95": 32959816.7,
+        "ci95": [
+          30460292,
+          33051125
+        ],
+        "cv": 0.0412,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1356437.5,
+        "min": 1310167,
+        "iqr": 43271,
+        "p95": 1412331.25,
+        "ci95": [
+          1328291.5,
+          1388937.5
+        ],
+        "cv": 0.0257,
+        "launches": 3,
+        "n": 10,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 268154751,
+        "min": 261936375,
+        "iqr": 7530416,
+        "p95": 276112961.4,
+        "ci95": [
+          261936375,
+          276997207
+        ],
+        "cv": 0.0281,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1048576,
+      "exec_rss_delta": 67878912,
+      "peak_rss": 73580544,
+      "vm_bytes": 501772124160,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/cps-accumulator-fold": {
+      "status": "ok",
+      "sha256": "4cbd625856b894eae76ae0e90865b245ce74ecfe305f11002048c0f5ec55641f",
+      "bytes": 184,
+      "compile": {
+        "med": 4048750,
+        "min": 3891291,
+        "iqr": 155417,
+        "p95": 4254346.5,
+        "ci95": [
+          3932500,
+          4145584
+        ],
+        "cv": 0.0343,
+        "launches": 7,
+        "n": 7,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 22532.17,
+      "inst": {
+        "med": 13187.5,
+        "min": 8750,
+        "iqr": 2219.75,
+        "p95": 14785.75,
+        "ci95": [
+          10564.93,
+          14063
+        ],
+        "cv": 0.1874,
+        "unstable": true,
+        "launches": 8,
+        "n": 8
+      },
+      "first": {
+        "med": 22773562.5,
+        "min": 16792333,
+        "iqr": 5231927.5,
+        "p95": 24443556.25,
+        "ci95": [
+          18456916,
+          23903312.5
+        ],
+        "cv": 0.141,
+        "launches": 8,
+        "n": 8
+      },
+      "steady": {
+        "med": 2439145.5,
+        "min": 2080083,
+        "iqr": 227582.75,
+        "p95": 2670937.25,
+        "ci95": [
+          2293100.51,
+          2529948.3
+        ],
+        "cv": 0.0848,
+        "launches": 8,
+        "n": 26,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 254674792,
+        "min": 242742375,
+        "iqr": 10688312.5,
+        "p95": 264098587.6,
+        "ci95": [
+          246950125,
+          259585542
+        ],
+        "cv": 0.0322,
+        "launches": 7,
+        "n": 7,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 966656,
+      "exec_rss_delta": 66207744,
+      "peak_rss": 71909376,
+      "vm_bytes": 501772533760,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/mutual-recursion-fsm": {
+      "status": "ok",
+      "sha256": "8555a55236300a0a03118702594135797062cd99929227526d02243bbfc054ef",
+      "bytes": 438,
+      "compile": {
+        "med": 5228896,
+        "min": 4378084,
+        "iqr": 483999.25,
+        "p95": 5930875,
+        "ci95": [
+          4933958,
+          5391000
+        ],
+        "cv": 0.0842,
+        "launches": 22,
+        "n": 22,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 12224.63,
+      "inst": {
+        "med": 17521,
+        "min": 9750,
+        "iqr": 4708.25,
+        "p95": 24050,
+        "ci95": [
+          15916.5,
+          19083
+        ],
+        "cv": 0.237,
+        "unstable": true,
+        "launches": 22,
+        "n": 22,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 4664125,
+        "min": 3849917,
+        "iqr": 483062,
+        "p95": 5123260.4,
+        "ci95": [
+          4543542,
+          4854958
+        ],
+        "cv": 0.0721,
+        "launches": 20,
+        "n": 20,
+        "outliers_removed": 3
+      },
+      "steady": {
+        "med": 584125,
+        "min": 354875,
+        "iqr": 81188,
+        "p95": 646821.3,
+        "ci95": [
+          558975.68,
+          602500
+        ],
+        "cv": 0.1445,
+        "launches": 23,
+        "n": 75,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 240672876,
+        "min": 229695791,
+        "iqr": 7348438,
+        "p95": 251495649.9,
+        "ci95": [
+          237163874,
+          243218457
+        ],
+        "cv": 0.0282,
+        "launches": 23,
+        "n": 23
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1146880,
+      "exec_rss_delta": 68927488,
+      "peak_rss": 74629120,
+      "vm_bytes": 501772025856,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/return-call-countdown": {
+      "status": "ok",
+      "sha256": "234f8cea0ba8f0075a121c0eb9c484eff23c427b85b110e428ec945173b8781e",
+      "bytes": 116,
+      "compile": {
+        "med": 4726042,
+        "min": 3340708,
+        "iqr": 883854.5,
+        "p95": 5070179.5,
+        "ci95": [
+          3340708,
+          5108417
+        ],
+        "cv": 0.2118,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 41719.54,
+      "inst": {
+        "med": 14041,
+        "min": 13625,
+        "iqr": 375,
+        "p95": 14341.6,
+        "ci95": [
+          13625,
+          14375
+        ],
+        "cv": 0.0268,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 5530834,
+        "min": 4878042,
+        "iqr": 373062.5,
+        "p95": 5614833.7,
+        "ci95": [
+          4878042,
+          5624167
+        ],
+        "cv": 0.0761,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 666916,
+        "min": 661167,
+        "iqr": 14728.5,
+        "p95": 691208.5,
+        "ci95": [
+          661292,
+          680333
+        ],
+        "cv": 0.0177,
+        "launches": 3,
+        "n": 11,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 236488041,
+        "min": 229293250,
+        "iqr": 10019396,
+        "p95": 248047641.9,
+        "ci95": [
+          229293250,
+          249332042
+        ],
+        "cv": 0.0426,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 819200,
+      "exec_rss_delta": 65716224,
+      "peak_rss": 71417856,
+      "vm_bytes": 501773008896,
+      "checksum_ok": true
+    },
+    "feature-perf/tail-call/tail-call-multi-value": {
+      "status": "ok",
+      "sha256": "1a1848fa3455d18edeaa7df43283c41e20e7e326369f6f1d4cf870332598cd4f",
+      "bytes": 158,
+      "compile": {
+        "med": 3816583.5,
+        "min": 3459084,
+        "iqr": 537417.5,
+        "p95": 4354708.25,
+        "ci95": [
+          3492521,
+          4269458.5
+        ],
+        "cv": 0.1012,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 24735.33,
+      "inst": {
+        "med": 13667,
+        "min": 13583,
+        "iqr": 2000,
+        "p95": 16150.4,
+        "ci95": [
+          13583,
+          16292
+        ],
+        "cv": 0.0893,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 28013416,
+        "min": 26585583,
+        "iqr": 1089541,
+        "p95": 29011025,
+        "ci95": [
+          26585583,
+          29207125
+        ],
+        "cv": 0.0364,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 1920708,
+        "min": 1747083,
+        "iqr": 116812,
+        "p95": 2184804.4,
+        "ci95": [
+          1840500,
+          2032542
+        ],
+        "cv": 0.0644,
+        "launches": 6,
+        "n": 23,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 262477770,
+        "min": 255682126,
+        "iqr": 12062614,
+        "p95": 278103312.5,
+        "ci95": [
+          257295625.5,
+          276417000
+        ],
+        "cv": 0.0352,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1048576,
+      "exec_rss_delta": 67108864,
+      "peak_rss": 72810496,
+      "vm_bytes": 501772615680,
+      "checksum_ok": true
+    },
+    "feature-perf/threads/atomic-bitmap-bitset": {
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
+      "sha256": "adb567d419716077549dd1740a80bbd4c3adda56d4fa28a73f0873e70847f1bc",
+      "bytes": 215,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/threads/atomic-cmpxchg-cas-loop": {
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
+      "sha256": "e12a452c6a22adaf6b68e11af6290a381363779a3882da543b86d832d038a96a",
+      "bytes": 237,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/threads/atomic-load-store-seqcst": {
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
+      "sha256": "6741949a41ae3c8f7911c06279fce6f13fb5c36bd0d20c2cf6447a834beb2556",
+      "bytes": 192,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/threads/atomic-rmw-add-throughput": {
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
+      "sha256": "8f4c213170b3c6b6ab23093b0b3ebf7e8465f0b9fb92fc42e934416b7e9c65cb",
+      "bytes": 144,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/threads/atomic-spinlock-queue": {
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
+      "sha256": "6b3f9ce6a26c0ba6eaf029777a68d74ab2696199e844020ef02c6717240b65db",
+      "bytes": 285,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/typed-function-references/br-on-null-option-chain": {
+      "status": "failed",
+      "error": "wasm2go: unsupported table type: 0x63",
+      "sha256": "2f45247146c546695a4b9641a8a70fdad98700f248b401eda643c8eaef461dfc",
+      "bytes": 239,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/typed-function-references/call-ref-direct-loop": {
+      "status": "failed",
+      "error": "panic: unsupported type: 0x64\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xa0?)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3d4\nmain.(*translator).readCodeForFunction(0x73efa8f1c4e0, 0x73efa8fb40c0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x30c\nmain.(*translator).readCodeSection(0x73efa8f1c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc4\nmain.(*translator).readSection(0x73efa8f1c4e0)\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x234\nmain.translate({0x102d81690, 0x73efa8f16078}, {0x102d816b0, 0x73efa8f16080})\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x458\nmain.main()\n\t/Users/work/.gvm/pkgsets/go1.27.1/global/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x3f4",
+      "sha256": "48e945ccc7fcb8e85ce1fc02b2f027c0611b5496585fca82d271fb8177f51e1b",
+      "bytes": 168,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/typed-function-references/call-ref-polymorphic-map": {
+      "status": "failed",
+      "error": "wasm2go: unsupported type: 0x64",
+      "sha256": "eb1af3d4b7f8a43ea9c378aaa99eb145b5f37c0764bb78e1ca895b7f010ca7c4",
+      "bytes": 359,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/typed-function-references/non-null-table-pipeline": {
+      "status": "failed",
+      "error": "wasm2go: unsupported table type: 0x40",
+      "sha256": "7985770c142876969a0b29e765144edea615df1dec3035262f742a4a25ac9034",
+      "bytes": 250,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/typed-function-references/return-call-ref-fsm": {
+      "status": "failed",
+      "error": "wasm2go: unsupported opcode: 0x15",
+      "sha256": "2bd455c35a5acc38159c7e360784143850c9861503537906d6e98fa7d6fd90a6",
+      "bytes": 221,
+      "baseline_rss": 5701632,
+      "checksum_ok": false
+    },
+    "feature-perf/wide-arithmetic/i64-add128-chain": {
+      "status": "ok",
+      "sha256": "bf46a3306bdac6f6e7b080f31bf00b7a8f59a574582617ef85988c8bcf972ef3",
+      "bytes": 193,
+      "compile": {
+        "med": 5070667,
+        "min": 3797708,
+        "iqr": 839447.5,
+        "p95": 6740266.55,
+        "ci95": [
+          4841646,
+          5339250
+        ],
+        "cv": 0.1612,
+        "unstable": true,
+        "launches": 28,
+        "n": 28,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 26903.44,
+      "inst": {
+        "med": 13709,
+        "min": 8167,
+        "iqr": 1333,
+        "p95": 18841.8,
+        "ci95": [
+          13375,
+          14042
+        ],
+        "cv": 0.259,
+        "unstable": true,
+        "launches": 29,
+        "n": 29
+      },
+      "first": {
+        "med": 263583,
+        "min": 215333,
+        "iqr": 3854,
+        "p95": 295549.4,
+        "ci95": [
+          262625,
+          266000
+        ],
+        "cv": 0.0731,
+        "launches": 23,
+        "n": 23,
+        "outliers_removed": 6
+      },
+      "steady": {
+        "med": 262520.5,
+        "min": 140000,
+        "iqr": 30125.25,
+        "p95": 343202.7,
+        "ci95": [
+          238250,
+          263750
+        ],
+        "cv": 0.2487,
+        "unstable": true,
+        "launches": 29,
+        "n": 122,
+        "outliers_removed": 9,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 235481999.5,
+        "min": 220584542,
+        "iqr": 7088573,
+        "p95": 250570623.75,
+        "ci95": [
+          234020583,
+          238952021.5
+        ],
+        "cv": 0.0331,
+        "launches": 26,
+        "n": 26,
+        "outliers_removed": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 983040,
+      "exec_rss_delta": 68321280,
+      "peak_rss": 74022912,
+      "vm_bytes": 501772206080,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/i64-mul-wide-throughput": {
+      "status": "ok",
+      "sha256": "1e2e5bdcdc8104480f94a1bb7e50137bc6e6e9ff3e77b3e080e21a482fe83e6a",
+      "bytes": 179,
+      "compile": {
+        "med": 5198000,
+        "min": 4342250,
+        "iqr": 982999,
+        "p95": 6028541,
+        "ci95": [
+          4834250,
+          5537459
+        ],
+        "cv": 0.1046,
+        "launches": 21,
+        "n": 21
+      },
+      "compile_us_per_kb": 29736.04,
+      "inst": {
+        "med": 14229,
+        "min": 8666,
+        "iqr": 2719,
+        "p95": 16989.25,
+        "ci95": [
+          13041.5,
+          15041.5
+        ],
+        "cv": 0.1946,
+        "unstable": true,
+        "launches": 20,
+        "n": 20,
+        "outliers_removed": 1
+      },
+      "first": {
+        "med": 1075021,
+        "min": 884000,
+        "iqr": 126104.25,
+        "p95": 1119781,
+        "ci95": [
+          977583,
+          1102375
+        ],
+        "cv": 0.07,
+        "launches": 16,
+        "n": 16,
+        "outliers_removed": 5
+      },
+      "steady": {
+        "med": 970459,
+        "min": 573375,
+        "iqr": 128271,
+        "p95": 1129550.1,
+        "ci95": [
+          965833,
+          994750
+        ],
+        "cv": 0.1878,
+        "unstable": true,
+        "launches": 21,
+        "n": 87,
+        "outliers_removed": 6,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 236050104,
+        "min": 220769249,
+        "iqr": 8792406.25,
+        "p95": 246664429.55,
+        "ci95": [
+          232729791.5,
+          238612229
+        ],
+        "cv": 0.0297,
+        "launches": 20,
+        "n": 20,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 1048576,
+      "exec_rss_delta": 67485696,
+      "peak_rss": 73187328,
+      "vm_bytes": 501772599296,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/poly1305-mac-128": {
+      "status": "ok",
+      "sha256": "5bd9d2c0203f8c10477b51bb18c361806339fc957073f03488b6a933fcbf0050",
+      "bytes": 311,
+      "compile": {
+        "med": 5168917,
+        "min": 3843500,
+        "iqr": 841812.5,
+        "p95": 5491304.2,
+        "ci95": [
+          3843500,
+          5527125
+        ],
+        "cv": 0.183,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 17019.2,
+      "inst": {
+        "med": 18834,
+        "min": 15958,
+        "iqr": 3771,
+        "p95": 23033.4,
+        "ci95": [
+          15958,
+          23500
+        ],
+        "cv": 0.1959,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 220375,
+        "min": 202708,
+        "iqr": 9979.5,
+        "p95": 222437.8,
+        "ci95": [
+          202708,
+          222667
+        ],
+        "cv": 0.0507,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 220333,
+        "min": 198958,
+        "iqr": 16062.5,
+        "p95": 228720.6,
+        "ci95": [
+          199583,
+          220458
+        ],
+        "cv": 0.0513,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 233575167,
+        "min": 231338460,
+        "iqr": 3526062.5,
+        "p95": 237909043.2,
+        "ci95": [
+          231338460,
+          238390585
+        ],
+        "cv": 0.0154,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 999424,
+      "exec_rss_delta": 67272704,
+      "peak_rss": 72974336,
+      "vm_bytes": 501772861440,
+      "checksum_ok": true
+    },
+    "feature-perf/wide-arithmetic/u256-limb-multiply": {
+      "status": "ok",
+      "sha256": "2418a3ad3cbb92c5e4863f7b1cd4577f7e5e82e0407d46384b53d0d1544434d5",
+      "bytes": 374,
+      "compile": {
+        "med": 4151417,
+        "min": 3873042,
+        "iqr": 340979,
+        "p95": 4514641.7,
+        "ci95": [
+          3873042,
+          4555000
+        ],
+        "cv": 0.0818,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 11366.45,
+      "inst": {
+        "med": 8792,
+        "min": 8375,
+        "iqr": 312.5,
+        "p95": 8979.2,
+        "ci95": [
+          8375,
+          9000
+        ],
+        "cv": 0.0365,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 240833,
+        "min": 240333,
+        "iqr": 937.5,
+        "p95": 242070.5,
+        "ci95": [
+          240333,
+          242208
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 238104,
+        "min": 234458,
+        "iqr": 3604.75,
+        "p95": 244103.95,
+        "ci95": [
+          235708,
+          240334
+        ],
+        "cv": 0.0142,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 227811709,
+        "min": 226703500,
+        "iqr": 1045917,
+        "p95": 228696971.5,
+        "ci95": [
+          226703500,
+          228795334
+        ],
+        "cv": 0.0046,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 5701632,
+      "compile_rss_delta": 950272,
+      "exec_rss_delta": 66912256,
+      "peak_rss": 72613888,
+      "vm_bytes": 501772550144,
+      "checksum_ok": true
+    }
+  }
+}

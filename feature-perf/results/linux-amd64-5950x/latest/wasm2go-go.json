@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22T07:41:29Z",
-  "wall_time_s": 0.121,
+  "generated_at": "2026-12-28T08:31:16Z",
+  "wall_time_s": 49.549,
   "machine": {
-    "id": "linux-amd64-5950x",
+    "id": "linux-amd64",
     "label": "AMD Ryzen 9 5950X 16-Core Processor \u00b7 linux/amd64",
     "os": "linux",
     "arch": "amd64",
@@ -20,7 +20,7 @@
     "name": "wasm2go",
     "backend": "go",
     "kind": "aot",
-    "version": "v0.4.24",
+    "version": "v0.5.0",
     "language": "Go",
     "repository": "https://github.com/ncruces/wasm2go",
     "invocation": "aot"
@@ -28,7 +28,7 @@
   "corpus_sha256": "1bac4671c433b7be71ddfddaf3d802efe07c39d952c092e44a0d275d39ee8764",
   "policy": {
     "launches": 3,
-    "max_launches": 6,
+    "max_launches": 50,
     "target_err": 0.05,
     "outlier_filter": "tukey-iqr-1.5",
     "iterations": 5,
@@ -37,812 +37,3980 @@
   },
   "results": {
     "feature-perf/bulk-memory/memory-copy-nonoverlap": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "98524785faab979f4c65871c504a8fb1e936a0086adf0f944bb88f6fe2ede04d",
       "bytes": 196,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2319742,
+        "min": 2256892,
+        "iqr": 55746,
+        "p95": 2370408.2,
+        "ci95": [
+          2260739,
+          2370167
+        ],
+        "cv": 0.0187,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 12119.47,
+      "inst": {
+        "med": 4163,
+        "min": 3887,
+        "iqr": 10807.5,
+        "p95": 20258.8,
+        "ci95": [
+          3948,
+          17373
+        ],
+        "cv": 0.821,
+        "unstable": true,
+        "launches": 10,
+        "n": 10
+      },
+      "first": {
+        "med": 324105,
+        "min": 321069,
+        "iqr": 2298.5,
+        "p95": 331693.65,
+        "ci95": [
+          321691,
+          327702
+        ],
+        "cv": 0.0125,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 2
+      },
+      "steady": {
+        "med": 279090,
+        "min": 240727,
+        "iqr": 26355,
+        "p95": 348143.25,
+        "ci95": [
+          274761,
+          298116
+        ],
+        "cv": 0.1097,
+        "launches": 10,
+        "n": 38,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 174126335,
+        "min": 171922744,
+        "iqr": 2136313,
+        "p95": 175033235.6,
+        "ci95": [
+          171951338,
+          174856139
+        ],
+        "cv": 0.0075,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1777664,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4308992,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-copy-overlap-shift": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "61ab4ee784fdfc72c51fa807e6df09dd96306c52d4b43d4b6f93d5a352c5ca5b",
       "bytes": 189,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2275478,
+        "min": 2260720,
+        "iqr": 39089.5,
+        "p95": 2332556.9,
+        "ci95": [
+          2260720,
+          2338899
+        ],
+        "cv": 0.0181,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 12328.52,
+      "inst": {
+        "med": 8456,
+        "min": 3076,
+        "iqr": 3136,
+        "p95": 9258.8,
+        "ci95": [
+          3076,
+          9348
+        ],
+        "cv": 0.4875,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 251427,
+        "min": 244625,
+        "iqr": 4954,
+        "p95": 254222.4,
+        "ci95": [
+          244625,
+          254533
+        ],
+        "cv": 0.0203,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 246528.5,
+        "min": 237581,
+        "iqr": 13907.25,
+        "p95": 260161.2,
+        "ci95": [
+          239133,
+          257048
+        ],
+        "cv": 0.0343,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 172798104,
+        "min": 164872584,
+        "iqr": 7287384,
+        "p95": 178782427.2,
+        "ci95": [
+          164872584,
+          179447352
+        ],
+        "cv": 0.0423,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1773568,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4304896,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-fill-large-buf": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "ab99d2acee9628ae31c2b71950ba4c479f50296998870e38c5641c05bd3df37c",
       "bytes": 126,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2244829,
+        "min": 2115274,
+        "iqr": 44319.5,
+        "p95": 2323246.05,
+        "ci95": [
+          2213179,
+          2293276.5
+        ],
+        "cv": 0.0277,
+        "launches": 10,
+        "n": 10,
+        "outliers_removed": 2
+      },
+      "compile_us_per_kb": 18243.69,
+      "inst": {
+        "med": 4108,
+        "min": 3356,
+        "iqr": 722,
+        "p95": 4638.4,
+        "ci95": [
+          3647,
+          4609
+        ],
+        "cv": 0.1124,
+        "launches": 9,
+        "n": 9,
+        "outliers_removed": 3
+      },
+      "first": {
+        "med": 367862.5,
+        "min": 343221,
+        "iqr": 21746,
+        "p95": 404009.9,
+        "ci95": [
+          352498.5,
+          376794.5
+        ],
+        "cv": 0.0543,
+        "launches": 12,
+        "n": 12
+      },
+      "steady": {
+        "med": 310309,
+        "min": 250665,
+        "iqr": 37981,
+        "p95": 347149,
+        "ci95": [
+          291403,
+          318986
+        ],
+        "cv": 0.1009,
+        "launches": 12,
+        "n": 41,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 174203230,
+        "min": 164990628,
+        "iqr": 6771193.5,
+        "p95": 184487004.5,
+        "ci95": [
+          166843796,
+          175060386
+        ],
+        "cv": 0.039,
+        "launches": 11,
+        "n": 11,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1777664,
+      "exec_rss_delta": 733184,
+      "peak_rss": 4308992,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-fill-small-chunks": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "da222e0c2d3ade488e9caf9261977c9681bd357011e90f0cb9e67154fe047f9e",
       "bytes": 153,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2221585,
+        "min": 2190848,
+        "iqr": 85546.5,
+        "p95": 2347905.4,
+        "ci95": [
+          2190848,
+          2361941
+        ],
+        "cv": 0.0404,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 14868.65,
+      "inst": {
+        "med": 3466,
+        "min": 3136,
+        "iqr": 230.5,
+        "p95": 3583.9,
+        "ci95": [
+          3136,
+          3597
+        ],
+        "cv": 0.0699,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 2809331,
+        "min": 2790755,
+        "iqr": 15009,
+        "p95": 2819628.8,
+        "ci95": [
+          2790755,
+          2820773
+        ],
+        "cv": 0.0054,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 2763649,
+        "min": 2741322,
+        "iqr": 30833,
+        "p95": 2819822.95,
+        "ci95": [
+          2748355,
+          2791913
+        ],
+        "cv": 0.0098,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 169720504,
+        "min": 166947933,
+        "iqr": 5432038,
+        "p95": 177002858.5,
+        "ci95": [
+          166947933,
+          177812009
+        ],
+        "cv": 0.0329,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1773568,
+      "exec_rss_delta": 720896,
+      "peak_rss": 4304896,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/memory-init-tile-blit": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "8a5f6ae82593cf4dd502da4e2216734e3a8bf4da5f2598368f3beccef02df3ba",
       "bytes": 233,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1995972,
+        "min": 1930684,
+        "iqr": 172613.25,
+        "p95": 2195671.75,
+        "ci95": [
+          1949364,
+          2190767.5
+        ],
+        "cv": 0.0569,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "compile_us_per_kb": 8772,
+      "inst": {
+        "med": 3266,
+        "min": 2976,
+        "iqr": 410.5,
+        "p95": 3757.7,
+        "ci95": [
+          3096,
+          3617
+        ],
+        "cv": 0.0922,
+        "launches": 7,
+        "n": 7
+      },
+      "first": {
+        "med": 204292,
+        "min": 197675,
+        "iqr": 8028,
+        "p95": 213297.5,
+        "ci95": [
+          197880.5,
+          211687
+        ],
+        "cv": 0.0318,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 185202,
+        "min": 183287,
+        "iqr": 10279.5,
+        "p95": 218758.2,
+        "ci95": [
+          183428,
+          195672.32
+        ],
+        "cv": 0.069,
+        "launches": 7,
+        "n": 27,
+        "outliers_removed": 1,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 151110726.5,
+        "min": 145028800,
+        "iqr": 6348940,
+        "p95": 155379447,
+        "ci95": [
+          146678345.5,
+          155344736
+        ],
+        "cv": 0.0282,
+        "launches": 6,
+        "n": 6,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1789952,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4321280,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/bulk-memory/table-copy-init-dispatch": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "9a7db5051e577f200108f9c8ebe3b9f79bc291b06f7364a5659e90b17b946d55",
       "bytes": 230,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2100887,
+        "min": 2080197,
+        "iqr": 53927,
+        "p95": 2179334.6,
+        "ci95": [
+          2080197,
+          2188051
+        ],
+        "cv": 0.027,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 9353.51,
+      "inst": {
+        "med": 381,
+        "min": 381,
+        "iqr": 145,
+        "p95": 642,
+        "ci95": [
+          381,
+          671
+        ],
+        "cv": 0.3505,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 95922,
+        "min": 94068,
+        "iqr": 1202.5,
+        "p95": 96417.9,
+        "ci95": [
+          94068,
+          96473
+        ],
+        "cv": 0.0132,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 89791,
+        "min": 89299,
+        "iqr": 2134,
+        "p95": 96787.6,
+        "ci95": [
+          89299,
+          92141.27
+        ],
+        "cv": 0.0303,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 147832100,
+        "min": 147018355,
+        "iqr": 14544900,
+        "p95": 173280549.5,
+        "ci95": [
+          147018355,
+          176108155
+        ],
+        "cv": 0.1055,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/custom-page-sizes/page-size-1-compact-arena": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: section 5 size mismatch: want 7, read 6",
       "sha256": "1796462da65dbcbe10b274be401c36b597e726d5dc9b8865ee972fbe70fc4a67",
       "bytes": 196,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/custom-page-sizes/page-size-1-micro-alloc": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: section 5 size mismatch: want 8, read 7",
       "sha256": "8f0ec9d8868b47edefaf50f6f82abf3fd86d057494349fc5fcdd943b4d4f6a91",
       "bytes": 219,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/custom-page-sizes/page-size-1-vs-64k-copy": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
       "sha256": "0b899bd4c954638af96c0e7e07f7ba6c3d01c2ccc7478f342ce4dc7461714277",
       "bytes": 205,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/exceptions/parser-backtrack-exn": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
       "sha256": "c3c5b0d5a358423cffcdf8b0a15880109a9cb6a6de530aa514ea6d3ac7b58ac0",
       "bytes": 221,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/exceptions/throw-catch-deep-unwind": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
       "sha256": "cb394670462bfde7b90357b27b246dff5d4da6808e5c5bdb5712cec008929c1f",
       "bytes": 189,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/exceptions/throw-catch-shallow": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
       "sha256": "f130a0fc098f6ba4e0e313cbd2aa364b052ac488976d40ccfe2f98d6249ef68d",
       "bytes": 154,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/exceptions/throw-ref-rethrow-chain": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
       "sha256": "3bd7b20f60de18847e11f64b35994d3417a46448b55780ea237acb143e4b8a3e",
       "bytes": 247,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/exceptions/try-table-zero-cost-happy": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: skipped section: 13",
       "sha256": "e3004c503e5a50b7019aaef7506dfebf8fd91ec649c3003007c8404fa33037f1",
       "bytes": 183,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/extended-const/computed-elem-dispatch": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "run: panic: interface conversion: interface {} is nil, not func(int32) int32\n\ngoroutine 1 [running]:\nmain.(*Module).Xrun(0xf1d51b2e080)\n\t/tmp/wasmfyi-wasm2go-1996979375/mod.go:41 +0x8b\nmain.main()\n\t/tmp/wasmfyi-wasm2go-1996979375/harness.go:24 +0xfd",
       "sha256": "b59f0be7c7243da4a76566a2591d385ab298cb6f17c92609add3abb8a802eca5",
       "bytes": 240,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/extended-const/const-expr-global-chain": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "902989d0115ef4c2b79e0db29bb5c2761ec241215b62278bea98ce1d583c7db9",
       "bytes": 262,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1978379,
+        "min": 1889916,
+        "iqr": 110782.25,
+        "p95": 2075543.75,
+        "ci95": [
+          1889916,
+          2085407
+        ],
+        "cv": 0.0438,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 7732.29,
+      "inst": {
+        "med": 150.5,
+        "min": 140,
+        "iqr": 8.25,
+        "p95": 167.15,
+        "ci95": [
+          140,
+          170
+        ],
+        "cv": 0.082,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 139374.5,
+        "min": 128704,
+        "iqr": 9394.25,
+        "p95": 150238.8,
+        "ci95": [
+          128704,
+          151728
+        ],
+        "cv": 0.0688,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 123474,
+        "min": 116591,
+        "iqr": 7071.25,
+        "p95": 145447.35,
+        "ci95": [
+          116601,
+          128833.06
+        ],
+        "cv": 0.0971,
+        "launches": 4,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 149340631,
+        "min": 138858101,
+        "iqr": 6713898.25,
+        "p95": 162006919.05,
+        "ci95": [
+          138858101,
+          164197554
+        ],
+        "cv": 0.0693,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1757184,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4288512,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/extended-const/relocated-data-segments": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "checksum mismatch: expected [3092684229], got [714430917]",
       "sha256": "703218273c0811c362f7a1250f04963ed84c0d123a6b891ce599a5f4280b22d7",
       "bytes": 295,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/array-bulk-copy-fill": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5E",
       "sha256": "ae3044ac63bba9ba1d4a41322da16129c6a868f9631951423b5c3890ae3b523f",
       "bytes": 204,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/array-i32-shellsort": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5E",
       "sha256": "47c0fd143bcf40d163642bebfaebac5eb82940ebbbc9f448dfc308b9c178d073",
       "bytes": 369,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/binary-tree-build-sum": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
       "sha256": "ece5f05de4e9d46e2c069610e9debb1cfa85d419137bd7683ff877d3de8ee025",
       "bytes": 267,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/closure-env-dispatch": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x4E",
       "sha256": "1e99602a14a074403ca496c6e15a18185f58245a8d3a976ca49476f006514705",
       "bytes": 280,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/gc-graph-bfs": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x4E",
       "sha256": "1c96c7ef112504c344248c347737944ff5520c14b0bb3a7cff2b5815457e81bf",
       "bytes": 542,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/i31-tagged-values": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
       "sha256": "c6ded4867ca8637d1fb660c144ff6d85ee96cacc5c2a79c634b812210941d7fe",
       "bytes": 292,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/linked-list-reverse-map": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
       "sha256": "5d526f05cbc76651c9d43f987e2833fb7c5bf5bc8b17b2724f681d8394c72acc",
       "bytes": 325,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/struct-alloc-churn": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
       "sha256": "21faf909b33b3533c944fbdcaf710e623944aef0f95e17e6fcb22a39161c5ab6",
       "bytes": 150,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/struct-field-get-set": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5F",
       "sha256": "84b374ddaa4083bff0cfd644202ca682d1963e5862825498d93bf45c3b343a37",
       "bytes": 206,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/gc/subtyping-ast-eval": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x4E",
       "sha256": "4938faf81221689b1d678f0d29430e8f5c2368f000ff35b255f93318804892ff",
       "bytes": 434,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/memory64/mem64-bulk-copy-fill": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "7dc9ba0a974deb281cfbf8f6d65e3e06c5e8d6b8c11c334b1b3a8dfbed218587",
       "bytes": 146,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2333107,
+        "min": 2212167,
+        "iqr": 486428.5,
+        "p95": 3099832.3,
+        "ci95": [
+          2212167,
+          3185024
+        ],
+        "cv": 0.2058,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 16363.71,
+      "inst": {
+        "med": 4298,
+        "min": 3878,
+        "iqr": 550.5,
+        "p95": 4910.9,
+        "ci95": [
+          3878,
+          4979
+        ],
+        "cv": 0.1267,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 310089,
+        "min": 288607,
+        "iqr": 12198.5,
+        "p95": 312712.5,
+        "ci95": [
+          288607,
+          313004
+        ],
+        "cv": 0.0438,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 262368,
+        "min": 229305,
+        "iqr": 11787.75,
+        "p95": 276782.95,
+        "ci95": [
+          247149,
+          263760
+        ],
+        "cv": 0.0584,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 180318464,
+        "min": 161433618,
+        "iqr": 13750363,
+        "p95": 188072756,
+        "ci95": [
+          161433618,
+          188934344
+        ],
+        "cv": 0.0795,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-hash-table": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "6375c8720a5b50f2f4c727b9befb04e268837b39b186cdd12a5f08567c7dfb2c",
       "bytes": 357,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2410093,
+        "min": 2361350,
+        "iqr": 159508,
+        "p95": 2653338.7,
+        "ci95": [
+          2361350,
+          2680366
+        ],
+        "cv": 0.0692,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 6912.98,
+      "inst": {
+        "med": 3998,
+        "min": 3888,
+        "iqr": 455.5,
+        "p95": 4718.9,
+        "ci95": [
+          3888,
+          4799
+        ],
+        "cv": 0.1176,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 240286,
+        "min": 238532,
+        "iqr": 927,
+        "p95": 240376,
+        "ci95": [
+          238532,
+          240386
+        ],
+        "cv": 0.0043,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 216375.5,
+        "min": 212463,
+        "iqr": 10117.25,
+        "p95": 229458,
+        "ci95": [
+          212553,
+          223604.5
+        ],
+        "cv": 0.031,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 170686306,
+        "min": 168039634,
+        "iqr": 5123097,
+        "p95": 177525875.8,
+        "ci95": [
+          168039634,
+          178285828
+        ],
+        "cv": 0.0309,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-random-gather": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "c093d0c23979b8c17758bfe56d32f4c7ea05573076fa869df25083ea3af30f7b",
       "bytes": 221,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2330142,
+        "min": 2215013,
+        "iqr": 198902.5,
+        "p95": 2584550.4,
+        "ci95": [
+          2215013,
+          2612818
+        ],
+        "cv": 0.0858,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 10796.68,
+      "inst": {
+        "med": 5200,
+        "min": 3507,
+        "iqr": 2820,
+        "p95": 8752.3,
+        "ci95": [
+          3507,
+          9147
+        ],
+        "cv": 0.4863,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 382386,
+        "min": 361556,
+        "iqr": 19321.5,
+        "p95": 398417.7,
+        "ci95": [
+          361556,
+          400199
+        ],
+        "cv": 0.0507,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 278809,
+        "min": 270604,
+        "iqr": 7720,
+        "p95": 287193.15,
+        "ci95": [
+          273774,
+          281519
+        ],
+        "cv": 0.0207,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 173663286,
+        "min": 170735710,
+        "iqr": 18349279,
+        "p95": 204057169.8,
+        "ci95": [
+          170735710,
+          207434268
+        ],
+        "cv": 0.1109,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1777664,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4308992,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-sequential-sum": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "444b3fa3bb1b6864bcde1862a252107ad843385c16698bc319d5ea5c434e6077",
       "bytes": 200,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1970208,
+        "min": 1689606,
+        "iqr": 172131.5,
+        "p95": 2027502.9,
+        "ci95": [
+          1689606,
+          2033869
+        ],
+        "cv": 0.0965,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 10087.46,
+      "inst": {
+        "med": 3737,
+        "min": 3276,
+        "iqr": 281,
+        "p95": 3827.9,
+        "ci95": [
+          3276,
+          3838
+        ],
+        "cv": 0.0828,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 472166,
+        "min": 463049,
+        "iqr": 8080,
+        "p95": 478504.7,
+        "ci95": [
+          463049,
+          479209
+        ],
+        "cv": 0.0172,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 398501,
+        "min": 392154,
+        "iqr": 12484,
+        "p95": 418071.35,
+        "ci95": [
+          393311,
+          414611.5
+        ],
+        "cv": 0.0243,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 146008249,
+        "min": 145948125,
+        "iqr": 2995765,
+        "p95": 151346514.4,
+        "ci95": [
+          145948125,
+          151939655
+        ],
+        "cv": 0.0233,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1757184,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4288512,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/memory64/mem64-shellsort": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "5f6778c9c155516ba1ecab09ffc926346cdbdf0aecf707a5874fddfa63f2e2f8",
       "bytes": 358,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2508130,
+        "min": 2440691,
+        "iqr": 100972,
+        "p95": 2629184.5,
+        "ci95": [
+          2440691,
+          2642635
+        ],
+        "cv": 0.0406,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 7174.09,
+      "inst": {
+        "med": 3728,
+        "min": 2655,
+        "iqr": 546,
+        "p95": 3745.1,
+        "ci95": [
+          2655,
+          3747
+        ],
+        "cv": 0.1851,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1000970,
+        "min": 999406,
+        "iqr": 9162.5,
+        "p95": 1016054.9,
+        "ci95": [
+          999406,
+          1017731
+        ],
+        "cv": 0.0101,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 993845.5,
+        "min": 983997,
+        "iqr": 9918.25,
+        "p95": 1003286.75,
+        "ci95": [
+          988270,
+          999406
+        ],
+        "cv": 0.0065,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 171945437,
+        "min": 171174373,
+        "iqr": 10837754.5,
+        "p95": 190759437.5,
+        "ci95": [
+          171174373,
+          192849882
+        ],
+        "cv": 0.0688,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/memory64/table64-indirect-dispatch": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "d94f345fe922901b95a9769ad48a415d6f4c8185278ffe3c1975d38094c1a8d2",
       "bytes": 204,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2396578,
+        "min": 2136925,
+        "iqr": 159272,
+        "p95": 2449579.9,
+        "ci95": [
+          2136925,
+          2455469
+        ],
+        "cv": 0.0728,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 12029.88,
+      "inst": {
+        "med": 2916,
+        "min": 2815,
+        "iqr": 2881,
+        "p95": 8010.9,
+        "ci95": [
+          2815,
+          8577
+        ],
+        "cv": 0.6915,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 289058,
+        "min": 286654,
+        "iqr": 2980.5,
+        "p95": 292259.3,
+        "ci95": [
+          286654,
+          292615
+        ],
+        "cv": 0.0104,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 284540,
+        "min": 280202,
+        "iqr": 5636,
+        "p95": 290924.5,
+        "ci95": [
+          281795,
+          287937
+        ],
+        "cv": 0.0137,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 157526736,
+        "min": 156781692,
+        "iqr": 1224313.5,
+        "p95": 159059960.7,
+        "ci95": [
+          156781692,
+          159230319
+        ],
+        "cv": 0.008,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1785856,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4317184,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/multi-memory/cross-mem-bulk-copy": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
       "sha256": "c282af17a682f478217c7aed26288281761c5b4dcbff6af9cbcc93f5dcae688e",
       "bytes": 203,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/multi-memory/dual-mem-stream-filter": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
       "sha256": "2e04e3dca4a1892846f36ca08accc8c0f98615bbbea8b843df9a371a7fd76a3a",
       "bytes": 268,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/multi-memory/mem-sandbox-checksum": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
       "sha256": "f263e3fc8650fead773149b7899150ffe5c719604ad0f17a5f565c47fe9cbf3c",
       "bytes": 269,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/multi-memory/quad-mem-interleaved-access": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
       "sha256": "6ea646c1238d913950a9b20133ed2780cd75f564970343f1d7d6a2643a30b3e7",
       "bytes": 320,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/multi-memory/triple-mem-soa-join": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: multiple memories not supported",
       "sha256": "d6492425d4a897abc4c98188ce47cd0591fbc6f57524d9dd9375640f7bd68863",
       "bytes": 288,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/multi-value/block-if-multi-select": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "c9c40371bb90ab8ebc35d5df741678d316c74ad15278a89512c55d95305f4e4b",
       "bytes": 182,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2046333,
+        "min": 1952825,
+        "iqr": 181344.5,
+        "p95": 2288595.9,
+        "ci95": [
+          1952825,
+          2315514
+        ],
+        "cv": 0.0895,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 11513.43,
+      "inst": {
+        "med": 180,
+        "min": 60,
+        "iqr": 65.5,
+        "p95": 189.9,
+        "ci95": [
+          60,
+          191
+        ],
+        "cv": 0.5058,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 244073,
+        "min": 240356,
+        "iqr": 7038.5,
+        "p95": 253397,
+        "ci95": [
+          240356,
+          254433
+        ],
+        "cv": 0.0296,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 237471,
+        "min": 235097,
+        "iqr": 11482,
+        "p95": 251006.4,
+        "ci95": [
+          235116,
+          246988.5
+        ],
+        "cv": 0.0273,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 161466001,
+        "min": 143657827,
+        "iqr": 21894948,
+        "p95": 184849550.8,
+        "ci95": [
+          143657827,
+          187447723
+        ],
+        "cv": 0.1341,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1777664,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4308992,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/complex-fft-butterfly": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "3473a7a48cfde7e6e916841b0f12d20b7154f83ff83f3499b82682eb8dc28642",
       "bytes": 415,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2436964,
+        "min": 2399583,
+        "iqr": 79932,
+        "p95": 2547198.7,
+        "ci95": [
+          2399583,
+          2559447
+        ],
+        "cv": 0.0339,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 6013.14,
+      "inst": {
+        "med": 170,
+        "min": 140,
+        "iqr": 15.5,
+        "p95": 170.9,
+        "ci95": [
+          140,
+          171
+        ],
+        "cv": 0.1099,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1441125,
+        "min": 1437588,
+        "iqr": 6262,
+        "p95": 1449213.3,
+        "ci95": [
+          1437588,
+          1450112
+        ],
+        "cv": 0.0045,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1434632,
+        "min": 1421236,
+        "iqr": 7628.75,
+        "p95": 1441650.7,
+        "ci95": [
+          1430915,
+          1439681
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 170212920,
+        "min": 163904228,
+        "iqr": 6991256,
+        "p95": 177119358,
+        "ci95": [
+          163904228,
+          177886740
+        ],
+        "cv": 0.041,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1802240,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4333568,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/divmod-pair-calls": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "7e2fa450f2e57facdee82586499a31596e18acd775b2e7dc09142fed30105365",
       "bytes": 219,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2051582,
+        "min": 1982301,
+        "iqr": 36504.5,
+        "p95": 2054937.2,
+        "ci95": [
+          1982301,
+          2055310
+        ],
+        "cv": 0.0203,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 9592.79,
+      "inst": {
+        "med": 140,
+        "min": 60,
+        "iqr": 45,
+        "p95": 149,
+        "ci95": [
+          60,
+          150
+        ],
+        "cv": 0.4228,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 578448,
+        "min": 574741,
+        "iqr": 6141.5,
+        "p95": 586166.4,
+        "ci95": [
+          574741,
+          587024
+        ],
+        "cv": 0.0109,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 575341,
+        "min": 569270,
+        "iqr": 9582.5,
+        "p95": 585460.2,
+        "ci95": [
+          572396,
+          581995
+        ],
+        "cv": 0.0093,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 142597028,
+        "min": 140711678,
+        "iqr": 2355409.5,
+        "p95": 145139950.1,
+        "ci95": [
+          140711678,
+          145422497
+        ],
+        "cv": 0.0166,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1769472,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4300800,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/extended-gcd-triple": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "1cf69b3da29e50a99f2fa66d24438696a819be1a4224e18bf5068c175da2521a",
       "bytes": 245,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2041524,
+        "min": 2025393,
+        "iqr": 63856.5,
+        "p95": 2141947.8,
+        "ci95": [
+          2025393,
+          2153106
+        ],
+        "cv": 0.0335,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 8532.74,
+      "inst": {
+        "med": 70,
+        "min": 61,
+        "iqr": 150,
+        "p95": 331.9,
+        "ci95": [
+          61,
+          361
+        ],
+        "cv": 1.0406,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 937519,
+        "min": 935124,
+        "iqr": 3667,
+        "p95": 941964.1,
+        "ci95": [
+          935124,
+          942458
+        ],
+        "cv": 0.004,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 931873.5,
+        "min": 926337,
+        "iqr": 5088.75,
+        "p95": 938223.9,
+        "ci95": [
+          928571.34,
+          935576
+        ],
+        "cv": 0.0042,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 142434398,
+        "min": 140919593,
+        "iqr": 2500745.5,
+        "p95": 145572415.4,
+        "ci95": [
+          140919593,
+          145921084
+        ],
+        "cv": 0.0179,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1769472,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4300800,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/multi-value/loop-carried-fib-matrix": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "d30e6ae0e56fc2011d093d3e0373bd1c7256e34fa79b1df360614d36549bd397",
       "bytes": 149,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2269567,
+        "min": 2243257,
+        "iqr": 107499,
+        "p95": 2439386.2,
+        "ci95": [
+          2243257,
+          2458255
+        ],
+        "cv": 0.0505,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 15597.56,
+      "inst": {
+        "med": 161,
+        "min": 160,
+        "iqr": 5,
+        "p95": 169.1,
+        "ci95": [
+          160,
+          170
+        ],
+        "cv": 0.0337,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 184059,
+        "min": 183989,
+        "iqr": 15765,
+        "p95": 212373,
+        "ci95": [
+          183989,
+          215519
+        ],
+        "cv": 0.0935,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 183949,
+        "min": 179130,
+        "iqr": 4619,
+        "p95": 194082.8,
+        "ci95": [
+          182005,
+          188978
+        ],
+        "cv": 0.026,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 168315829,
+        "min": 164164290,
+        "iqr": 5116063.5,
+        "p95": 173788358.2,
+        "ci95": [
+          164164290,
+          174396417
+        ],
+        "cv": 0.0305,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1761280,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4292608,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/counter-hot-loop": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "9f33550b6af750d775eab7e015b9f5ce70d577b0472046f677ee024b0d159b22",
       "bytes": 267,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2213801,
+        "min": 2073915,
+        "iqr": 85031.5,
+        "p95": 2240960.3,
+        "ci95": [
+          2073915,
+          2243978
+        ],
+        "cv": 0.0417,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 8490.38,
+      "inst": {
+        "med": 151,
+        "min": 140,
+        "iqr": 40,
+        "p95": 213.1,
+        "ci95": [
+          140,
+          220
+        ],
+        "cv": 0.2546,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 443842,
+        "min": 438723,
+        "iqr": 9503,
+        "p95": 456340.3,
+        "ci95": [
+          438723,
+          457729
+        ],
+        "cv": 0.022,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 441673,
+        "min": 434875,
+        "iqr": 10800.75,
+        "p95": 455859.6,
+        "ci95": [
+          438723,
+          453900.43
+        ],
+        "cv": 0.0166,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 155933043,
+        "min": 155261558,
+        "iqr": 15495463.5,
+        "p95": 183220540.8,
+        "ci95": [
+          155261558,
+          186252485
+        ],
+        "cv": 0.1068,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1789952,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4321280,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/fp-pid-controller": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "8239bd0f387a9e5eb88b031a588f0970033d7e09ea25d1901ce0277eeb175873",
       "bytes": 458,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2336724,
+        "min": 2193502,
+        "iqr": 127723,
+        "p95": 2437725.6,
+        "ci95": [
+          2193502,
+          2448948
+        ],
+        "cv": 0.055,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 5224.47,
+      "inst": {
+        "med": 171,
+        "min": 141,
+        "iqr": 30,
+        "p95": 198,
+        "ci95": [
+          141,
+          201
+        ],
+        "cv": 0.1754,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1843758,
+        "min": 1839080,
+        "iqr": 22748,
+        "p95": 1880494.2,
+        "ci95": [
+          1839080,
+          1884576
+        ],
+        "cv": 0.0135,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1843899,
+        "min": 1837417,
+        "iqr": 34015,
+        "p95": 1882507.8,
+        "ci95": [
+          1839080,
+          1880839
+        ],
+        "cv": 0.0103,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 2,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 146719568,
+        "min": 145489184,
+        "iqr": 3489717,
+        "p95": 151893713,
+        "ci95": [
+          145489184,
+          152468618
+        ],
+        "cv": 0.0251,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1794048,
+      "exec_rss_delta": 720896,
+      "peak_rss": 4325376,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/lexer-cursor-state": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "775f30a13046ab9a002d23dd44960db2c99601a5e319ea804f75f58d22bb791c",
       "bytes": 482,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2423399,
+        "min": 2331965,
+        "iqr": 132929.25,
+        "p95": 2567165.75,
+        "ci95": [
+          2343091,
+          2545960.5
+        ],
+        "cv": 0.0407,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 5148.47,
+      "inst": {
+        "med": 3722,
+        "min": 2955,
+        "iqr": 488.25,
+        "p95": 4095.25,
+        "ci95": [
+          3160.5,
+          4052.5
+        ],
+        "cv": 0.1179,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 393727,
+        "min": 379199,
+        "iqr": 7053,
+        "p95": 399097.6,
+        "ci95": [
+          379199,
+          400350
+        ],
+        "cv": 0.0206,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 356371,
+        "min": 341868,
+        "iqr": 30132.5,
+        "p95": 402436.75,
+        "ci95": [
+          348713.6,
+          382170
+        ],
+        "cv": 0.096,
+        "launches": 6,
+        "n": 24,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 148351486,
+        "min": 146475846,
+        "iqr": 3822393,
+        "p95": 151777945.2,
+        "ci95": [
+          146475846,
+          152036087
+        ],
+        "cv": 0.0162,
+        "launches": 5,
+        "n": 5,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1830912,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4362240,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/mutable-globals/xorshift-prng-state": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "6eb601c45dcb0aae388036a88d6805fc5d777743f8c00de2197d13cfdab1dfe2",
       "bytes": 258,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2107820,
+        "min": 2002059,
+        "iqr": 121184.5,
+        "p95": 2230767.2,
+        "ci95": [
+          2002059,
+          2244428
+        ],
+        "cv": 0.0574,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 8365.92,
+      "inst": {
+        "med": 60,
+        "min": 60,
+        "iqr": 295.5,
+        "p95": 591.9,
+        "ci95": [
+          60,
+          651
+        ],
+        "cv": 1.3277,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 219156,
+        "min": 214908,
+        "iqr": 16321,
+        "p95": 244710.6,
+        "ci95": [
+          214908,
+          247550
+        ],
+        "cv": 0.0781,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 212168,
+        "min": 201863,
+        "iqr": 7599.5,
+        "p95": 229253.45,
+        "ci95": [
+          201883,
+          222427
+        ],
+        "cv": 0.0443,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 148361334,
+        "min": 145339149,
+        "iqr": 11496360,
+        "p95": 166334815.5,
+        "ci95": [
+          145339149,
+          168331869
+        ],
+        "cv": 0.0811,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1761280,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4292608,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/externref-slot-ring": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "74bd2f2371fe5d62db564e625a4dbdc93f98200f1667f3e1356ee54fe1373fd7",
       "bytes": 166,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1930262,
+        "min": 1914653,
+        "iqr": 20834.5,
+        "p95": 1953716,
+        "ci95": [
+          1914653,
+          1956322
+        ],
+        "cv": 0.0109,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 11907.16,
+      "inst": {
+        "med": 1653,
+        "min": 1453,
+        "iqr": 3992.5,
+        "p95": 8659.5,
+        "ci95": [
+          1453,
+          9438
+        ],
+        "cv": 1.089,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 121852,
+        "min": 120028,
+        "iqr": 1092,
+        "p95": 122176,
+        "ci95": [
+          120028,
+          122212
+        ],
+        "cv": 0.0096,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 116396,
+        "min": 115750,
+        "iqr": 3415,
+        "p95": 129912.5,
+        "ci95": [
+          115890,
+          121852
+        ],
+        "cv": 0.0552,
+        "launches": 3,
+        "n": 12,
+        "outliers_removed": 1,
+        "warmup": "flat",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 145155791,
+        "min": 143472708,
+        "iqr": 5748693,
+        "p95": 153988663.7,
+        "ci95": [
+          143472708,
+          154970094
+        ],
+        "cv": 0.042,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1744896,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4276224,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/funcref-select-pipeline": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "ed8a0f4e482ac35e8cce69a08c86be36d36d3bbfd04b8a4469f54f27e5470612",
       "bytes": 239,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2137806,
+        "min": 2105395,
+        "iqr": 25100,
+        "p95": 2153640.45,
+        "ci95": [
+          2105395,
+          2154939
+        ],
+        "cv": 0.0102,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 9159.47,
+      "inst": {
+        "med": 205.5,
+        "min": 200,
+        "iqr": 9.5,
+        "p95": 210.85,
+        "ci95": [
+          200,
+          211
+        ],
+        "cv": 0.0282,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 674314.5,
+        "min": 672096,
+        "iqr": 4313,
+        "p95": 678140.9,
+        "ci95": [
+          672096,
+          678497
+        ],
+        "cv": 0.0045,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 676123,
+        "min": 660954,
+        "iqr": 41323,
+        "p95": 750765.6,
+        "ci95": [
+          671765,
+          715387
+        ],
+        "cv": 0.0497,
+        "launches": 4,
+        "n": 19,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 144613312,
+        "min": 140532808,
+        "iqr": 6788581.75,
+        "p95": 148036165.85,
+        "ci95": [
+          140532808,
+          148063019
+        ],
+        "cv": 0.0282,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/multi-table-call-indirect": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "f5993c26af2395e4d3f3462707005e8aa94927ffe0deda663ea63359a30ab4a5",
       "bytes": 395,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2411295,
+        "min": 2310434,
+        "iqr": 107619,
+        "p95": 2514234.3,
+        "ci95": [
+          2310434,
+          2525672
+        ],
+        "cv": 0.0446,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 6251.05,
+      "inst": {
+        "med": 2786,
+        "min": 2485,
+        "iqr": 310.5,
+        "p95": 3074,
+        "ci95": [
+          2485,
+          3106
+        ],
+        "cv": 0.1112,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 1461243,
+        "min": 1458338,
+        "iqr": 2664.5,
+        "p95": 1463424.6,
+        "ci95": [
+          1458338,
+          1463667
+        ],
+        "cv": 0.0018,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 1450803.5,
+        "min": 1444431,
+        "iqr": 7691.5,
+        "p95": 1462091.4,
+        "ci95": [
+          1446266.49,
+          1454708.58
+        ],
+        "cv": 0.0043,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 151968008,
+        "min": 151962277,
+        "iqr": 538968,
+        "p95": 152932992.5,
+        "ci95": [
+          151962277,
+          153040213
+        ],
+        "cv": 0.0041,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1875968,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4407296,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/table-get-set-churn": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "5dce9fdb12568d0c0ff5bcd1c6df85f3a6449d2c0461418b81386565f913c299",
       "bytes": 229,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2056362,
+        "min": 2046182,
+        "iqr": 16752,
+        "p95": 2077353.6,
+        "ci95": [
+          2046182,
+          2079686
+        ],
+        "cv": 0.0083,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 9195.26,
+      "inst": {
+        "med": 210,
+        "min": 171,
+        "iqr": 40,
+        "p95": 246.9,
+        "ci95": [
+          171,
+          251
+        ],
+        "cv": 0.1899,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 69121,
+        "min": 68510,
+        "iqr": 2389.5,
+        "p95": 72872.2,
+        "ci95": [
+          68510,
+          73289
+        ],
+        "cv": 0.037,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 67768.5,
+        "min": 64011,
+        "iqr": 6061,
+        "p95": 72859.35,
+        "ci95": [
+          65174,
+          71736
+        ],
+        "cv": 0.047,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 143422532,
+        "min": 142651249,
+        "iqr": 1479262.5,
+        "p95": 145391049.8,
+        "ci95": [
+          142651249,
+          145609774
+        ],
+        "cv": 0.0107,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/reference-types/table-grow-dynamic-dispatch": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "a9d514195c7da57416e79689b674a2dbd1db95fab43f76f8049ef8a3a64d7562",
       "bytes": 227,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2181069,
+        "min": 2145471,
+        "iqr": 129892,
+        "p95": 2382836.4,
+        "ci95": [
+          2145471,
+          2405255
+        ],
+        "cv": 0.0628,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 9838.83,
+      "inst": {
+        "med": 170,
+        "min": 151,
+        "iqr": 79.5,
+        "p95": 296,
+        "ci95": [
+          151,
+          310
+        ],
+        "cv": 0.4128,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 717972,
+        "min": 716078,
+        "iqr": 4824.5,
+        "p95": 724951.5,
+        "ci95": [
+          716078,
+          725727
+        ],
+        "cv": 0.0071,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 712852,
+        "min": 701972,
+        "iqr": 9423,
+        "p95": 721196.6,
+        "ci95": [
+          705859,
+          717972
+        ],
+        "cv": 0.0096,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 149647234,
+        "min": 147479622,
+        "iqr": 1954047,
+        "p95": 151213667.8,
+        "ci95": [
+          147479622,
+          151387716
+        ],
+        "cv": 0.0131,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1789952,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4321280,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/relaxed-simd/f32x4-fma-gemm": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x557c83c8340, 0x557c8416240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x557c83c8340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x557c83c8340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x557c83440b0}, {0x5de418, 0x557c83440b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "9ce532ff4b016c9fc2f4b9fcf91704b0c5a20549553d99d496c03849774b3cfc",
       "bytes": 418,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/f32x4-relaxed-minmax-clamp": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x2a43a50b0340, 0x2a43a5100240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x2a43a50b0340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x2a43a50b0340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x2a43a502c0b0}, {0x5de418, 0x2a43a502c0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "a24d486ed122a5ae97d91d9b1be83b3441266d2f60f83e0c831520e9904d7545",
       "bytes": 329,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/f64x2-fma-poly": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x3f539bc62340, 0x3f539bcb0240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x3f539bc62340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x3f539bc62340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x3f539bbde0b0}, {0x5de418, 0x3f539bbde0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "c339199ce7e25bc87a4c3e7e41b5387d1ad9948ba2c16d8a562e9c4f60e5a523",
       "bytes": 402,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/i32x4-dot-i8x16-quantized": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x3d5979a3c340, 0x3d5979a8c240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x3d5979a3c340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x3d5979a3c340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x3d59799b80b0}, {0x5de418, 0x3d59799b80b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "7a1e60ddec48d3fd90213b320406c386b8fc2c5d7494b4305f6a699f7ba68c2c",
       "bytes": 326,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/i8x16-relaxed-swizzle-lut": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x1c7cc86e6340, 0x1c7cc8736240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x1c7cc86e6340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x1c7cc86e6340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x1c7cc86620b0}, {0x5de418, 0x1c7cc86620b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "97a55980c8e49837c314a13c88e1e7d8e729f53db3fdcf3f65d516fd7f678a4b",
       "bytes": 342,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/relaxed-simd/v128-relaxed-laneselect-sort": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xa0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x229c4acc2340, 0x229c4ad12240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x229c4acc2340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x229c4acc2340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x229c4ac3e0b0}, {0x5de418, 0x229c4ac3e0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "7b8c141cdb5b0ad139c754719eb9a51426756b70664d345637b73c006d613d2c",
       "bytes": 293,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/saturating-float-to-int/audio-softclip-pcm": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "737fb4e1398c11cb1bc2c382dddc3f493d7c079724de8cb60a0e767b703b24c6",
       "bytes": 229,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2077592,
+        "min": 2042366,
+        "iqr": 57869.5,
+        "p95": 2150053.7,
+        "ci95": [
+          2042366,
+          2158105
+        ],
+        "cv": 0.0284,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 9290.19,
+      "inst": {
+        "med": 3326,
+        "min": 3086,
+        "iqr": 205,
+        "p95": 3479,
+        "ci95": [
+          3086,
+          3496
+        ],
+        "cv": 0.0624,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 689798,
+        "min": 668668,
+        "iqr": 11392,
+        "p95": 691286.6,
+        "ci95": [
+          668668,
+          691452
+        ],
+        "cv": 0.0186,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 600960.5,
+        "min": 582215,
+        "iqr": 21943.75,
+        "p95": 620468.45,
+        "ci95": [
+          584564,
+          617912
+        ],
+        "cv": 0.0232,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 148851935,
+        "min": 147058022,
+        "iqr": 9428215.5,
+        "p95": 164208201.2,
+        "ci95": [
+          147058022,
+          165914453
+        ],
+        "cv": 0.0676,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1781760,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4313088,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/saturating-float-to-int/f32-trunc-sat-clamp": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "11d9216b31d2c822d1253ead97a8b6395920b90e1866cb408b2bb0dbfbafe7a2",
       "bytes": 168,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1974958,
+        "min": 1969537,
+        "iqr": 52364.5,
+        "p95": 2064335.2,
+        "ci95": [
+          1969537,
+          2074266
+        ],
+        "cv": 0.0294,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 12037.84,
+      "inst": {
+        "med": 60,
+        "min": 60,
+        "iqr": 45,
+        "p95": 141,
+        "ci95": [
+          60,
+          150
+        ],
+        "cv": 0.5774,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 677095,
+        "min": 646035,
+        "iqr": 18585.5,
+        "p95": 682594.9,
+        "ci95": [
+          646035,
+          683206
+        ],
+        "cv": 0.0298,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 589709,
+        "min": 551236,
+        "iqr": 53094.5,
+        "p95": 642153,
+        "ci95": [
+          566796,
+          622290
+        ],
+        "cv": 0.0545,
+        "launches": 3,
+        "n": 11,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 146869071,
+        "min": 138483402,
+        "iqr": 4475381,
+        "p95": 147377654.7,
+        "ci95": [
+          138483402,
+          147434164
+        ],
+        "cv": 0.0347,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1753088,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4284416,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/saturating-float-to-int/f64-trunc-sat-clamp": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "d98f0b0577350e4c80ca8a4b6e40bb6d85ab9ef49f203cf99faddfa7826a8919",
       "bytes": 335,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2317808,
+        "min": 2233548,
+        "iqr": 45650,
+        "p95": 2382425.75,
+        "ci95": [
+          2260278.5,
+          2366901.5
+        ],
+        "cv": 0.024,
+        "launches": 6,
+        "n": 6
+      },
+      "compile_us_per_kb": 7084.88,
+      "inst": {
+        "med": 3176.5,
+        "min": 2955,
+        "iqr": 418.5,
+        "p95": 3684.5,
+        "ci95": [
+          2970.5,
+          3622
+        ],
+        "cv": 0.0957,
+        "launches": 6,
+        "n": 6
+      },
+      "first": {
+        "med": 427976.5,
+        "min": 379681,
+        "iqr": 28733.75,
+        "p95": 470520.25,
+        "ci95": [
+          393923,
+          461500.5
+        ],
+        "cv": 0.0787,
+        "launches": 6,
+        "n": 6
+      },
+      "steady": {
+        "med": 375994,
+        "min": 347750,
+        "iqr": 35316,
+        "p95": 421384,
+        "ci95": [
+          353712,
+          390470.5
+        ],
+        "cv": 0.0634,
+        "launches": 6,
+        "n": 25,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 157727872,
+        "min": 152245435,
+        "iqr": 9826400.5,
+        "p95": 168834471.25,
+        "ci95": [
+          154217136.5,
+          168684263.5
+        ],
+        "cv": 0.0432,
+        "launches": 6,
+        "n": 6
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1810432,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4341760,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/saturating-float-to-int/hdr-tonemap-quantize": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "c783f49e612c3491fbd370304cf0fddf45d03c3e12149cb8f32a19dd2aea57df",
       "bytes": 324,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2307639,
+        "min": 2250521,
+        "iqr": 54783.5,
+        "p95": 2354843.1,
+        "ci95": [
+          2250521,
+          2360088
+        ],
+        "cv": 0.0238,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 7293.28,
+      "inst": {
+        "med": 3606,
+        "min": 3587,
+        "iqr": 741.5,
+        "p95": 4923.6,
+        "ci95": [
+          3587,
+          5070
+        ],
+        "cv": 0.2081,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 693436,
+        "min": 658499,
+        "iqr": 26415.5,
+        "p95": 709540.6,
+        "ci95": [
+          658499,
+          711330
+        ],
+        "cv": 0.0391,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 501351,
+        "min": 494668,
+        "iqr": 15603.75,
+        "p95": 530896.65,
+        "ci95": [
+          497404,
+          522872
+        ],
+        "cv": 0.0265,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 153966139,
+        "min": 151758001,
+        "iqr": 3365299.5,
+        "p95": 158036353.9,
+        "ci95": [
+          151758001,
+          158488600
+        ],
+        "cv": 0.0222,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1798144,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4329472,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/delta-varint-decode": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "2850c7bcd32d23518b69f3e6d126d072ba1ced37ce7b6169855663ed270b2561",
       "bytes": 265,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2113240,
+        "min": 2092230,
+        "iqr": 55936,
+        "p95": 2195015.8,
+        "ci95": [
+          2092230,
+          2204102
+        ],
+        "cv": 0.0278,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 8165.88,
+      "inst": {
+        "med": 2936,
+        "min": 2635,
+        "iqr": 245.5,
+        "p95": 3107,
+        "ci95": [
+          2635,
+          3126
+        ],
+        "cv": 0.0854,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 149955,
+        "min": 146528,
+        "iqr": 6677.5,
+        "p95": 158890.2,
+        "ci95": [
+          146528,
+          159883
+        ],
+        "cv": 0.0456,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 136800,
+        "min": 135036,
+        "iqr": 4729,
+        "p95": 146848.8,
+        "ci95": [
+          135908,
+          142541
+        ],
+        "cv": 0.0301,
+        "launches": 3,
+        "n": 13,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 148357617,
+        "min": 145583993,
+        "iqr": 12301634,
+        "p95": 168004296.6,
+        "ci95": [
+          145583993,
+          170187261
+        ],
+        "cv": 0.0871,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1773568,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4304896,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/i32-extend-throughput": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "d1bfbeb09f0fc654aa968f7400f840320c13c6ce23e41704189d2144bfd2fb23",
       "bytes": 154,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1946343,
+        "min": 1916907,
+        "iqr": 22528,
+        "p95": 1960401,
+        "ci95": [
+          1916907,
+          1961963
+        ],
+        "cv": 0.0118,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 12941.92,
+      "inst": {
+        "med": 140,
+        "min": 61,
+        "iqr": 39.5,
+        "p95": 140,
+        "ci95": [
+          61,
+          140
+        ],
+        "cv": 0.4013,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 496853,
+        "min": 490420,
+        "iqr": 7624.5,
+        "p95": 504787.4,
+        "ci95": [
+          490420,
+          505669
+        ],
+        "cv": 0.0154,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 489733.5,
+        "min": 485421,
+        "iqr": 6114,
+        "p95": 500420.95,
+        "ci95": [
+          486673,
+          496853
+        ],
+        "cv": 0.0106,
+        "launches": 3,
+        "n": 14,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 141458235,
+        "min": 141458156,
+        "iqr": 4579860.5,
+        "p95": 149701912.8,
+        "ci95": [
+          141458156,
+          150617877
+        ],
+        "cv": 0.0366,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1732608,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4263936,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/i64-extend-throughput": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "2a5840b4901e97a29a91878032600557de31fc06de674f02e06843ea4226a24e",
       "bytes": 168,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1927858,
+        "min": 1919823,
+        "iqr": 82777,
+        "p95": 2069625.1,
+        "ci95": [
+          1919823,
+          2085377
+        ],
+        "cv": 0.0472,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 11750.75,
+      "inst": {
+        "med": 140,
+        "min": 140,
+        "iqr": 0,
+        "p95": 140,
+        "ci95": [
+          140,
+          140
+        ],
+        "cv": 0,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 421410,
+        "min": 419155,
+        "iqr": 1553,
+        "p95": 422175.9,
+        "ci95": [
+          419155,
+          422261
+        ],
+        "cv": 0.0038,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 418253,
+        "min": 414817,
+        "iqr": 6928,
+        "p95": 424684.3,
+        "ci95": [
+          414817,
+          422095.25
+        ],
+        "cv": 0.0097,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 141589205,
+        "min": 138714207,
+        "iqr": 2908810,
+        "p95": 144237564.8,
+        "ci95": [
+          138714207,
+          144531827
+        ],
+        "cv": 0.0205,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1748992,
+      "exec_rss_delta": 790528,
+      "peak_rss": 4280320,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/sign-extension/pcm-audio-mix": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "45a82f4adf972d783081951989d91e892cec858415e633a509cb7f654f30af76",
       "bytes": 254,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2122517,
+        "min": 2116245,
+        "iqr": 148542.5,
+        "p95": 2384248.7,
+        "ci95": [
+          2116245,
+          2413330
+        ],
+        "cv": 0.0766,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 8556.92,
+      "inst": {
+        "med": 3747,
+        "min": 3547,
+        "iqr": 220.5,
+        "p95": 3963.9,
+        "ci95": [
+          3547,
+          3988
+        ],
+        "cv": 0.0587,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 223975,
+        "min": 219957,
+        "iqr": 4063,
+        "p95": 227672.2,
+        "ci95": [
+          219957,
+          228083
+        ],
+        "cv": 0.0181,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 213375,
+        "min": 208285,
+        "iqr": 3035,
+        "p95": 225469.8,
+        "ci95": [
+          208296,
+          219547
+        ],
+        "cv": 0.0266,
+        "launches": 3,
+        "n": 13,
+        "outliers_removed": 1,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 151806101,
+        "min": 148431778,
+        "iqr": 1881765.5,
+        "p95": 152156388.2,
+        "ci95": [
+          148431778,
+          152195309
+        ],
+        "cv": 0.0137,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1777664,
+      "exec_rss_delta": 696320,
+      "peak_rss": 4308992,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/simd/f32x4-dot-product": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xc0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x65ee597c340, 0x65ee59ca240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x65ee597c340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x65ee597c340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x65ee58f80b0}, {0x5de418, 0x65ee58f80b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "70841e8dceb9d60c93570ee489ef909e3420d7b90ddbb0c8a813b927b310a431",
       "bytes": 285,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/f32x4-matmul-4x4": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x2607bd860340, 0x2607bd8ae240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x2607bd860340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x2607bd860340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x2607bd7dc0b0}, {0x5de418, 0x2607bd7dc0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "fedeb86c6c26f6c887deee84b427e28c6fc53d7fb10da3e3a1089d561dd156b3",
       "bytes": 426,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/f32x4-minmax-clamp-blur": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x2a18e2308340, 0x2a18e2356240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x2a18e2308340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x2a18e2308340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x2a18e22840b0}, {0x5de418, 0x2a18e22840b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "a7c65bede9310eecc31baab7b153e6fe758984cc4fd85f4fccef99111debf3ee",
       "bytes": 376,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/f64x2-nbody-step": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xc0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x17b055412340, 0x17b055460240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x17b055412340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x17b055412340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x17b05538e0b0}, {0x5de418, 0x17b05538e0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "697b6e6fadb08def3736c6276dd6dea9d49878ba5f6760eb8f30d1e11c3ac0fa",
       "bytes": 369,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/i16x8-fir-filter": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x35787a058340, 0x35787a0a6240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x35787a058340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x35787a058340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x357879fd40b0}, {0x5de418, 0x357879fd40b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "f21e2d4bc73fe3a3124fc77fd167f5265eac9712c557db7ec183c20547311bd8",
       "bytes": 338,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/i16x8-rgba-grayscale": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xa0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x3809040c6340, 0x380904114240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x3809040c6340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x3809040c6340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x3809040420b0}, {0x5de418, 0x3809040420b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "2f4eb53f46bc44511ea66cb9d1ea73d7786ffaa1188150aae8ec9454743d41c5",
       "bytes": 363,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/i32x4-chacha-quarter": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xc0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x914594e340, 0x914599c240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x914594e340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x914594e340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x91458ca0b0}, {0x5de418, 0x91458ca0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "5ce7518064013415b9e2675634fe955e804ed26e22d834625cb92b0cb6c2aa5e",
       "bytes": 380,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/i64x2-bitmix-hash": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xc0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x1d5d86812340, 0x1d5d86860240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x1d5d86812340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x1d5d86812340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x1d5d8678e0b0}, {0x5de418, 0x1d5d8678e0b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "6ba9979e06fb00c2d696aa3ddcfab7326b10d4c1c26d23258d6b5fdfa9c71dc5",
       "bytes": 271,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/i8x16-ascii-utf8-scan": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x3d8f591cc340, 0x3d8f5921a240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x3d8f591cc340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x3d8f591cc340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x3d8f591480b0}, {0x5de418, 0x3d8f591480b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "12a573a7a9c73554e45385cb2deeec9f3eff17dc181ee621a552c8ba012e1009",
       "bytes": 329,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/i8x16-swizzle-lut": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x3b21395fa340, 0x3b2139648240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x3b21395fa340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x3b21395fa340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x3b21395760b0}, {0x5de418, 0x3b21395760b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "b7f593b52d160fd1d7156474ea462adf8331a9d1aba1adccded38352889d9dea",
       "bytes": 340,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/v128-load-splat-stride": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x80?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x302650344340, 0x302650392240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x302650344340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x302650344340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x3026502c00b0}, {0x5de418, 0x3026502c00b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "6bbbbe433ca83e9039ee16983ff0fd607be6336790b5e16bf785a7044547fd73",
       "bytes": 295,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/simd/v128-shuffle-transpose": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x7B\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0xa0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x24913c6fc340, 0x24913c74a240)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x24913c6fc340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x24913c6fc340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x24913c6780b0}, {0x5de418, 0x24913c6780b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "8052e7188414b5bbb270cc41a75002ed477b18c9ed2fece8cacc0d28fd908bea",
       "bytes": 484,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/cont-bind-pipeline": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
       "sha256": "eddccd837c5372b57bc2ff7f988622fcc7448293c617bffa393b94247d2bd921",
       "bytes": 265,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/cooperative-scheduler-ring": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
       "sha256": "b8bfb653e42aaba2773eafae4a810f9fc15632559708918230f5c27c0df8a6f0",
       "bytes": 354,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/generator-fibonacci-stream": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
       "sha256": "91a1de43eed6855685bf3ecc5d4ddc595eec1c054f8c1849c009f6cabe1927c6",
       "bytes": 254,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/stack-switching/suspend-resume-pingpong": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported form: 0x5D",
       "sha256": "52db3ba0f728ef409312b6705c5e265141b1b19510bc7eb3af88ed9c22e472a1",
       "bytes": 231,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/tail-call/bytecode-vm-threaded": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "1cdb5b1a037a9ddeb250da42ccb3cebd620590aba3993fdbd01b50a42f84b31c",
       "bytes": 661,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2979494,
+        "min": 2790665,
+        "iqr": 153461,
+        "p95": 3049386.6,
+        "ci95": [
+          2828938,
+          3017376
+        ],
+        "cv": 0.0328,
+        "launches": 9,
+        "n": 9
+      },
+      "compile_us_per_kb": 4615.74,
+      "inst": {
+        "med": 8757,
+        "min": 7955,
+        "iqr": 3676,
+        "p95": 13844.4,
+        "ci95": [
+          8366,
+          13797
+        ],
+        "cv": 0.2487,
+        "unstable": true,
+        "launches": 9,
+        "n": 9
+      },
+      "first": {
+        "med": 45000260.5,
+        "min": 44159976,
+        "iqr": 645489.75,
+        "p95": 45603635.55,
+        "ci95": [
+          44633905,
+          45359297
+        ],
+        "cv": 0.0112,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 1684937.5,
+        "min": 1567113,
+        "iqr": 213072,
+        "p95": 1947347.8,
+        "ci95": [
+          1615976,
+          1784216
+        ],
+        "cv": 0.0756,
+        "launches": 9,
+        "n": 32,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 202164838.5,
+        "min": 201009076,
+        "iqr": 3031042.75,
+        "p95": 208808654.2,
+        "ci95": [
+          201811429,
+          206962844
+        ],
+        "cv": 0.0152,
+        "launches": 8,
+        "n": 8,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1921024,
+      "exec_rss_delta": 26066944,
+      "peak_rss": 28598272,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/cps-accumulator-fold": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "4cbd625856b894eae76ae0e90865b245ce74ecfe305f11002048c0f5ec55641f",
       "bytes": 184,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2208826,
+        "min": 1950962,
+        "iqr": 195400.25,
+        "p95": 2536346,
+        "ci95": [
+          2189545,
+          2280247
+        ],
+        "cv": 0.0718,
+        "launches": 50,
+        "n": 50
+      },
+      "compile_us_per_kb": 12292.6,
+      "inst": {
+        "med": 140,
+        "min": 50,
+        "iqr": 89,
+        "p95": 170.65,
+        "ci95": [
+          130,
+          141
+        ],
+        "cv": 0.3731,
+        "unstable": true,
+        "launches": 48,
+        "n": 48,
+        "outliers_removed": 2
+      },
+      "first": {
+        "med": 49463595,
+        "min": 45612583,
+        "iqr": 2509955.25,
+        "p95": 52701987.95,
+        "ci95": [
+          49121361,
+          50047448
+        ],
+        "cv": 0.0387,
+        "launches": 50,
+        "n": 50
+      },
+      "steady": {
+        "med": 5378436,
+        "min": 2424290,
+        "iqr": 2602002.5,
+        "p95": 8189327.6,
+        "ci95": [
+          4736860.78,
+          6040091
+        ],
+        "cv": 0.3321,
+        "unstable": true,
+        "launches": 50,
+        "n": 155,
+        "warmup": "never_steadies",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 203664645,
+        "min": 188996040,
+        "iqr": 9029926,
+        "p95": 212536845.2,
+        "ci95": [
+          200868548,
+          205626289
+        ],
+        "cv": 0.031,
+        "launches": 49,
+        "n": 49,
+        "outliers_removed": 1
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1765376,
+      "exec_rss_delta": 61267968,
+      "peak_rss": 63799296,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/mutual-recursion-fsm": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "8555a55236300a0a03118702594135797062cd99929227526d02243bbfc054ef",
       "bytes": 438,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2395455.5,
+        "min": 2292359,
+        "iqr": 125080.5,
+        "p95": 2482001,
+        "ci95": [
+          2292359,
+          2488322
+        ],
+        "cv": 0.0377,
+        "launches": 4,
+        "n": 4
+      },
+      "compile_us_per_kb": 5600.33,
+      "inst": {
+        "med": 3371.5,
+        "min": 2755,
+        "iqr": 548.75,
+        "p95": 3597,
+        "ci95": [
+          2755,
+          3597
+        ],
+        "cv": 0.124,
+        "launches": 4,
+        "n": 4
+      },
+      "first": {
+        "med": 6561110,
+        "min": 6368514,
+        "iqr": 79555.75,
+        "p95": 6617605.9,
+        "ci95": [
+          6368514,
+          6625783
+        ],
+        "cv": 0.0171,
+        "launches": 4,
+        "n": 4
+      },
+      "steady": {
+        "med": 402433.5,
+        "min": 381434,
+        "iqr": 33874,
+        "p95": 448064.25,
+        "ci95": [
+          385001,
+          423789
+        ],
+        "cv": 0.0605,
+        "launches": 4,
+        "n": 14,
+        "warmup": "warms_up",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 156464860.5,
+        "min": 155008105,
+        "iqr": 3692406.5,
+        "p95": 164092835.1,
+        "ci95": [
+          155008105,
+          165307470
+        ],
+        "cv": 0.03,
+        "launches": 4,
+        "n": 4
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1826816,
+      "exec_rss_delta": 6516736,
+      "peak_rss": 9048064,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/return-call-countdown": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "234f8cea0ba8f0075a121c0eb9c484eff23c427b85b110e428ec945173b8781e",
       "bytes": 116,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1789676,
+        "min": 1509925,
+        "iqr": 199789.5,
+        "p95": 1897521.2,
+        "ci95": [
+          1509925,
+          1909504
+        ],
+        "cv": 0.1181,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 15798.52,
+      "inst": {
+        "med": 60,
+        "min": 60,
+        "iqr": 45.5,
+        "p95": 141.9,
+        "ci95": [
+          60,
+          151
+        ],
+        "cv": 0.5816,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 6680506,
+        "min": 6502259,
+        "iqr": 164622.5,
+        "p95": 6816404.2,
+        "ci95": [
+          6502259,
+          6831504
+        ],
+        "cv": 0.0247,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 168570,
+        "min": 168009,
+        "iqr": 350.25,
+        "p95": 169685.9,
+        "ci95": [
+          168099,
+          169291
+        ],
+        "cv": 0.0034,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 149075459,
+        "min": 146858702,
+        "iqr": 1180675.5,
+        "p95": 149205593.6,
+        "ci95": [
+          146858702,
+          149220053
+        ],
+        "cv": 0.0089,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1736704,
+      "exec_rss_delta": 6217728,
+      "peak_rss": 8749056,
+      "vm_bytes": 1324466176,
+      "checksum_ok": true
     },
     "feature-perf/tail-call/tail-call-multi-value": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "1a1848fa3455d18edeaa7df43283c41e20e7e326369f6f1d4cf870332598cd4f",
       "bytes": 158,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2041734,
+        "min": 1933579,
+        "iqr": 75895,
+        "p95": 2215163.6,
+        "ci95": [
+          2026897,
+          2078063
+        ],
+        "cv": 0.0352,
+        "launches": 45,
+        "n": 45,
+        "outliers_removed": 5
+      },
+      "compile_us_per_kb": 13232.5,
+      "inst": {
+        "med": 150,
+        "min": 130,
+        "iqr": 10,
+        "p95": 160.05,
+        "ci95": [
+          140,
+          150
+        ],
+        "cv": 0.0528,
+        "launches": 40,
+        "n": 40,
+        "outliers_removed": 10
+      },
+      "first": {
+        "med": 47502729,
+        "min": 43620923,
+        "iqr": 2734689,
+        "p95": 51209128.4,
+        "ci95": [
+          46847236,
+          48311784
+        ],
+        "cv": 0.0411,
+        "launches": 49,
+        "n": 49,
+        "outliers_removed": 1
+      },
+      "steady": {
+        "med": 1250458,
+        "min": 814886,
+        "iqr": 978203.75,
+        "p95": 3421841.3,
+        "ci95": [
+          1143554.7,
+          1419156.14
+        ],
+        "cv": 0.5159,
+        "unstable": true,
+        "launches": 50,
+        "n": 150,
+        "warmup": "never_steadies",
+        "warmup_idx": 2
+      },
+      "e2e": {
+        "med": 200250340.5,
+        "min": 192407434,
+        "iqr": 6316548.75,
+        "p95": 207182383.25,
+        "ci95": [
+          198327527.5,
+          201545980
+        ],
+        "cv": 0.0223,
+        "launches": 46,
+        "n": 46,
+        "outliers_removed": 4
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1777664,
+      "exec_rss_delta": 52457472,
+      "peak_rss": 54988800,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/threads/atomic-bitmap-bitset": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
       "sha256": "adb567d419716077549dd1740a80bbd4c3adda56d4fa28a73f0873e70847f1bc",
       "bytes": 215,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-cmpxchg-cas-loop": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
       "sha256": "e12a452c6a22adaf6b68e11af6290a381363779a3882da543b86d832d038a96a",
       "bytes": 237,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-load-store-seqcst": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
       "sha256": "6741949a41ae3c8f7911c06279fce6f13fb5c36bd0d20c2cf6447a834beb2556",
       "bytes": 192,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-rmw-add-throughput": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
       "sha256": "8f4c213170b3c6b6ab23093b0b3ebf7e8465f0b9fb92fc42e934416b7e9c65cb",
       "bytes": 144,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/threads/atomic-spinlock-queue": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: needs unsafe: unsupported atomic opcode",
       "sha256": "6b3f9ce6a26c0ba6eaf029777a68d74ab2696199e844020ef02c6717240b65db",
       "bytes": 285,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/br-on-null-option-chain": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported table type: 0x63",
       "sha256": "2f45247146c546695a4b9641a8a70fdad98700f248b401eda643c8eaef461dfc",
       "bytes": 239,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/call-ref-direct-loop": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "panic: unsupported type: 0x64\n\ngoroutine 1 [running]:\nmain.wasmType.ident(0x0?)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/types.go:45 +0x3b4\nmain.(*translator).readCodeForFunction(0x1478af5e6340, 0x1478af5763c0)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:70 +0x3d4\nmain.(*translator).readCodeSection(0x1478af5e6340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/code.go:25 +0xc5\nmain.(*translator).readSection(0x1478af5e6340)\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:370 +0x325\nmain.translate({0x5de3f8, 0x1478af5620b0}, {0x5de418, 0x1478af5620b8})\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/translate.go:126 +0x516\nmain.main()\n\t/root/go/pkg/mod/github.com/ncruces/wasm2go@v0.5.0/main.go:82 +0x4b2",
       "sha256": "48e945ccc7fcb8e85ce1fc02b2f027c0611b5496585fca82d271fb8177f51e1b",
       "bytes": 168,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/call-ref-polymorphic-map": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported type: 0x64",
       "sha256": "eb1af3d4b7f8a43ea9c378aaa99eb145b5f37c0764bb78e1ca895b7f010ca7c4",
       "bytes": 359,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/non-null-table-pipeline": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported table type: 0x40",
       "sha256": "7985770c142876969a0b29e765144edea615df1dec3035262f742a4a25ac9034",
       "bytes": 250,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/typed-function-references/return-call-ref-fsm": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "failed",
+      "error": "wasm2go: unsupported opcode: 0x15",
       "sha256": "2bd455c35a5acc38159c7e360784143850c9861503537906d6e98fa7d6fd90a6",
       "bytes": 221,
-      "baseline_rss": 2985984,
+      "baseline_rss": 2531328,
       "checksum_ok": false
     },
     "feature-perf/wide-arithmetic/i64-add128-chain": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "bf46a3306bdac6f6e7b080f31bf00b7a8f59a574582617ef85988c8bcf972ef3",
       "bytes": 193,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 1975859,
+        "min": 1908091,
+        "iqr": 56998,
+        "p95": 2017464.2,
+        "ci95": [
+          1908091,
+          2022087
+        ],
+        "cv": 0.0291,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 10483.31,
+      "inst": {
+        "med": 150,
+        "min": 140,
+        "iqr": 90.5,
+        "p95": 303.9,
+        "ci95": [
+          140,
+          321
+        ],
+        "cv": 0.4995,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 145696,
+        "min": 143342,
+        "iqr": 2835.5,
+        "p95": 148681.3,
+        "ci95": [
+          143342,
+          149013
+        ],
+        "cv": 0.0195,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 138232.5,
+        "min": 137421,
+        "iqr": 3730,
+        "p95": 145493.85,
+        "ci95": [
+          137431,
+          141288
+        ],
+        "cv": 0.0215,
+        "launches": 3,
+        "n": 14,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 152913963,
+        "min": 150296114,
+        "iqr": 2836364,
+        "p95": 155663354.1,
+        "ci95": [
+          150296114,
+          155968842
+        ],
+        "cv": 0.0185,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1761280,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4292608,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/wide-arithmetic/i64-mul-wide-throughput": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "1e2e5bdcdc8104480f94a1bb7e50137bc6e6e9ff3e77b3e080e21a482fe83e6a",
       "bytes": 179,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2061412,
+        "min": 2028629,
+        "iqr": 188523,
+        "p95": 2371248.7,
+        "ci95": [
+          2028629,
+          2405675
+        ],
+        "cv": 0.0965,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 11792.66,
+      "inst": {
+        "med": 151,
+        "min": 150,
+        "iqr": 15.5,
+        "p95": 178,
+        "ci95": [
+          150,
+          181
+        ],
+        "cv": 0.1096,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 641718,
+        "min": 637890,
+        "iqr": 6126.5,
+        "p95": 649300.5,
+        "ci95": [
+          637890,
+          650143
+        ],
+        "cv": 0.0097,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 637890,
+        "min": 613685,
+        "iqr": 13405.5,
+        "p95": 646875.4,
+        "ci95": [
+          624055,
+          641718
+        ],
+        "cv": 0.0163,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 179102247,
+        "min": 147671685,
+        "iqr": 40447816.5,
+        "p95": 223620810.9,
+        "ci95": [
+          147671685,
+          228567318
+        ],
+        "cv": 0.2203,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1765376,
+      "exec_rss_delta": 729088,
+      "peak_rss": 4296704,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     },
     "feature-perf/wide-arithmetic/poly1305-mac-128": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "5bd9d2c0203f8c10477b51bb18c361806339fc957073f03488b6a933fcbf0050",
       "bytes": 311,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2290486,
+        "min": 2267363,
+        "iqr": 70453,
+        "p95": 2396490.7,
+        "ci95": [
+          2267363,
+          2408269
+        ],
+        "cv": 0.0325,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 7541.66,
+      "inst": {
+        "med": 3256,
+        "min": 3256,
+        "iqr": 481,
+        "p95": 4121.8,
+        "ci95": [
+          3256,
+          4218
+        ],
+        "cv": 0.1553,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 141448,
+        "min": 140727,
+        "iqr": 1262.5,
+        "p95": 143071.6,
+        "ci95": [
+          140727,
+          143252
+        ],
+        "cv": 0.0092,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 128869.5,
+        "min": 127892,
+        "iqr": 1212.25,
+        "p95": 131146.95,
+        "ci95": [
+          128148.5,
+          129771.5
+        ],
+        "cv": 0.0085,
+        "launches": 3,
+        "n": 12,
+        "warmup": "warms_up",
+        "warmup_idx": 1
+      },
+      "e2e": {
+        "med": 162947302,
+        "min": 159146340,
+        "iqr": 6054959,
+        "p95": 170425362.4,
+        "ci95": [
+          159146340,
+          171256258
+        ],
+        "cv": 0.0377,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1794048,
+      "exec_rss_delta": 724992,
+      "peak_rss": 4325376,
+      "vm_bytes": 1324466176,
+      "checksum_ok": true
     },
     "feature-perf/wide-arithmetic/u256-limb-multiply": {
-      "status": "unsupported",
-      "error": "wasm2go binary not found on PATH",
+      "status": "ok",
       "sha256": "2418a3ad3cbb92c5e4863f7b1cd4577f7e5e82e0407d46384b53d0d1544434d5",
       "bytes": 374,
-      "baseline_rss": 2985984,
-      "checksum_ok": false
+      "compile": {
+        "med": 2294213,
+        "min": 2268534,
+        "iqr": 31550.5,
+        "p95": 2327892.8,
+        "ci95": [
+          2268534,
+          2331635
+        ],
+        "cv": 0.0138,
+        "launches": 3,
+        "n": 3
+      },
+      "compile_us_per_kb": 6281.48,
+      "inst": {
+        "med": 180,
+        "min": 150,
+        "iqr": 50,
+        "p95": 243,
+        "ci95": [
+          150,
+          250
+        ],
+        "cv": 0.2654,
+        "unstable": true,
+        "launches": 3,
+        "n": 3
+      },
+      "first": {
+        "med": 272016,
+        "min": 266516,
+        "iqr": 7765,
+        "p95": 281043,
+        "ci95": [
+          266516,
+          282046
+        ],
+        "cv": 0.0288,
+        "launches": 3,
+        "n": 3
+      },
+      "steady": {
+        "med": 263760,
+        "min": 256697,
+        "iqr": 10309.5,
+        "p95": 275347.7,
+        "ci95": [
+          258160,
+          270673
+        ],
+        "cv": 0.027,
+        "launches": 3,
+        "n": 15,
+        "warmup": "flat"
+      },
+      "e2e": {
+        "med": 155583358,
+        "min": 153822316,
+        "iqr": 2388457.5,
+        "p95": 158297643.7,
+        "ci95": [
+          153822316,
+          158599231
+        ],
+        "cv": 0.0155,
+        "launches": 3,
+        "n": 3
+      },
+      "baseline_rss": 2531328,
+      "compile_rss_delta": 1810432,
+      "exec_rss_delta": 733184,
+      "peak_rss": 4341760,
+      "vm_bytes": 1257283584,
+      "checksum_ok": true
     }
-  }
+  },
+  "machine_id": "linux-amd64-5950x"
 }
